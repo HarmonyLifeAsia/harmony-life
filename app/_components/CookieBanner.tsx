@@ -4,10 +4,11 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useDict, useLocale } from './LangProvider'
 import { useBrowserValue } from '../_hooks/useBrowserValue'
+import { CONSENT_EVENT, CONSENT_KEY } from './MetaPixel'
 
 export default function CookieBanner() {
   // Server + hydration assume a stored choice, so the banner never flashes before localStorage is read.
-  const stored = useBrowserValue(() => localStorage.getItem('hl-cookie-consent'), 'pending')
+  const stored = useBrowserValue(() => localStorage.getItem(CONSENT_KEY), 'pending')
   const [decided, setDecided] = useState(false)
   const visible = !stored && !decided
   const dict = useDict()
@@ -15,12 +16,13 @@ export default function CookieBanner() {
   const t = dict.cookies
 
   const accept = () => {
-    localStorage.setItem('hl-cookie-consent', 'accepted')
+    localStorage.setItem(CONSENT_KEY, 'accepted')
+    window.dispatchEvent(new Event(CONSENT_EVENT))
     setDecided(true)
   }
 
   const decline = () => {
-    localStorage.setItem('hl-cookie-consent', 'declined')
+    localStorage.setItem(CONSENT_KEY, 'declined')
     setDecided(true)
   }
 
