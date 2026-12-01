@@ -20,6 +20,7 @@
 */
 
 import React, { useState, useEffect, useMemo } from "react";
+import { useLocale } from "./LangProvider";
 
 type VillaStatus = "available" | "reserved" | "sold";
 
@@ -68,15 +69,25 @@ const FALLBACK_VILLAS: Villa[] = Object.entries(POS).map(([k, [x, y]]) => ({
   n: Number(k), x, y, status: "available", beds: null, area: null, plot: null, priceFrom: null, lease: null,
 }));
 
-const STATUS: Record<VillaStatus, { label: string; color: string; short: string }> = {
-  available: { label: "Dostępna", color: "#3E9B5F", short: "dostępne" },
-  reserved:  { label: "Rezerwacja", color: "#E08A2B", short: "rezerwacja" },
-  sold:      { label: "Sprzedana", color: "#D23B36", short: "sprzedane" },
-};
+const STATUS_COLOR: Record<VillaStatus, string> = { available: "#3E9B5F", reserved: "#E08A2B", sold: "#D23B36" };
 
-const thb = (v: number) => "฿" + Math.round(Number(v)).toLocaleString("pl-PL");
+// Etykiety w języku strony (komponent działa wewnątrz LangProvider na stronie projektu).
+const LABELS = {
+  pl: { title: "Plan osiedla", sub: "Wybierz willę na mapie — Live in harmony.", all: "Wszystkie", villa: "Willa", villaNo: "Willa nr", from: "od", beds: "Sypialnie", area: "Powierzchnia", plot: "Działka", priceFrom: "Cena od", lease: "Dzierżawa / rok", ask: "Zapytaj o tę willę", status: { available: "Dostępna", reserved: "Rezerwacja", sold: "Sprzedana" }, short: { available: "dostępne", reserved: "rezerwacja", sold: "sprzedane" }, num: "pl-PL" },
+  en: { title: "Estate plan", sub: "Pick a villa on the map — Live in harmony.", all: "All", villa: "Villa", villaNo: "Villa no.", from: "from", beds: "Bedrooms", area: "Area", plot: "Plot", priceFrom: "Price from", lease: "Lease / year", ask: "Ask about this villa", status: { available: "Available", reserved: "Reserved", sold: "Sold" }, short: { available: "available", reserved: "reserved", sold: "sold" }, num: "en-GB" },
+  de: { title: "Lageplan", sub: "Wählen Sie eine Villa auf dem Plan — Live in harmony.", all: "Alle", villa: "Villa", villaNo: "Villa Nr.", from: "ab", beds: "Schlafzimmer", area: "Fläche", plot: "Grundstück", priceFrom: "Preis ab", lease: "Pacht / Jahr", ask: "Diese Villa anfragen", status: { available: "Verfügbar", reserved: "Reserviert", sold: "Verkauft" }, short: { available: "verfügbar", reserved: "reserviert", sold: "verkauft" }, num: "de-DE" },
+};
+type MapLang = keyof typeof LABELS;
 
 export default function HarmonyVillaMap({ onInquire }: { onInquire?: (villa: Villa) => void }) {
+  const locale = useLocale();
+  const L = LABELS[(locale in LABELS ? locale : "pl") as MapLang];
+  const STATUS = useMemo(() => ({
+    available: { label: L.status.available, color: STATUS_COLOR.available, short: L.short.available },
+    reserved:  { label: L.status.reserved,  color: STATUS_COLOR.reserved,  short: L.short.reserved },
+    sold:      { label: L.status.sold,      color: STATUS_COLOR.sold,      short: L.short.sold },
+  }), [L]);
+  const thb = (v: number) => "฿" + Math.round(Number(v)).toLocaleString(L.num);
   const [villas, setVillas] = useState(FALLBACK_VILLAS);
   const [active, setActive] = useState<number | null>(null);
   const [hover, setHover] = useState<number | null>(null);
@@ -138,8 +149,8 @@ export default function HarmonyVillaMap({ onInquire }: { onInquire?: (villa: Vil
       <div className="hl-head">
         <div>
           <div className="hl-brand">HARMONY&nbsp;LIFE</div>
-          <h2 className="hl-title">Plan osiedla</h2>
-          <p className="hl-sub">Wybierz willę na mapie — Live in harmony.</p>
+          <h2 className="hl-title">{L.title}</h2>
+          <p className="hl-sub">{L.sub}</p>
         </div>
       </div>
 
@@ -149,7 +160,7 @@ export default function HarmonyVillaMap({ onInquire }: { onInquire?: (villa: Vil
           className={"chip " + (filter === null ? "active" : "")}
           onClick={() => setFilter(null)}
         >
-          Wszystkie <b>{villas.length}</b>
+          {L.all} <b>{villas.length}</b>
         </button>
         {(Object.entries(STATUS) as [VillaStatus, (typeof STATUS)[VillaStatus]][]).map(([k, s]) => (
           <button
@@ -198,12 +209,12 @@ export default function HarmonyVillaMap({ onInquire }: { onInquire?: (villa: Vil
               onMouseEnter={() => setHover(v.n)}
               onMouseLeave={() => setHover(null)}
               onClick={() => setActive(v.n)}
-              aria-label={`Willa ${v.n} — ${STATUS[v.status].label}${v.priceFrom != null ? ` — od ${thb(v.priceFrom)}` : ""}`}
+              aria-label={`${L.villa} ${v.n} — ${STATUS[v.status].label}${v.priceFrom != null ? ` — ${L.from} ${thb(v.priceFrom)}` : ""}`}
             >
               <span className="m-num">{v.n}</span>
               <span className="m-tip">
-                <b>Willa {v.n}</b> · {STATUS[v.status].label}
-                {v.priceFrom != null ? <> · <span className="t-price">od {thb(v.priceFrom)}</span></> : null}
+                <b>{L.villa} {v.n}</b> · {STATUS[v.status].label}
+                {v.priceFrom != null ? <> · <span className="t-price">{L.from} {thb(v.priceFrom)}</span></> : null}
               </span>
             </button>
           );
@@ -221,16 +232,16 @@ export default function HarmonyVillaMap({ onInquire }: { onInquire?: (villa: Vil
             <span className="hl-badge" style={{ "--c": STATUS[activeVilla.status].color } as React.CSSProperties}>
               <span className="dot" /> {STATUS[activeVilla.status].label}
             </span>
-            <h3 className="hl-pname">Willa nr {activeVilla.n}</h3>
+            <h3 className="hl-pname">{L.villaNo} {activeVilla.n}</h3>
             <ul className="hl-specs">
-              <li><span>Sypialnie</span><b>{activeVilla.beds ?? "—"}</b></li>
-              <li><span>Powierzchnia</span><b>{activeVilla.area != null ? activeVilla.area + " m²" : "—"}</b></li>
+              <li><span>{L.beds}</span><b>{activeVilla.beds ?? "—"}</b></li>
+              <li><span>{L.area}</span><b>{activeVilla.area != null ? activeVilla.area + " m²" : "—"}</b></li>
               {activeVilla.plot != null && (
-                <li><span>Działka</span><b>{activeVilla.plot} m²</b></li>
+                <li><span>{L.plot}</span><b>{activeVilla.plot} m²</b></li>
               )}
-              <li><span>Cena od</span><b>{activeVilla.priceFrom != null ? thb(activeVilla.priceFrom) : "—"}</b></li>
+              <li><span>{L.priceFrom}</span><b>{activeVilla.priceFrom != null ? thb(activeVilla.priceFrom) : "—"}</b></li>
               {activeVilla.lease != null && (
-                <li><span>Leasing / rok</span><b>{thb(activeVilla.lease)}</b></li>
+                <li><span>{L.lease}</span><b>{thb(activeVilla.lease)}</b></li>
               )}
             </ul>
             <button
@@ -240,7 +251,7 @@ export default function HarmonyVillaMap({ onInquire }: { onInquire?: (villa: Vil
                 onInquire ? onInquire(activeVilla) : flash(`Podłącz formularz — willa ${activeVilla.n}`)
               }
             >
-              {activeVilla.status === "sold" ? "Sprzedana" : "Zapytaj o tę willę"}
+              {activeVilla.status === "sold" ? L.status.sold : L.ask}
             </button>
           </aside>
         </div>
