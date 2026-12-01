@@ -27,7 +27,7 @@ function Stat({ numeric, suffix, label, delay }: StatProps) {
       className="flex flex-col items-center gap-2 text-center"
     >
       <p className="font-serif text-4xl md:text-5xl text-gradient-gold">{numeric}{suffix}</p>
-      <p className="text-ink/50 text-[11px] tracking-[0.2em] uppercase font-sans">{label}</p>
+      <p className="text-ink/75 text-[11px] tracking-[0.2em] uppercase font-sans">{label}</p>
     </motion.div>
   )
 }

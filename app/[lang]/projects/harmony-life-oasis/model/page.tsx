@@ -72,15 +72,15 @@ export default async function OasisModelPage({
   // na mobile te same dane idą w kartach per typ willi.
   const th = 'px-2 py-3 font-medium text-right align-bottom text-xs leading-snug'
   const td = 'px-2 py-2.5 text-right whitespace-nowrap tabular-nums text-[13px]'
-  const tdFirst = 'px-3 py-2.5 text-left text-ink/60 text-[13px] leading-snug'
+  const tdFirst = 'px-3 py-2.5 text-left text-ink/75 text-[13px] leading-snug'
 
   // wiersze rozliczenia rocznego — używane i w tabeli, i w kartach mobile
   const settlementRows = [
     { label: c.settlement.rows.gross, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => n(g.gross), tone: 'text-ink/80' },
-    { label: c.settlement.rows.fixed, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => `−${n(g.fixed)}`, tone: 'text-ink/50' },
-    { label: c.settlement.rows.variable, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => `−${n(g.variable)}`, tone: 'text-ink/50' },
+    { label: c.settlement.rows.fixed, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => `−${n(g.fixed)}`, tone: 'text-ink/75' },
+    { label: c.settlement.rows.variable, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => `−${n(g.variable)}`, tone: 'text-ink/75' },
     { label: c.settlement.rows.income, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => n(g.income), tone: 'text-ink font-medium', highlight: 'income' as const },
-    { label: c.settlement.rows.operator, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => `−${n(g.operator)}`, tone: 'text-ink/50' },
+    { label: c.settlement.rows.operator, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => `−${n(g.operator)}`, tone: 'text-ink/75' },
     { label: c.settlement.rows.net, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => n(g.net), tone: 'text-gold font-semibold', highlight: 'net' as const },
     { label: c.settlement.rows.price, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => priceLabel(g), tone: 'text-ink/70' },
     { label: c.settlement.rows.yield, val: (g: (typeof OASIS_MODEL_GROUPS)[number]) => yieldLabel(g), tone: 'text-ink font-medium' },
@@ -101,13 +101,13 @@ export default async function OasisModelPage({
         {/* Mix */}
         <section>
           <h2 className="font-serif text-3xl text-ink mb-4">{c.mix.title}</h2>
-          <p className="text-ink/60 text-sm leading-relaxed mb-8 max-w-2xl">{c.mix.intro}</p>
+          <p className="text-ink/75 text-sm leading-relaxed mb-8 max-w-2xl">{c.mix.intro}</p>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {c.mix.groups.map((g, i) => (
               <div key={g.name} className="rounded-xl border border-gold/20 bg-surface-soft p-5">
                 <p className="font-serif text-3xl text-gold">{OASIS_MODEL_GROUPS[i].villas}</p>
                 <p className="text-ink text-sm font-medium mt-1.5">{g.name}</p>
-                <p className="text-ink/45 text-xs mt-1 leading-relaxed">{g.detail}</p>
+                <p className="text-ink/65 text-xs mt-1 leading-relaxed">{g.detail}</p>
               </div>
             ))}
           </div>
@@ -116,7 +116,7 @@ export default async function OasisModelPage({
         {/* Flow */}
         <section>
           <h2 className="font-serif text-3xl text-ink mb-4">{c.flow.title}</h2>
-          <p className="text-ink/60 text-sm leading-relaxed mb-8 max-w-2xl">{c.flow.intro}</p>
+          <p className="text-ink/75 text-sm leading-relaxed mb-8 max-w-2xl">{c.flow.intro}</p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-3">
             {c.flow.steps.map((s, i) => (
               <div
@@ -128,7 +128,7 @@ export default async function OasisModelPage({
                 }
               >
                 <p className={`text-sm font-medium ${i === c.flow.steps.length - 1 ? 'text-primary' : 'text-ink'}`}>{s.title}</p>
-                <p className={`text-xs mt-1.5 leading-relaxed ${i === c.flow.steps.length - 1 ? 'text-primary/70' : 'text-ink/45'}`}>{s.desc}</p>
+                <p className={`text-xs mt-1.5 leading-relaxed ${i === c.flow.steps.length - 1 ? 'text-primary/70' : 'text-ink/65'}`}>{s.desc}</p>
               </div>
             ))}
           </div>
@@ -137,7 +137,7 @@ export default async function OasisModelPage({
         {/* Fixed costs */}
         <section>
           <h2 className="font-serif text-3xl text-ink mb-4">{c.fixedCosts.title}</h2>
-          <p className="text-ink/60 text-sm leading-relaxed mb-8 max-w-2xl">{c.fixedCosts.intro}</p>
+          <p className="text-ink/75 text-sm leading-relaxed mb-8 max-w-2xl">{c.fixedCosts.intro}</p>
 
           {/* Desktop: jedna tabela porównawcza */}
           <div className="hidden md:block rounded-xl border border-gold/20 overflow-hidden">
@@ -152,7 +152,7 @@ export default async function OasisModelPage({
                 <tr className="border-t border-gold/15">
                   <td className={tdFirst}>{c.fixedCosts.rowLease}</td>
                   {OASIS_MODEL_GROUPS.map(g => (
-                    <td key={g.key} className={`${td} ${g.lease.approx ? 'text-ink/45' : 'text-ink/80'}`}>{lease(g)}</td>
+                    <td key={g.key} className={`${td} ${g.lease.approx ? 'text-ink/65' : 'text-ink/80'}`}>{lease(g)}</td>
                   ))}
                 </tr>
                 {c.fixedCosts.rows.map((label, ri) => (
@@ -170,9 +170,9 @@ export default async function OasisModelPage({
                   ))}
                 </tr>
                 <tr className="border-t border-gold/15 bg-gold/[0.03]">
-                  <td className="px-3 py-2.5 text-left text-ink/50 text-[13px] leading-snug">{c.fixedCosts.rowMonthly}</td>
+                  <td className="px-3 py-2.5 text-left text-ink/75 text-[13px] leading-snug">{c.fixedCosts.rowMonthly}</td>
                   {OASIS_MODEL_GROUPS.map(g => (
-                    <td key={g.key} className={`${td} text-ink/60`}>≈ {n(Math.round(g.fixed / 12 / 50) * 50)}</td>
+                    <td key={g.key} className={`${td} text-ink/75`}>≈ {n(Math.round(g.fixed / 12 / 50) * 50)}</td>
                   ))}
                 </tr>
               </tbody>
@@ -186,12 +186,12 @@ export default async function OasisModelPage({
                 <p className="text-gold text-sm font-medium mb-3">{c.fixedCosts.colHeaders[gi]}</p>
                 <div className="space-y-2 text-[13px]">
                   <div className="flex justify-between gap-4">
-                    <span className="text-ink/55">{c.fixedCosts.rowLease}</span>
-                    <span className={`whitespace-nowrap tabular-nums ${g.lease.approx ? 'text-ink/45' : 'text-ink/80'}`}>{lease(g)}</span>
+                    <span className="text-ink/75">{c.fixedCosts.rowLease}</span>
+                    <span className={`whitespace-nowrap tabular-nums ${g.lease.approx ? 'text-ink/65' : 'text-ink/80'}`}>{lease(g)}</span>
                   </div>
                   {c.fixedCosts.rows.map((label, ri) => (
                     <div key={label} className="flex justify-between gap-4">
-                      <span className="text-ink/55">{label}</span>
+                      <span className="text-ink/75">{label}</span>
                       <span className="text-ink/80 whitespace-nowrap tabular-nums">{n(g.fixedRows[ri])}</span>
                     </div>
                   ))}
@@ -200,15 +200,15 @@ export default async function OasisModelPage({
                     <span className="text-gold font-medium whitespace-nowrap tabular-nums">≈ {n(g.fixed)}</span>
                   </div>
                   <div className="flex justify-between gap-4">
-                    <span className="text-ink/45">{c.fixedCosts.rowMonthly}</span>
-                    <span className="text-ink/60 whitespace-nowrap tabular-nums">≈ {n(Math.round(g.fixed / 12 / 50) * 50)}</span>
+                    <span className="text-ink/65">{c.fixedCosts.rowMonthly}</span>
+                    <span className="text-ink/75 whitespace-nowrap tabular-nums">≈ {n(Math.round(g.fixed / 12 / 50) * 50)}</span>
                   </div>
                 </div>
               </div>
             ))}
           </div>
 
-          <p className="text-ink/40 text-xs leading-relaxed mt-3">{c.fixedCosts.footnote}</p>
+          <p className="text-ink/65 text-xs leading-relaxed mt-3">{c.fixedCosts.footnote}</p>
           <div className="mt-6 rounded-xl border border-gold/20 bg-surface-soft p-6">
             <p className="text-ink/70 text-sm leading-relaxed">
               <span className="text-gold font-medium">{c.fixedCosts.pooling.title}</span>{' '}
@@ -220,7 +220,7 @@ export default async function OasisModelPage({
         {/* Variable costs */}
         <section>
           <h2 className="font-serif text-3xl text-ink mb-4">{c.variableCosts.title}</h2>
-          <p className="text-ink/60 text-sm leading-relaxed mb-8 max-w-2xl">{c.variableCosts.intro}</p>
+          <p className="text-ink/75 text-sm leading-relaxed mb-8 max-w-2xl">{c.variableCosts.intro}</p>
           <div className="rounded-xl border border-gold/20 overflow-hidden">
             <table className="w-full text-sm">
               <thead>
@@ -235,7 +235,7 @@ export default async function OasisModelPage({
                   <tr key={row.name} className="border-t border-gold/15 align-top">
                     <td className="px-4 py-3 text-ink/80 text-[13px] leading-snug">{row.name}</td>
                     <td className="px-4 py-3 text-ink/80 text-[13px] whitespace-nowrap">{row.rate}</td>
-                    <td className="px-4 py-3 text-ink/50 text-[13px] leading-snug hidden sm:table-cell">{row.desc}</td>
+                    <td className="px-4 py-3 text-ink/75 text-[13px] leading-snug hidden sm:table-cell">{row.desc}</td>
                   </tr>
                 ))}
                 <tr className="border-t border-gold/30 bg-gold/[0.06]">
@@ -257,7 +257,7 @@ export default async function OasisModelPage({
         {/* Settlement */}
         <section>
           <h2 className="font-serif text-3xl text-ink mb-4">{c.settlement.title}</h2>
-          <p className="text-ink/60 text-sm leading-relaxed mb-8 max-w-2xl">{c.settlement.intro}</p>
+          <p className="text-ink/75 text-sm leading-relaxed mb-8 max-w-2xl">{c.settlement.intro}</p>
 
           {/* Desktop: jedna tabela porównawcza */}
           <div className="hidden md:block rounded-xl border border-gold/20 overflow-hidden">
@@ -280,11 +280,11 @@ export default async function OasisModelPage({
                           : 'border-t border-gold/15'
                     }
                   >
-                    <td className={`px-3 py-2.5 text-left text-[13px] leading-snug ${row.highlight ? (row.highlight === 'net' ? 'text-gold font-medium' : 'text-ink font-medium') : 'text-ink/60'}`}>
+                    <td className={`px-3 py-2.5 text-left text-[13px] leading-snug ${row.highlight ? (row.highlight === 'net' ? 'text-gold font-medium' : 'text-ink font-medium') : 'text-ink/75'}`}>
                       {row.label}
                     </td>
                     {OASIS_MODEL_GROUPS.map(g => (
-                      <td key={g.key} className={`${td} ${g.price === null && (row.label === c.settlement.rows.price || row.label === c.settlement.rows.yield) ? 'text-ink/40' : row.tone}`}>
+                      <td key={g.key} className={`${td} ${g.price === null && (row.label === c.settlement.rows.price || row.label === c.settlement.rows.yield) ? 'text-ink/65' : row.tone}`}>
                         {row.val(g)}
                       </td>
                     ))}
@@ -305,10 +305,10 @@ export default async function OasisModelPage({
                       key={row.label}
                       className={`flex justify-between gap-4 ${row.highlight ? 'border-t border-gold/30 pt-2' : ''}`}
                     >
-                      <span className={row.highlight ? (row.highlight === 'net' ? 'text-gold font-medium' : 'text-ink font-medium') : 'text-ink/55'}>
+                      <span className={row.highlight ? (row.highlight === 'net' ? 'text-gold font-medium' : 'text-ink font-medium') : 'text-ink/75'}>
                         {row.label}
                       </span>
-                      <span className={`whitespace-nowrap tabular-nums ${g.price === null && (row.label === c.settlement.rows.price || row.label === c.settlement.rows.yield) ? 'text-ink/40' : row.tone}`}>
+                      <span className={`whitespace-nowrap tabular-nums ${g.price === null && (row.label === c.settlement.rows.price || row.label === c.settlement.rows.yield) ? 'text-ink/65' : row.tone}`}>
                         {row.val(g)}
                       </span>
                     </div>
@@ -318,13 +318,13 @@ export default async function OasisModelPage({
             ))}
           </div>
 
-          <p className="text-ink/40 text-xs leading-relaxed mt-3">{c.settlement.footnote}</p>
+          <p className="text-ink/65 text-xs leading-relaxed mt-3">{c.settlement.footnote}</p>
         </section>
 
         {/* Assumptions */}
         <section>
           <h2 className="font-serif text-3xl text-ink mb-4">{c.assumptions.title}</h2>
-          <p className="text-ink/60 text-sm leading-relaxed mb-8 max-w-2xl">{c.assumptions.intro}</p>
+          <p className="text-ink/75 text-sm leading-relaxed mb-8 max-w-2xl">{c.assumptions.intro}</p>
 
           {/* Desktop */}
           <div className="hidden sm:block rounded-xl border border-gold/20 overflow-hidden">
@@ -357,7 +357,7 @@ export default async function OasisModelPage({
                 <div className="space-y-2 text-[13px]">
                   {[0, 1, 2].map(si => (
                     <div key={si} className="flex justify-between gap-4">
-                      <span className="text-ink/55">{c.assumptions.headers[si + 1]}</span>
+                      <span className="text-ink/75">{c.assumptions.headers[si + 1]}</span>
                       <span className="text-ink/80 whitespace-nowrap tabular-nums">{seasonLabel(g, si)}</span>
                     </div>
                   ))}
@@ -366,13 +366,13 @@ export default async function OasisModelPage({
             ))}
           </div>
 
-          <p className="text-ink/40 text-xs leading-relaxed mt-3">{c.assumptions.unit}. {c.assumptions.footnote}</p>
+          <p className="text-ink/65 text-xs leading-relaxed mt-3">{c.assumptions.unit}. {c.assumptions.footnote}</p>
         </section>
 
         {/* Benchmark — reference villas */}
         <section>
           <h2 className="font-serif text-3xl text-ink mb-4">{c.benchmark.title}</h2>
-          <p className="text-ink/60 text-sm leading-relaxed mb-8 max-w-2xl">{c.benchmark.intro}</p>
+          <p className="text-ink/75 text-sm leading-relaxed mb-8 max-w-2xl">{c.benchmark.intro}</p>
 
           {/* Desktop */}
           <div className="hidden sm:block rounded-xl border border-gold/20 overflow-hidden">
@@ -388,10 +388,10 @@ export default async function OasisModelPage({
                 {OASIS_MODEL_COMPS.map(v => (
                   <tr key={v.name} className="border-t border-gold/15">
                     <td className="px-3 py-2.5 text-ink/80 text-[13px] leading-snug">{v.name}</td>
-                    <td className={`${td} text-ink/60`}>{v.beds} {c.benchmark.bedsUnit}</td>
-                    <td className={`${td} text-ink/60`}>{v.area ? `${v.area} m²` : '—'}</td>
+                    <td className={`${td} text-ink/75`}>{v.beds} {c.benchmark.bedsUnit}</td>
+                    <td className={`${td} text-ink/75`}>{v.area ? `${v.area} m²` : '—'}</td>
                     <td className={`${td} text-ink/80`}>{v.high ? n(v.high) : '—'}</td>
-                    <td className={`${td} ${v.low ? 'text-ink/80' : 'text-ink/35'}`}>{v.low ? n(v.low) : '—'}</td>
+                    <td className={`${td} ${v.low ? 'text-ink/80' : 'text-ink/65'}`}>{v.low ? n(v.low) : '—'}</td>
                   </tr>
                 ))}
               </tbody>
@@ -404,7 +404,7 @@ export default async function OasisModelPage({
               <div key={v.name} className="p-4">
                 <p className="text-ink/85 text-[13px] font-medium leading-snug">{v.name}</p>
                 <div className="flex justify-between gap-4 mt-1 text-[13px]">
-                  <span className="text-ink/45">{v.beds} {c.benchmark.bedsUnit}{v.area ? ` · ${v.area} m²` : ''}</span>
+                  <span className="text-ink/65">{v.beds} {c.benchmark.bedsUnit}{v.area ? ` · ${v.area} m²` : ''}</span>
                   <span className="text-ink/75 whitespace-nowrap tabular-nums">
                     {v.high ? n(v.high) : '—'} / {v.low ? n(v.low) : '—'}
                   </span>
@@ -413,13 +413,13 @@ export default async function OasisModelPage({
             ))}
           </div>
 
-          <p className="text-ink/40 text-xs leading-relaxed mt-3">{c.benchmark.footnote}</p>
+          <p className="text-ink/65 text-xs leading-relaxed mt-3">{c.benchmark.footnote}</p>
         </section>
 
         {/* Estate totals */}
         <section>
           <h2 className="font-serif text-3xl text-ink mb-4">{c.estate.title}</h2>
-          <p className="text-ink/60 text-sm leading-relaxed mb-8 max-w-2xl">{c.estate.intro}</p>
+          <p className="text-ink/75 text-sm leading-relaxed mb-8 max-w-2xl">{c.estate.intro}</p>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             {[
               { v: OASIS_MODEL_TOTALS.grossM, l: c.estate.kpis.gross },
@@ -429,7 +429,7 @@ export default async function OasisModelPage({
             ].map(k => (
               <div key={k.l} className="rounded-xl border border-gold/20 bg-surface-soft p-5">
                 <p className="font-serif text-3xl text-gold">{dec(k.v)} {c.estate.unitM}</p>
-                <p className="text-ink/50 text-xs mt-2 leading-relaxed">{k.l}</p>
+                <p className="text-ink/75 text-xs mt-2 leading-relaxed">{k.l}</p>
               </div>
             ))}
           </div>
@@ -444,7 +444,7 @@ export default async function OasisModelPage({
         {/* CTA */}
         <section className="rounded-xl border border-gold/30 bg-surface shadow-card p-8 md:p-10 text-center">
           <p className="font-serif text-2xl md:text-3xl text-ink mb-3">{c.cta.title}</p>
-          <p className="text-ink/60 text-sm leading-relaxed max-w-xl mx-auto mb-7">{c.cta.text}</p>
+          <p className="text-ink/75 text-sm leading-relaxed max-w-xl mx-auto mb-7">{c.cta.text}</p>
           <Link
             href={`/${lang}/projects/harmony-life-oasis`}
             className="inline-flex items-center gap-2 bg-btn text-btn-text px-7 py-3.5 text-sm font-medium tracking-wider uppercase hover:bg-btn-hover transition-colors duration-300 rounded-md"
@@ -455,13 +455,13 @@ export default async function OasisModelPage({
             </svg>
           </Link>
           <p className="mt-6">
-            <Link href={`/${lang}/projects/harmony-life-oasis`} className="text-ink/40 hover:text-gold text-xs tracking-wider uppercase transition-colors">
+            <Link href={`/${lang}/projects/harmony-life-oasis`} className="text-ink/65 hover:text-gold text-xs tracking-wider uppercase transition-colors">
               ← {c.backToProject}
             </Link>
           </p>
         </section>
 
-        <p className="text-ink/35 text-xs leading-relaxed border-t border-gold/15 pt-6">{c.disclaimer}</p>
+        <p className="text-ink/65 text-xs leading-relaxed border-t border-gold/15 pt-6">{c.disclaimer}</p>
       </div>
     </div>
   )

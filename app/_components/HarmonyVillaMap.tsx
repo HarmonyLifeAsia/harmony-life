@@ -272,7 +272,7 @@ const css = `
 
 .hl-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:16px;
   flex-wrap:wrap; padding:6px 4px 16px; }
-.hl-brand{ font-size:11px; letter-spacing:.34em; color:var(--sand); font-weight:600; }
+.hl-brand{ font-size:11px; letter-spacing:.34em; color: #7C6136; font-weight:600; }
 .hl-title{ font-family:'Fraunces',serif; font-weight:500; font-size:clamp(26px,4vw,40px);
   margin:2px 0 0; color:var(--forest); line-height:1; }
 .hl-sub{ margin:6px 0 0; font-size:13.5px; color:#6b6a60; font-style:italic;

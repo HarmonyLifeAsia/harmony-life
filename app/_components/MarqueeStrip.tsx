@@ -12,7 +12,7 @@ export default function MarqueeStrip() {
       <div className="marquee-track flex gap-0 whitespace-nowrap" aria-hidden>
         {items.map((word, i) => (
           <span key={i} className="inline-flex items-center gap-6 px-6">
-            <span className="text-[11px] tracking-[0.35em] uppercase font-sans text-ink/30">
+            <span className="text-[11px] tracking-[0.35em] uppercase font-sans text-ink/65">
               {word}
             </span>
             <span className="w-1 h-1 rounded-full bg-gold/30 flex-shrink-0" />

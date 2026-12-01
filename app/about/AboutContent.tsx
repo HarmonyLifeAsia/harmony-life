@@ -60,7 +60,7 @@ export default function AboutContent() {
             <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl text-ink leading-tight mb-6">
               {t.heroTitle}
             </h1>
-            <p className="text-ink/60 max-w-2xl text-lg leading-relaxed">{t.heroSubtitle}</p>
+            <p className="text-ink/75 max-w-2xl text-lg leading-relaxed">{t.heroSubtitle}</p>
           </motion.div>
         </div>
       </section>
@@ -118,7 +118,7 @@ export default function AboutContent() {
                 <p className="text-gold text-xs mt-0.5">Founder & CEO, Harmony Life</p>
                 <div className="mt-3 pt-3 border-t border-gold/15 flex flex-col gap-1.5">
                   {founderBullets.map((item) => (
-                    <p key={item} className="text-ink/50 text-xs flex items-start gap-2">
+                    <p key={item} className="text-ink/75 text-xs flex items-start gap-2">
                       <svg className="w-3 h-3 text-gold mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" />
                       </svg>
@@ -145,7 +145,7 @@ export default function AboutContent() {
               </div>
               <blockquote className="mt-8 pl-6 border-l-2 border-gold/40">
                 <p className="font-serif text-xl text-ink/80 italic">“{t.founderQuote}”</p>
-                <p className="text-gold/60 text-sm mt-3">— Robert Szymański</p>
+                <p className="text-gold text-sm mt-3">— Robert Szymański</p>
               </blockquote>
             </motion.div>
           </div>
@@ -174,7 +174,7 @@ export default function AboutContent() {
                   </svg>
                 </div>
                 <h3 className="font-serif text-xl text-ink mb-3">{v.title}</h3>
-                <p className="text-ink/55 text-sm leading-relaxed">{v.description}</p>
+                <p className="text-ink/75 text-sm leading-relaxed">{v.description}</p>
               </motion.div>
             ))}
           </div>
@@ -213,7 +213,7 @@ export default function AboutContent() {
                 ) : (
                   <p className="text-ink font-medium text-sm">{member.role}</p>
                 )}
-                <p className="text-ink/45 text-xs mt-2 leading-relaxed">{member.bio}</p>
+                <p className="text-ink/65 text-xs mt-2 leading-relaxed">{member.bio}</p>
               </motion.div>
             ))}
           </div>
@@ -231,7 +231,7 @@ export default function AboutContent() {
           >
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">{t.ctaEyebrow}</p>
             <h2 className="font-serif text-4xl md:text-5xl text-ink leading-tight mb-4">{t.ctaTitle}</h2>
-            <p className="text-ink/60 text-base leading-relaxed mb-8 max-w-xl mx-auto">{t.ctaSubtitle}</p>
+            <p className="text-ink/75 text-base leading-relaxed mb-8 max-w-xl mx-auto">{t.ctaSubtitle}</p>
             <Link
               href={`/${lang}/#projects`}
               className="inline-block bg-btn text-btn-text font-medium px-10 py-4 text-sm tracking-wider hover:bg-btn-hover transition-colors duration-300 cursor-pointer"
@@ -256,7 +256,7 @@ export default function AboutContent() {
                 { label: t.companyContactLabel, value: CONTACT_EMAIL },
               ].map(({ label, value }) => (
                 <div key={label}>
-                  <p className="text-ink/30 text-xs uppercase tracking-wide mb-1">{label}</p>
+                  <p className="text-ink/65 text-xs uppercase tracking-wide mb-1">{label}</p>
                   <p className="text-ink/70">{value}</p>
                 </div>
               ))}

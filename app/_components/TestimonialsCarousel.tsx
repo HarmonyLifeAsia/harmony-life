@@ -47,7 +47,7 @@ export default function TestimonialsCarousel() {
               </div>
               <div className="text-center">
                 <p className="text-ink font-medium">{testimonials[current].author}</p>
-                <p className="text-gold/60 text-sm mt-1 tracking-wide">{testimonials[current].property}</p>
+                <p className="text-gold text-sm mt-1 tracking-wide">{testimonials[current].property}</p>
               </div>
             </motion.div>
           </AnimatePresence>

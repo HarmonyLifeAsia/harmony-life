@@ -16,7 +16,7 @@ function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: stri
   return (
     <div className="mb-8">
       <h2 className="font-serif text-3xl md:text-4xl text-ink">{children}</h2>
-      {sub && <p className="text-ink/55 text-base leading-relaxed mt-3 max-w-2xl">{sub}</p>}
+      {sub && <p className="text-ink/75 text-base leading-relaxed mt-3 max-w-2xl">{sub}</p>}
     </div>
   )
 }
@@ -67,10 +67,10 @@ export default function GuideContent() {
               <tbody>
                 {g.flRows.map((r, i) => (
                   <tr key={i} className="border-t border-gold/15">
-                    <td className="px-4 py-3 text-ink/60">{r.feature}</td>
+                    <td className="px-4 py-3 text-ink/75">{r.feature}</td>
                     <td className="px-4 py-3 text-ink/80">{r.freehold}</td>
                     <td className="px-4 py-3 text-ink/80">{r.leasehold}</td>
-                    <td className="px-4 py-3 text-gold/90 bg-gold/[0.04]">{r.harmony}</td>
+                    <td className="px-4 py-3 text-gold bg-gold/[0.04]">{r.harmony}</td>
                   </tr>
                 ))}
               </tbody>
@@ -90,7 +90,7 @@ export default function GuideContent() {
               </li>
             ))}
           </ul>
-          <p className="text-ink/50 text-sm leading-relaxed border-l-2 border-gold/30 pl-4 italic">{g.ownNote}</p>
+          <p className="text-ink/75 text-sm leading-relaxed border-l-2 border-gold/30 pl-4 italic">{g.ownNote}</p>
         </motion.section>
 
         {/* Process timeline */}
@@ -101,7 +101,7 @@ export default function GuideContent() {
               <li key={i} className="pl-8 relative">
                 <span className="absolute -left-[13px] top-0 w-6 h-6 rounded-full bg-scrim border border-gold/40 text-gold text-xs flex items-center justify-center font-medium">{i + 1}</span>
                 <p className="font-serif text-xl text-ink mb-1">{s.title}</p>
-                <p className="text-ink/60 text-sm leading-relaxed">{s.text}</p>
+                <p className="text-ink/75 text-sm leading-relaxed">{s.text}</p>
               </li>
             ))}
           </ol>
@@ -117,14 +117,14 @@ export default function GuideContent() {
                 <ul className="space-y-2">
                   {grp.items.map((it) => (
                     <li key={it} className="text-ink/70 text-sm flex items-start gap-2.5">
-                      <span className="text-gold/50 mt-1.5 w-1 h-1 rounded-full bg-gold/50 flex-shrink-0" />{it}
+                      <span className="text-gold mt-1.5 w-1 h-1 rounded-full bg-gold/50 flex-shrink-0" />{it}
                     </li>
                   ))}
                 </ul>
               </div>
             ))}
           </div>
-          <p className="text-ink/50 text-sm leading-relaxed border-l-2 border-gold/30 pl-4 italic">{g.costsNote}</p>
+          <p className="text-ink/75 text-sm leading-relaxed border-l-2 border-gold/30 pl-4 italic">{g.costsNote}</p>
         </motion.section>
 
         {/* Rental management */}
@@ -151,7 +151,7 @@ export default function GuideContent() {
           </div>
           <div className="bg-surface-soft border border-gold/15 rounded-xl p-5 space-y-3">
             <p className="text-ink/75 text-sm leading-relaxed">{g.rentalSettlement}</p>
-            <p className="text-ink/60 text-sm leading-relaxed">{g.rentalOwnerUse}</p>
+            <p className="text-ink/75 text-sm leading-relaxed">{g.rentalOwnerUse}</p>
           </div>
         </motion.section>
 
@@ -186,14 +186,14 @@ export default function GuideContent() {
                   </button>
                   <div className={`grid transition-all duration-300 ${open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
                     <div className="overflow-hidden">
-                      <p className="px-5 pb-4 text-ink/60 text-sm leading-relaxed">{item.a}</p>
+                      <p className="px-5 pb-4 text-ink/75 text-sm leading-relaxed">{item.a}</p>
                     </div>
                   </div>
                 </div>
               )
             })}
           </div>
-          <p className="text-ink/40 text-xs leading-relaxed mt-8 border-t border-gold/15 pt-6">{g.disclaimer}</p>
+          <p className="text-ink/65 text-xs leading-relaxed mt-8 border-t border-gold/15 pt-6">{g.disclaimer}</p>
         </motion.section>
       </div>
 
@@ -201,7 +201,7 @@ export default function GuideContent() {
       <section className="px-6 pb-24">
         <div className="max-w-4xl mx-auto rounded-2xl border border-gold/30 px-8 py-12 text-center bg-sand">
           <h2 className="font-serif text-2xl md:text-3xl text-ink mb-3">{g.ctaTitle}</h2>
-          <p className="text-ink/60 text-base leading-relaxed max-w-xl mx-auto mb-7">{g.ctaText}</p>
+          <p className="text-ink/75 text-base leading-relaxed max-w-xl mx-auto mb-7">{g.ctaText}</p>
           <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="inline-block bg-btn text-btn-text px-8 py-3.5 text-sm tracking-wider uppercase font-medium hover:bg-btn-hover transition-colors cursor-pointer rounded-md">
             {g.ctaButton}
           </a>

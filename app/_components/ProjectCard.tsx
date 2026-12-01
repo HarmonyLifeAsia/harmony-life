@@ -75,35 +75,35 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
           <div className="p-5 flex flex-col flex-1">
             <h3 className="font-serif text-xl text-ink mb-1 group-hover:text-gold transition-colors duration-300">{project.name}</h3>
             <p className="text-gold text-xs tracking-wider mb-3">{project.tagline}</p>
-            <p className="text-ink/50 text-sm leading-relaxed mb-4 line-clamp-2">{project.description}</p>
+            <p className="text-ink/75 text-sm leading-relaxed mb-4 line-clamp-2">{project.description}</p>
 
             {project.promoNote && (
-              <p className="mb-4 rounded-md bg-[#E8771F] px-3 py-2 text-xs font-semibold leading-relaxed text-white">{project.promoNote}</p>
+              <p className="mb-4 rounded-md bg-[#B05A18] px-3 py-2 text-xs font-semibold leading-relaxed text-white">{project.promoNote}</p>
             )}
 
             <div className="mt-auto grid grid-cols-3 gap-3 pt-4 border-t border-gold/15">
               <div>
-                <p className="text-ink/30 text-[10px] uppercase tracking-wide mb-0.5">{t.beds}</p>
+                <p className="text-ink/65 text-[10px] uppercase tracking-wide mb-0.5">{t.beds}</p>
                 <p className="text-ink/80 text-xs font-medium">{project.bedrooms}</p>
               </div>
               <div>
-                <p className="text-ink/30 text-[10px] uppercase tracking-wide mb-0.5">{t.from}</p>
+                <p className="text-ink/65 text-[10px] uppercase tracking-wide mb-0.5">{t.from}</p>
                 <p className="text-gold text-xs font-medium">{project.priceFrom}</p>
               </div>
               <div>
-                <p className="text-ink/30 text-[10px] uppercase tracking-wide mb-0.5">{t.units}</p>
+                <p className="text-ink/65 text-[10px] uppercase tracking-wide mb-0.5">{t.units}</p>
                 <p className="text-ink/80 text-xs font-medium">{formatUnits(project, dict)}</p>
               </div>
             </div>
 
             <div className="mt-4 flex items-center justify-between">
-              <span className="text-xs text-gold/60 group-hover:text-gold transition-colors duration-200 flex items-center gap-1.5">
+              <span className="text-xs text-gold group-hover:text-gold transition-colors duration-200 flex items-center gap-1.5">
                 {t.viewDetails}
                 <svg className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
               </span>
-              <span className="text-[10px] text-ink/30">{project.location}</span>
+              <span className="text-[10px] text-ink/65">{project.location}</span>
             </div>
           </div>
         </div>

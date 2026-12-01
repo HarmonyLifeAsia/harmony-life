@@ -13,7 +13,7 @@ const m2 = (lang: OasisLocale, n: number) =>
 
 const eyebrowCls = 'text-gold text-xs tracking-[0.3em] uppercase font-sans mb-3'
 const titleCls = 'font-serif text-2xl text-ink mb-4'
-const introCls = 'text-ink/60 text-sm leading-relaxed mb-8 max-w-2xl'
+const introCls = 'text-ink/75 text-sm leading-relaxed mb-8 max-w-2xl'
 const cardCls = 'border border-gold/15 rounded-xl p-5 bg-surface shadow-card'
 
 const Check = () => (
@@ -29,21 +29,21 @@ export function OasisVillaSpecs({ villa, lang }: { villa: OasisVilla; lang: Oasi
   const total = villa.areas?.reduce((sum, g) => sum + g.total, 0)
   return (
     <div className="mb-6">
-      <p className="text-ink/50 text-sm mb-4">
+      <p className="text-ink/75 text-sm mb-4">
         {villa.units} {s.units[plural] ?? s.units.other}
         {total !== undefined && <> · {m2(lang, total)}</>}
       </p>
       {villa.areas && (
         <div className={cardCls}>
-          <p className="text-ink/40 text-[10px] tracking-widest uppercase mb-3">{s.areaTitle}</p>
+          <p className="text-ink/65 text-[10px] tracking-widest uppercase mb-3">{s.areaTitle}</p>
           <div className={villa.areas.length > 1 ? 'grid sm:grid-cols-2 gap-6' : ''}>
             {villa.areas.map((g, gi) => (
               <div key={gi}>
-                {g.floor && <p className="text-gold/80 text-xs uppercase tracking-wider mb-2">{s.floors[g.floor]}</p>}
+                {g.floor && <p className="text-gold text-xs uppercase tracking-wider mb-2">{s.floors[g.floor]}</p>}
                 <dl className="space-y-1.5 text-sm">
                   {g.rooms.map(([key, area, n], ri) => (
                     <div key={ri} className="flex justify-between gap-4">
-                      <dt className="text-ink/60">{s.rooms[key]}{n ? ` ${n}` : ''}</dt>
+                      <dt className="text-ink/75">{s.rooms[key]}{n ? ` ${n}` : ''}</dt>
                       <dd className="text-ink/80 tabular-nums whitespace-nowrap">{m2(lang, area)}</dd>
                     </div>
                   ))}
@@ -62,7 +62,7 @@ export function OasisVillaSpecs({ villa, lang }: { villa: OasisVilla; lang: Oasi
 }
 
 export function OasisSpecsNote({ lang }: { lang: OasisLocale }) {
-  return <p className="text-ink/40 text-xs leading-relaxed mt-10">{OASIS_COPY[lang].specs.note}</p>
+  return <p className="text-ink/65 text-xs leading-relaxed mt-10">{OASIS_COPY[lang].specs.note}</p>
 }
 
 export function OasisFinishing({ lang }: { lang: OasisLocale }) {
@@ -76,7 +76,7 @@ export function OasisFinishing({ lang }: { lang: OasisLocale }) {
         {c.items.map((it) => (
           <div key={it.title} className={cardCls}>
             <p className="text-ink text-sm font-medium mb-1">{it.title}</p>
-            <p className="text-ink/55 text-sm leading-relaxed">{it.desc}</p>
+            <p className="text-ink/75 text-sm leading-relaxed">{it.desc}</p>
           </div>
         ))}
       </div>
@@ -92,7 +92,7 @@ export function OasisFurnishing({ lang }: { lang: OasisLocale }) {
       <p className={titleCls}>{c.title}</p>
       <p className={introCls}>{c.intro}</p>
       <div className={`${cardCls} mb-6`}>
-        <p className="text-ink/40 text-[10px] tracking-widest uppercase mb-3">{c.priceTitle}</p>
+        <p className="text-ink/65 text-[10px] tracking-widest uppercase mb-3">{c.priceTitle}</p>
         <dl className="space-y-2 text-sm">
           {c.prices.map((p) => (
             <div key={p.type} className="flex justify-between gap-4 border-b border-gold/15 last:border-0 pb-2 last:pb-0">
@@ -108,13 +108,13 @@ export function OasisFurnishing({ lang }: { lang: OasisLocale }) {
             <p className="text-ink text-sm font-medium mb-2">{g.title}</p>
             <ul className="space-y-1.5">
               {g.items.map((i) => (
-                <li key={i} className="flex items-start gap-2 text-ink/60 text-sm"><Check />{i}</li>
+                <li key={i} className="flex items-start gap-2 text-ink/75 text-sm"><Check />{i}</li>
               ))}
             </ul>
           </div>
         ))}
       </div>
-      <p className="text-ink/40 text-xs leading-relaxed mt-6">{c.note}</p>
+      <p className="text-ink/65 text-xs leading-relaxed mt-6">{c.note}</p>
     </div>
   )
 }
@@ -130,13 +130,13 @@ export function OasisManagement({ lang }: { lang: OasisLocale }) {
         {c.groups.map((g) => (
           <div key={g.title} className={cardCls}>
             <p className="text-ink text-sm font-medium mb-1">{g.title}</p>
-            <p className="text-ink/55 text-sm leading-relaxed">{g.desc}</p>
+            <p className="text-ink/75 text-sm leading-relaxed">{g.desc}</p>
           </div>
         ))}
       </div>
       <div className="rounded-xl border border-gold/30 p-6">
         <p className="font-serif text-lg text-ink mb-2">{c.poolingTitle}</p>
-        <p className="text-ink/60 text-sm leading-relaxed mb-4">{c.poolingDesc}</p>
+        <p className="text-ink/75 text-sm leading-relaxed mb-4">{c.poolingDesc}</p>
         <Link href={`/${lang}/projects/harmony-life-oasis/model`} className="text-gold text-sm hover:text-gold-light transition-colors">
           {c.modelLink} →
         </Link>
@@ -152,8 +152,8 @@ export function OasisTimeline({ lang }: { lang: OasisLocale }) {
     <>
       <div className="rounded-xl border border-gold/30 bg-surface shadow-card p-6">
         <p className="font-serif text-lg text-ink mb-2">{c.lease.title}</p>
-        <p className="text-ink/60 text-sm leading-relaxed mb-2">{c.lease.desc}</p>
-        <p className="text-ink/40 text-xs">{c.lease.feeNote}</p>
+        <p className="text-ink/75 text-sm leading-relaxed mb-2">{c.lease.desc}</p>
+        <p className="text-ink/65 text-xs">{c.lease.feeNote}</p>
       </div>
 
       <div>
@@ -172,7 +172,7 @@ export function OasisTimeline({ lang }: { lang: OasisLocale }) {
             <p key={st} className={`${cardCls} text-ink/70 text-sm`}>{st}</p>
           ))}
         </div>
-        <p className="text-ink/40 text-xs mt-6">{c.timeline.note}</p>
+        <p className="text-ink/65 text-xs mt-6">{c.timeline.note}</p>
       </div>
     </>
   )
@@ -182,8 +182,8 @@ export function OasisLocationTimes({ lang }: { lang: OasisLocale }) {
   const c = OASIS_COPY[lang].location
   return (
     <div className="mb-6">
-      <p className="text-ink/60 text-sm leading-relaxed mb-6 max-w-2xl">{c.intro}</p>
-      <p className="text-ink/40 text-[10px] tracking-widest uppercase mb-3">{c.timesTitle}</p>
+      <p className="text-ink/75 text-sm leading-relaxed mb-6 max-w-2xl">{c.intro}</p>
+      <p className="text-ink/65 text-[10px] tracking-widest uppercase mb-3">{c.timesTitle}</p>
       <dl className="grid sm:grid-cols-2 gap-x-8">
         {c.times.map((t) => (
           <div key={t.label} className="flex justify-between gap-4 py-2 border-b border-gold/15 text-sm">
@@ -214,7 +214,7 @@ export function OasisClosing({ lang, consultLabel }: { lang: OasisLocale; consul
           {s.team.members.map((m) => (
             <div key={m.name} className={cardCls}>
               <p className="font-serif text-base text-ink">{m.name}</p>
-              <p className="text-gold/80 text-[11px] tracking-wide uppercase mt-1">{m.role}</p>
+              <p className="text-gold text-[11px] tracking-wide uppercase mt-1">{m.role}</p>
             </div>
           ))}
         </div>
@@ -231,7 +231,7 @@ export function OasisClosing({ lang, consultLabel }: { lang: OasisLocale; consul
             <div key={st.n}>
               <p className="font-serif text-2xl text-gradient-gold mb-1">{st.n}</p>
               <p className="text-ink text-sm font-medium mb-1">{st.title}</p>
-              <p className="text-ink/55 text-sm leading-relaxed">{st.desc}</p>
+              <p className="text-ink/75 text-sm leading-relaxed">{st.desc}</p>
             </div>
           ))}
         </div>
@@ -255,7 +255,7 @@ export function OasisClosing({ lang, consultLabel }: { lang: OasisLocale; consul
         </div>
       </div>
 
-      <p className="text-ink/35 text-xs leading-relaxed">{c.disclaimer}</p>
+      <p className="text-ink/65 text-xs leading-relaxed">{c.disclaimer}</p>
     </>
   )
 }

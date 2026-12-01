@@ -81,7 +81,7 @@ export default async function HomePage({
           {/* Delivered / sold out — proof, shown below */}
           {visibleProjects.some((p) => p.status === 'Sold Out') && (
             <>
-              <p className="text-ink/40 text-xs tracking-[0.3em] uppercase font-sans mt-16 mb-6">{dict.projects.delivered}</p>
+              <p className="text-ink/65 text-xs tracking-[0.3em] uppercase font-sans mt-16 mb-6">{dict.projects.delivered}</p>
               <div className="grid sm:grid-cols-2 gap-6">
                 {visibleProjects.filter((p) => p.status === 'Sold Out').map((project, i) => (
                   <ProjectCard key={project.slug} project={project} index={i} lang={lang} />
@@ -107,7 +107,7 @@ export default async function HomePage({
             {dict.trust.items.map((item) => (
               <div key={item.title} className="bg-surface-soft border border-gold/20 rounded-xl p-8 hover:border-gold/35 transition-colors duration-300">
                 <h3 className="font-serif text-xl text-ink mb-3">{item.title}</h3>
-                <p className="text-ink/60 text-sm leading-relaxed">{item.desc}</p>
+                <p className="text-ink/75 text-sm leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -148,7 +148,7 @@ export default async function HomePage({
                   { label: dict.contactSection.feature2, icon: 'M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129' },
                   { label: dict.contactSection.feature3, icon: 'M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z' },
                 ].map(({ label, icon }) => (
-                  <div key={label} className="flex items-center gap-3 text-ink/60 text-sm">
+                  <div key={label} className="flex items-center gap-3 text-ink/75 text-sm">
                     <div className="w-8 h-8 rounded-full border border-gold/30 flex items-center justify-center flex-shrink-0">
                       <svg className="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={icon} />
@@ -160,7 +160,7 @@ export default async function HomePage({
               </div>
 
               <div className="mt-10 pt-8 border-t border-gold/15">
-                <p className="text-ink/40 text-xs tracking-wide mb-3 uppercase">{dict.contactSection.directContact}</p>
+                <p className="text-ink/65 text-xs tracking-wide mb-3 uppercase">{dict.contactSection.directContact}</p>
                 <div className="flex flex-col gap-2">
                   <a href={`mailto:${CONTACT_EMAIL}`} className="text-gold hover:text-gold-light transition-colors text-sm cursor-pointer">
                     {CONTACT_EMAIL}

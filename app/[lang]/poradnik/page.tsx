@@ -54,7 +54,7 @@ export default async function PoradnikPage({ params }: { params: Promise<{ lang:
           <p className="text-ink/80 text-base leading-relaxed">
             <span className="text-gold font-medium">Jak używać tego przewodnika:</span> idź krok po kroku. W każdym kroku jest gotowy <b className="text-ink/90">prompt</b> (polecenie dla AI). Skopiuj go przyciskiem „Kopiuj”, a w miejscach w <b className="text-ink/90">[nawiasach kwadratowych]</b> wpisz dane swojego biznesu. Wklej do AI i zobacz efekt. Poprawiasz, prosząc o zmiany zwykłym językiem.
           </p>
-          <p className="text-ink/55 text-sm leading-relaxed">
+          <p className="text-ink/75 text-sm leading-relaxed">
             Zasada nadrzędna: <b className="text-ink/80">buduj zaufanie, nie krzykiem.</b> Spokojny, konkretny ton działa lepiej niż agresywna sprzedaż.
           </p>
         </div>
@@ -72,7 +72,7 @@ export default async function PoradnikPage({ params }: { params: Promise<{ lang:
             <li className="flex gap-2"><span className="text-gold">·</span><span><A href="https://calendly.com">Calendly</A> — rezerwacja spotkań (opcjonalnie)</span></li>
             <li className="flex gap-2"><span className="text-gold">·</span><span><A href="https://klingai.com">Kling AI</A> — filmy z Twoich zdjęć (opcjonalnie)</span></li>
           </ul>
-          <p className="text-ink/50 text-sm mt-4">
+          <p className="text-ink/75 text-sm mt-4">
             Stack, który polecam: <A href="https://nextjs.org">Next.js</A> + <A href="https://tailwindcss.com">Tailwind CSS</A> + framer-motion (animacje). Nie musisz tego rozumieć — wystarczy, że poprosisz o to AI.
           </p>
         </section>
@@ -103,7 +103,7 @@ Przygotuj czystą strukturę i powiedz mi, jak uruchomić podgląd lokalnie.`} /
 - fonty: elegancki nagłówkowy + czysty do tekstu (z Google Fonts)
 - zaokrąglenia, odstępy i subtelne animacje pojawiania się przy przewijaniu
 - dodaj przełącznik trybu jasny/ciemny.`} />
-          <p className="text-ink/50 text-sm">Gotowe palety i fonty znajdziesz na <A href="https://fonts.google.com">Google Fonts</A>.</p>
+          <p className="text-ink/75 text-sm">Gotowe palety i fonty znajdziesz na <A href="https://fonts.google.com">Google Fonts</A>.</p>
         </Step>
 
         <Step n="3" title="Treści i ton (najważniejszy etap)">
@@ -132,9 +132,9 @@ i podepnij je w odpowiednich sekcjach/galeriach.`} />
         <Step n="5" title="Efektowna sekcja — wideo lub galeria (opcjonalnie)">
           <p>Filmowy akcent buduje prestiż. Możesz użyć gotowego wideo albo wygenerować krótkie ujęcia ze swoich zdjęć w <A href="https://klingai.com">Kling AI</A> (funkcja image-to-video).</p>
           <CopyPrompt text={`Dodaj sekcję z zapętlonym, wyciszonym filmem w tle (bez sterowania i logo), z nagłówkiem na wierzchu. Na telefonie pokaż statyczne zdjęcie zamiast filmu (oszczędność danych). Skompresuj wideo do 1080p, żeby strona ładowała się szybko.`} />
-          <p className="text-ink/55 text-sm">Przykładowy prompt do Kling (image-to-video), podmień opis sceny:</p>
+          <p className="text-ink/75 text-sm">Przykładowy prompt do Kling (image-to-video), podmień opis sceny:</p>
           <CopyPrompt text={`Slow, cinematic camera move over [opis Twojego ujęcia, np. a cozy café interior / a modern office / a product on a table], soft natural light, subtle motion, smooth slow motion, no text, no logos. 4K, photorealistic, no warping.`} />
-          <p className="text-ink/50 text-sm">⚠️ Pliki 4K bywają ogromne (30–60 MB). Zawsze proś o kompresję do 1080p.</p>
+          <p className="text-ink/75 text-sm">⚠️ Pliki 4K bywają ogromne (30–60 MB). Zawsze proś o kompresję do 1080p.</p>
         </Step>
 
         <Step n="6" title="Dane na żywo / oferta (opcjonalnie)">
@@ -157,7 +157,7 @@ i podepnij je w odpowiednich sekcjach/galeriach.`} />
         </Step>
 
         <Step n="10" title="Wdrożenie (publikacja) + domena">
-          <p>Publikujesz przez <A href="https://vercel.com">Vercel</A> (połącz repozytorium z GitHub → Deploy). Dostajesz adres typu <code className="text-gold/80">nazwa.vercel.app</code>. Potem podpinasz własną domenę.</p>
+          <p>Publikujesz przez <A href="https://vercel.com">Vercel</A> (połącz repozytorium z GitHub → Deploy). Dostajesz adres typu <code className="text-gold">nazwa.vercel.app</code>. Potem podpinasz własną domenę.</p>
           <CopyPrompt text={`Przygotuj stronę do publikacji: ustaw adres strony (metadataBase) na [twoja domena], wygeneruj sitemap.xml i robots.txt, dodaj tytuły i opisy meta (SEO) dla podstron. Następnie wdróż na Vercel i podaj mi link.`} />
           <p className="text-ink/70 text-base leading-relaxed">
             <b className="text-ink/90">Domena:</b> w panelu Vercel → Settings → Domains dodaj swój adres. Vercel pokaże, co ustawić u rejestratora (zwykle: zmiana <i>nameserverów</i> na Vercel, albo rekordy A/CNAME). Kłódka SSL pojawi się automatycznie. Pełne kroki znajdziesz w <A href="https://vercel.com/docs/projects/domains">dokumentacji Vercel</A>.
@@ -192,7 +192,7 @@ i podepnij je w odpowiednich sekcjach/galeriach.`} />
           <p className="text-ink/70 leading-relaxed">
             Start → kolory/fonty → treści/ton → zdjęcia (WebP) → sekcja „wow” → dane/oferta → formularz → blog/FAQ → języki → wdrożenie + domena → iteracja.
           </p>
-          <p className="text-ink/50 text-sm mt-4">Wszystkie prompty możesz kopiować i dostosować do siebie. Powodzenia z Twoją stroną! 🚀</p>
+          <p className="text-ink/75 text-sm mt-4">Wszystkie prompty możesz kopiować i dostosować do siebie. Powodzenia z Twoją stroną! 🚀</p>
         </section>
       </div>
     </>

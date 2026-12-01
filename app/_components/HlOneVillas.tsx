@@ -14,7 +14,7 @@ export default function HlOneVillas({ lang }: { lang: HlOneLocale }) {
       <div className="grid sm:grid-cols-3 gap-4">
         {HL_ONE_VILLAS.map((n) => (
           <div key={n} className="bg-surface shadow-card border border-gold/15 rounded-xl p-6">
-            <p className="text-ink/40 text-[10px] tracking-widest uppercase mb-1">{c.villaLabel}</p>
+            <p className="text-ink/65 text-[10px] tracking-widest uppercase mb-1">{c.villaLabel}</p>
             <p className="font-serif text-5xl text-ink leading-none mb-4">{n}</p>
             <p className="text-gold text-sm font-medium mb-4">{c.price}</p>
             <ul className="space-y-1.5">

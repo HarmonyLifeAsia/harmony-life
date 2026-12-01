@@ -114,7 +114,7 @@ export default function FilmContent() {
               <source src={VSL_VIDEO_URL} type="video/mp4" />
             </video>
           </motion.div>
-          <p className="text-ink/40 text-xs mt-4">Polski deweloper · europejskie standardy budowy · 200+ najemców w zarządzaniu</p>
+          <p className="text-ink/65 text-xs mt-4">Polski deweloper · europejskie standardy budowy · 200+ najemców w zarządzaniu</p>
         </div>
       </section>
 
@@ -125,7 +125,7 @@ export default function FilmContent() {
             Umów rozmowę na WhatsApp
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
           </a>
-          <p className="text-ink/40 text-xs mt-3">Bezpłatna, niezobowiązująca rozmowa — bez call center.</p>
+          <p className="text-ink/65 text-xs mt-3">Bezpłatna, niezobowiązująca rozmowa — bez call center.</p>
         </div>
       </section>
 
@@ -146,7 +146,7 @@ export default function FilmContent() {
           </motion.div>
           <motion.div {...fade} className="border border-gold/20 rounded-xl p-7 bg-surface-soft">
             <h3 className="font-serif text-xl text-ink mb-3">A nie jest, jeśli…</h3>
-            <p className="text-ink/55 text-sm leading-relaxed">
+            <p className="text-ink/75 text-sm leading-relaxed">
               …szukasz szybkiego zysku bez ryzyka albo „okazji, która nie może się nie udać”. Pracujemy na prognozach i realnych liczbach — i mówimy wprost, co jest założeniem, a co faktem.
             </p>
           </motion.div>
@@ -182,7 +182,7 @@ export default function FilmContent() {
             {TRUST.map((t) => (
               <motion.div key={t.t} {...fade} className="border border-gold/20 rounded-xl p-7">
                 <h3 className="font-serif text-lg text-ink mb-2">{t.t}</h3>
-                <p className="text-ink/55 text-sm leading-relaxed">{t.d}</p>
+                <p className="text-ink/75 text-sm leading-relaxed">{t.d}</p>
               </motion.div>
             ))}
           </div>
@@ -205,12 +205,12 @@ export default function FilmContent() {
                 </div>
                 <div className="p-5">
                   <h3 className="font-serif text-lg text-ink mb-1 group-hover:text-gold transition-colors">{p.name}</h3>
-                  <p className="text-ink/55 text-xs leading-relaxed">{p.desc}</p>
+                  <p className="text-ink/75 text-xs leading-relaxed">{p.desc}</p>
                 </div>
               </motion.a>
             ))}
           </div>
-          <motion.p {...fade} className="text-ink/40 text-xs mt-6">Szczegóły, ceny i dostępność omówimy na rozmowie — dopasujemy projekt do Twojego kapitału i celu.</motion.p>
+          <motion.p {...fade} className="text-ink/65 text-xs mt-6">Szczegóły, ceny i dostępność omówimy na rozmowie — dopasujemy projekt do Twojego kapitału i celu.</motion.p>
         </div>
       </section>
 
@@ -220,7 +220,7 @@ export default function FilmContent() {
           <motion.div {...fade} className="mb-10 max-w-2xl">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Prosto z placu budowy</p>
             <h2 className="font-serif text-2xl md:text-3xl text-ink leading-tight mb-3">Budujemy naprawdę — stan na dziś</h2>
-            <p className="text-ink/55 text-sm leading-relaxed">Aktualne zdjęcia z budowy naszych inwestycji na Koh Samui. Bez retuszu — beton, zbrojenia i zespół w pracy.</p>
+            <p className="text-ink/75 text-sm leading-relaxed">Aktualne zdjęcia z budowy naszych inwestycji na Koh Samui. Bez retuszu — beton, zbrojenia i zespół w pracy.</p>
           </motion.div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
             {BUILD_PHOTOS.map((b) => (
@@ -237,7 +237,7 @@ export default function FilmContent() {
           <motion.div {...fade} className="mb-10 max-w-2xl">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Tak wygląda efekt końcowy</p>
             <h2 className="font-serif text-2xl md:text-3xl text-ink leading-tight mb-3">Harmony Life One — ukończona i w najmie</h2>
-            <p className="text-ink/55 text-sm leading-relaxed">Nasza pierwsza inwestycja: 10 willi sprzedanych jeszcze przed końcem budowy. Dziś mieszkają w nich właściciele i goście, a trzy wille (nr 4, 6 i 10) wracają do sprzedaży.</p>
+            <p className="text-ink/75 text-sm leading-relaxed">Nasza pierwsza inwestycja: 10 willi sprzedanych jeszcze przed końcem budowy. Dziś mieszkają w nich właściciele i goście, a trzy wille (nr 4, 6 i 10) wracają do sprzedaży.</p>
           </motion.div>
           <div className="grid sm:grid-cols-3 gap-4">
             {ONE_PHOTOS.map(([src, alt]) => (
@@ -271,7 +271,7 @@ export default function FilmContent() {
                   </button>
                   <div className={`grid transition-all duration-300 ${open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
                     <div className="overflow-hidden">
-                      <p className="px-5 pb-4 text-ink/60 text-sm leading-relaxed">{item.a}</p>
+                      <p className="px-5 pb-4 text-ink/75 text-sm leading-relaxed">{item.a}</p>
                     </div>
                   </div>
                 </div>
@@ -287,7 +287,7 @@ export default function FilmContent() {
           <motion.div {...fade} className="text-center mb-10">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Porozmawiajmy</p>
             <h2 className="font-serif text-3xl md:text-4xl text-ink leading-tight mb-4">Dopasujemy inwestycję do Twojego celu</h2>
-            <p className="text-ink/60 text-base leading-relaxed max-w-xl mx-auto">
+            <p className="text-ink/75 text-base leading-relaxed max-w-xl mx-auto">
               Odpowiedz na trzy krótkie pytania i zostaw kontakt — od razu przeniesiemy Cię do rozmowy na WhatsApp z Robertem. Na maila dostaniesz też materiały o projektach.
             </p>
           </motion.div>
@@ -308,7 +308,7 @@ export default function FilmContent() {
       <footer className="px-6 py-10">
         <div className="max-w-3xl mx-auto text-center">
           <p className="font-serif text-lg text-ink/70 mb-3">Harmony Life · Koh Samui</p>
-          <p className="text-ink/35 text-xs leading-relaxed">
+          <p className="text-ink/65 text-xs leading-relaxed">
             Wszystkie dane finansowe mają charakter prognoz wynikających z założeń modelu i nie stanowią gwarancji zysku ani oferty w rozumieniu prawa. Struktura zakupu dla obcokrajowców opiera się zwykle na leasehold i wymaga weryfikacji u niezależnego prawnika.
           </p>
         </div>

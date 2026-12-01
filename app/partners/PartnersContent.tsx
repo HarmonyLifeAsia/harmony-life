@@ -21,12 +21,12 @@ function SectionHead({ eyebrow, title, sub }: { eyebrow: string; title: string; 
     <div className="mb-10 max-w-2xl">
       <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">{eyebrow}</p>
       <h2 className="font-serif text-3xl md:text-4xl text-ink leading-tight">{title}</h2>
-      {sub && <p className="text-ink/55 text-base leading-relaxed mt-4">{sub}</p>}
+      {sub && <p className="text-ink/75 text-base leading-relaxed mt-4">{sub}</p>}
     </div>
   )
 }
 
-const linkClass = 'text-gold/80 hover:text-gold text-sm transition-colors cursor-pointer underline-offset-4 hover:underline'
+const linkClass = 'text-gold hover:text-gold text-sm transition-colors cursor-pointer underline-offset-4 hover:underline'
 
 export default function PartnersContent({ projects, soldOut }: { projects: Project[]; soldOut: Project[] }) {
   const dict = useDict()
@@ -80,7 +80,7 @@ export default function PartnersContent({ projects, soldOut }: { projects: Proje
               <motion.div key={tier.name} {...fade} className="border border-gold/30 rounded-2xl p-8 bg-surface-soft hover:border-gold/40 transition-colors duration-300">
                 <p className="font-serif text-5xl md:text-6xl text-gold leading-none mb-3">{rates[i].toLocaleString(lang)}%</p>
                 <h3 className="font-serif text-2xl text-ink mb-3">{tier.name}</h3>
-                <p className="text-ink/60 text-sm leading-relaxed mb-5">{t(tier.text)}</p>
+                <p className="text-ink/75 text-sm leading-relaxed mb-5">{t(tier.text)}</p>
                 <ul className="space-y-2">
                   {tier.points.map((pt) => (
                     <li key={pt} className="flex items-start gap-2.5 text-ink/70 text-sm"><span className="text-gold mt-0.5">✓</span>{pt}</li>
@@ -99,7 +99,7 @@ export default function PartnersContent({ projects, soldOut }: { projects: Proje
               <p className="text-ink/80 text-sm leading-relaxed">{p.payoutText}</p>
             </div>
           </motion.div>
-          <motion.p {...fade} className="text-ink/45 text-sm leading-relaxed mt-6">{p.agreementNote}</motion.p>
+          <motion.p {...fade} className="text-ink/65 text-sm leading-relaxed mt-6">{p.agreementNote}</motion.p>
         </div>
       </section>
 
@@ -118,12 +118,12 @@ export default function PartnersContent({ projects, soldOut }: { projects: Proje
                     {statusLabel(project.status, dict)}
                   </span>
                 </div>
-                <p className="text-ink/50 text-sm mb-6">{project.location}</p>
+                <p className="text-ink/75 text-sm mb-6">{project.location}</p>
                 <dl className="grid grid-cols-2 gap-x-4 gap-y-4 text-sm mb-7">
-                  <div><dt className="text-ink/45 text-xs mb-1">{p.colPrice}</dt><dd className="text-ink">{project.priceFrom}</dd></div>
-                  <div><dt className="text-ink/45 text-xs mb-1">{p.colUnits}</dt><dd className="text-ink">{formatUnits(project, dict)}</dd></div>
-                  <div><dt className="text-ink/45 text-xs mb-1">{p.colBedrooms}</dt><dd className="text-ink">{project.bedrooms}</dd></div>
-                  <div><dt className="text-ink/45 text-xs mb-1">{p.colArea}</dt><dd className="text-ink">{project.area}</dd></div>
+                  <div><dt className="text-ink/65 text-xs mb-1">{p.colPrice}</dt><dd className="text-ink">{project.priceFrom}</dd></div>
+                  <div><dt className="text-ink/65 text-xs mb-1">{p.colUnits}</dt><dd className="text-ink">{formatUnits(project, dict)}</dd></div>
+                  <div><dt className="text-ink/65 text-xs mb-1">{p.colBedrooms}</dt><dd className="text-ink">{project.bedrooms}</dd></div>
+                  <div><dt className="text-ink/65 text-xs mb-1">{p.colArea}</dt><dd className="text-ink">{project.area}</dd></div>
                 </dl>
                 {project.promoNote && (
                   <p className="-mt-3 mb-7 text-xs leading-relaxed text-gold">{project.promoNote}</p>
@@ -141,7 +141,7 @@ export default function PartnersContent({ projects, soldOut }: { projects: Proje
             ))}
           </div>
           {soldOut.length > 0 && (
-            <motion.p {...fade} className="text-ink/50 text-sm leading-relaxed mt-8">
+            <motion.p {...fade} className="text-ink/75 text-sm leading-relaxed mt-8">
               {p.soldOutNote}{' '}
               {soldOut.map((project, i) => (
                 <span key={project.slug}>
@@ -165,7 +165,7 @@ export default function PartnersContent({ projects, soldOut }: { projects: Proje
               <motion.div key={step.title} {...fade} className="border border-gold/20 rounded-xl p-7">
                 <p className="text-gold font-serif text-3xl mb-4">{String(i + 1).padStart(2, '0')}</p>
                 <h3 className="font-serif text-xl text-ink mb-3">{step.title}</h3>
-                <p className="text-ink/55 text-sm leading-relaxed">{step.text}</p>
+                <p className="text-ink/75 text-sm leading-relaxed">{step.text}</p>
               </motion.div>
             ))}
           </div>
@@ -217,7 +217,7 @@ export default function PartnersContent({ projects, soldOut }: { projects: Proje
                   </button>
                   <div className={`grid transition-all duration-300 ${open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
                     <div className="overflow-hidden">
-                      <p className="px-5 pb-4 text-ink/60 text-sm leading-relaxed">{t(item.a)}</p>
+                      <p className="px-5 pb-4 text-ink/75 text-sm leading-relaxed">{t(item.a)}</p>
                     </div>
                   </div>
                 </div>
@@ -233,12 +233,12 @@ export default function PartnersContent({ projects, soldOut }: { projects: Proje
           <motion.div {...fade} className="text-center mb-10">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">{p.formEyebrow}</p>
             <h2 className="font-serif text-3xl md:text-4xl text-ink leading-tight mb-4">{p.formTitle}</h2>
-            <p className="text-ink/55 text-base leading-relaxed max-w-xl mx-auto">{p.formSubtitle}</p>
+            <p className="text-ink/75 text-base leading-relaxed max-w-xl mx-auto">{p.formSubtitle}</p>
           </motion.div>
           <motion.div {...fade}>
             <PartnerForm />
           </motion.div>
-          <p className="text-ink/35 text-xs leading-relaxed mt-10 border-t border-gold/15 pt-6">{p.disclaimer}</p>
+          <p className="text-ink/65 text-xs leading-relaxed mt-10 border-t border-gold/15 pt-6">{p.disclaimer}</p>
         </div>
       </section>
     </>

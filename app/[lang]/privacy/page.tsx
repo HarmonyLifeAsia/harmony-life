@@ -17,7 +17,7 @@ export default function PrivacyPage() {
           <h1 className="font-serif text-4xl md:text-5xl text-ink leading-tight mb-4">
             Polityka Prywatności
           </h1>
-          <p className="text-ink/50 text-sm">Data wejścia w życie: 1 czerwca 2025</p>
+          <p className="text-ink/75 text-sm">Data wejścia w życie: 1 czerwca 2025</p>
         </div>
 
         {/* Content */}
@@ -32,7 +32,7 @@ export default function PrivacyPage() {
               <p>Koh Samui 84320 District,</p>
               <p>Surat Thani Province, Thailand</p>
               <p className="pt-2">Tax ID: 08455670210090</p>
-              <p>E-mail: <a href="mailto:office@harmonylife.asia" className="text-gold hover:text-gold-light transition-colors">office@harmonylife.asia</a></p>
+              <p>E-mail: <a href="mailto:office@harmonylife.asia" className="text-gold underline underline-offset-2 hover:text-gold-light transition-colors">office@harmonylife.asia</a></p>
             </div>
             <p className="mt-4">Niniejsza Polityka Prywatności wyjaśnia, w jaki sposób Harmony Life Samui Co. Ltd. zbiera, wykorzystuje, przechowuje i chroni dane osobowe osób korzystających ze strony internetowej www.harmonylife.co, kontaktujących się z firmą przez formularze, e-mail, telefon, komunikatory, reklamy internetowe oraz profile Harmony Life w serwisach Facebook, Instagram i innych produktach Meta.</p>
           </section>
@@ -148,7 +148,7 @@ export default function PrivacyPage() {
               <li>prawo do wycofania zgody w dowolnym momencie;</li>
               <li>prawo do złożenia skargi do właściwego organu ochrony danych.</li>
             </ol>
-            <p className="mt-4">Aby skorzystać ze swoich praw, prosimy o kontakt: <a href="mailto:office@harmonylife.asia" className="text-gold hover:text-gold-light transition-colors">office@harmonylife.asia</a></p>
+            <p className="mt-4">Aby skorzystać ze swoich praw, prosimy o kontakt: <a href="mailto:office@harmonylife.asia" className="text-gold underline underline-offset-2 hover:text-gold-light transition-colors">office@harmonylife.asia</a></p>
           </section>
 
           <section>
@@ -173,7 +173,7 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="font-serif text-2xl text-ink mb-4">18. Newsletter i komunikacja marketingowa</h2>
-            <p>Jeżeli użytkownik zapisze się do newslettera, jego dane będą wykorzystywane do przesyłania informacji o Harmony Life. Rezygnacja jest możliwa w każdej chwili przez link w wiadomości e-mail lub kontakt pod adresem: <a href="mailto:office@harmonylife.asia" className="text-gold hover:text-gold-light transition-colors">office@harmonylife.asia</a></p>
+            <p>Jeżeli użytkownik zapisze się do newslettera, jego dane będą wykorzystywane do przesyłania informacji o Harmony Life. Rezygnacja jest możliwa w każdej chwili przez link w wiadomości e-mail lub kontakt pod adresem: <a href="mailto:office@harmonylife.asia" className="text-gold underline underline-offset-2 hover:text-gold-light transition-colors">office@harmonylife.asia</a></p>
           </section>
 
           <section>
@@ -194,7 +194,7 @@ export default function PrivacyPage() {
               <p>Koh Samui 84320 District,</p>
               <p>Surat Thani Province, Thailand</p>
               <p className="pt-2">Tax ID: 08455670210090</p>
-              <p>E-mail: <a href="mailto:office@harmonylife.asia" className="text-gold hover:text-gold-light transition-colors">office@harmonylife.asia</a></p>
+              <p>E-mail: <a href="mailto:office@harmonylife.asia" className="text-gold underline underline-offset-2 hover:text-gold-light transition-colors">office@harmonylife.asia</a></p>
             </div>
           </section>
 

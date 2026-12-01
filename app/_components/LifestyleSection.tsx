@@ -35,10 +35,10 @@ export default function LifestyleSection() {
               {t.title}{' '}
               <span className="text-gradient-gold">{t.titleHighlight}</span>
             </motion.h2>
-            <motion.p initial={{ opacity: 0, y: 15 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.2 }} className="text-ink/60 text-base leading-relaxed mb-4">
+            <motion.p initial={{ opacity: 0, y: 15 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.2 }} className="text-ink/75 text-base leading-relaxed mb-4">
               {t.p1}
             </motion.p>
-            <motion.p initial={{ opacity: 0, y: 15 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.28 }} className="text-ink/60 text-base leading-relaxed mb-8">
+            <motion.p initial={{ opacity: 0, y: 15 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.28 }} className="text-ink/75 text-base leading-relaxed mb-8">
               {t.p2}
             </motion.p>
             <motion.div initial={{ opacity: 0, y: 15 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.35 }} className="grid grid-cols-2 sm:grid-cols-3 gap-3">
@@ -61,7 +61,7 @@ export default function LifestyleSection() {
             <div className="absolute -bottom-4 -right-4 w-full h-full border border-gold/30 rounded-lg pointer-events-none" />
             <div className="absolute -bottom-6 -left-6 bg-primary border border-gold/30 rounded-lg p-4 shadow-float">
               <p className="font-serif text-2xl text-gradient-gold">300+</p>
-              <p className="text-ink/50 text-xs tracking-wide mt-0.5">{t.statLabel}</p>
+              <p className="text-ink/75 text-xs tracking-wide mt-0.5">{t.statLabel}</p>
             </div>
           </motion.div>
         </div>

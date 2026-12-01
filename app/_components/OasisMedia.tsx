@@ -44,7 +44,7 @@ export default function OasisMedia({ o, cf, promo, lang }: { o: Record<string, s
               <OasisVillaSpecs villa={v} lang={lang} />
               {v.id === OASIS_PROMO.villaTypeId && <OasisTypePromo lang={lang} c={promo} />}
 
-              <p className="text-ink/40 text-[10px] tracking-widest uppercase mb-2">{o.floorPlanLabel}</p>
+              <p className="text-ink/65 text-[10px] tracking-widest uppercase mb-2">{o.floorPlanLabel}</p>
               <div className="mb-6">
                 <MediaGallery
                   images={v.floorPlans}
@@ -55,7 +55,7 @@ export default function OasisMedia({ o, cf, promo, lang }: { o: Record<string, s
                 />
               </div>
 
-              <p className="text-ink/40 text-[10px] tracking-widest uppercase mb-2">{o.visualsLabel}</p>
+              <p className="text-ink/65 text-[10px] tracking-widest uppercase mb-2">{o.visualsLabel}</p>
               <MediaGallery images={v.images} alt={o[v.nameKey]} placeholderLabel={o.imageComing} cols="grid-cols-2 md:grid-cols-4" />
 
               <VillaQuickContact
@@ -85,7 +85,7 @@ export default function OasisMedia({ o, cf, promo, lang }: { o: Record<string, s
       {/* Construction progress */}
       <div>
         <p className="font-serif text-2xl text-ink mb-1">{o.constructionTitle}</p>
-        <p className="text-ink/40 text-sm mb-6">{o.constructionAsOf} {OASIS_CONSTRUCTION_DATE}</p>
+        <p className="text-ink/65 text-sm mb-6">{o.constructionAsOf} {OASIS_CONSTRUCTION_DATE}</p>
         <MediaGallery images={OASIS_CONSTRUCTION} alt={o.constructionTitle} placeholderLabel={o.imageComing} />
       </div>
 
@@ -110,11 +110,11 @@ export default function OasisMedia({ o, cf, promo, lang }: { o: Record<string, s
           >
             <div className="text-center">
               <div className="w-16 h-16 border border-gold/30 rounded-full flex items-center justify-center mx-auto mb-3">
-                <svg className="w-7 h-7 text-gold/50 ml-1" fill="currentColor" viewBox="0 0 24 24">
+                <svg className="w-7 h-7 text-gold ml-1" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M8 5v14l11-7z" />
                 </svg>
               </div>
-              <p className="text-gold/50 text-xs tracking-widest uppercase">{o.videoComing}</p>
+              <p className="text-gold text-xs tracking-widest uppercase">{o.videoComing}</p>
             </div>
           </div>
         )}

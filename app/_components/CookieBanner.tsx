@@ -42,7 +42,7 @@ export default function CookieBanner() {
             {t.messagePart1}{' '}
             <span className="text-gold">{t.accept}</span>
             {t.messagePart2}{' '}
-            <a href={`/${lang}/privacy`} className="text-gold/80 underline cursor-pointer hover:text-gold">
+            <a href={`/${lang}/privacy`} className="text-gold underline cursor-pointer hover:text-gold">
               {t.privacyLink}
             </a>
             {t.messageEnd}
@@ -56,7 +56,7 @@ export default function CookieBanner() {
             </button>
             <button
               onClick={decline}
-              className="flex-1 border border-gold/30 text-ink/60 text-xs py-2.5 rounded-sm hover:text-ink hover:border-gold/60 transition-colors cursor-pointer"
+              className="flex-1 border border-gold/30 text-ink/75 text-xs py-2.5 rounded-sm hover:text-ink hover:border-gold/60 transition-colors cursor-pointer"
             >
               {t.decline}
             </button>

@@ -35,10 +35,10 @@ export default function Footer() {
               />
               <p className="text-gold text-xs tracking-[0.25em] uppercase font-sans">Koh Samui, Thailand</p>
             </div>
-            <p className="text-ink/60 text-sm leading-relaxed max-w-xs mb-6">{t.tagline}</p>
+            <p className="text-ink/75 text-sm leading-relaxed max-w-xs mb-6">{t.tagline}</p>
             <div className="flex gap-4">
               {socialIcons.filter(({ href }) => href).map(({ label, href, icon }) => (
-                <a key={label} href={href} aria-label={label} target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full border border-gold/30 flex items-center justify-center text-gold/60 hover:text-gold hover:border-gold transition-all duration-200 cursor-pointer">
+                <a key={label} href={href} aria-label={label} target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full border border-gold/30 flex items-center justify-center text-gold hover:text-gold hover:border-gold transition-all duration-200 cursor-pointer">
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d={icon} /></svg>
                 </a>
               ))}
@@ -58,13 +58,13 @@ export default function Footer() {
                 { label: nav.contact, href: `/${lang}/contact` },
               ].map(({ label, href }) => (
                 <li key={label}>
-                  <Link href={href} className="text-ink/50 hover:text-gold text-sm transition-colors duration-200 cursor-pointer">
+                  <Link href={href} className="text-ink/75 hover:text-gold text-sm transition-colors duration-200 cursor-pointer">
                     {label}
                   </Link>
                 </li>
               ))}
               <li>
-                <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="text-ink/50 hover:text-gold text-sm transition-colors duration-200 cursor-pointer">
+                <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="text-ink/75 hover:text-gold text-sm transition-colors duration-200 cursor-pointer">
                   {nav.bookConsultation}
                 </a>
               </li>
@@ -75,22 +75,22 @@ export default function Footer() {
           <div>
             <p className="text-ink text-xs tracking-[0.2em] uppercase font-sans mb-5">{t.contact}</p>
             <ul className="space-y-3">
-              <li className="text-ink/50 text-sm">Harmony Life Samui Co., Ltd.</li>
-              <li className="text-ink/50 text-sm">Bo Phut, Koh Samui<br />Surat Thani 84320, Thailand</li>
-              <li><a href={`mailto:${CONTACT_EMAIL}`} className="text-ink/50 hover:text-gold text-sm transition-colors cursor-pointer">{CONTACT_EMAIL}</a></li>
+              <li className="text-ink/75 text-sm">Harmony Life Samui Co., Ltd.</li>
+              <li className="text-ink/75 text-sm">Bo Phut, Koh Samui<br />Surat Thani 84320, Thailand</li>
+              <li><a href={`mailto:${CONTACT_EMAIL}`} className="text-ink/75 hover:text-gold text-sm transition-colors cursor-pointer">{CONTACT_EMAIL}</a></li>
             </ul>
             <div className="mt-8">
-              <p className="text-ink/40 text-xs mb-3 tracking-wide">{t.newsletter}</p>
+              <p className="text-ink/65 text-xs mb-3 tracking-wide">{t.newsletter}</p>
               <NewsletterForm />
             </div>
           </div>
         </div>
 
         <div className="border-t border-gold/15 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-ink/30 text-xs">© {new Date().getFullYear()} Harmony Life Samui Co., Ltd. {t.rights}</p>
+          <p className="text-ink/65 text-xs">© {new Date().getFullYear()} Harmony Life Samui Co., Ltd. {t.rights}</p>
           <div className="flex flex-wrap items-center gap-6">
-            <a href="/prezentacje/harmony-life-oasis.pdf" target="_blank" rel="noopener noreferrer" className="text-gold/50 hover:text-gold text-xs transition-colors cursor-pointer">{t.partnerDeck}</a>
-            <Link href={`/${lang}/privacy`} className="text-ink/30 hover:text-ink/60 text-xs transition-colors cursor-pointer">{t.privacy}</Link>
+            <a href="/prezentacje/harmony-life-oasis.pdf" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold text-xs transition-colors cursor-pointer">{t.partnerDeck}</a>
+            <Link href={`/${lang}/privacy`} className="text-ink/65 hover:text-ink/75 text-xs transition-colors cursor-pointer">{t.privacy}</Link>
             {/* Regulamin: brak strony, link ukryty do czasu jej powstania (1.12.2026). */}
           </div>
         </div>

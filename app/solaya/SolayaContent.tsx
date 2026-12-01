@@ -103,7 +103,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
           {c.trust.map((s) => (
             <motion.div key={s.label} {...fade}>
               <p className="font-serif text-3xl md:text-4xl text-gradient-gold mb-2">{s.value}</p>
-              <p className="text-ink/55 text-sm leading-snug">{s.label}</p>
+              <p className="text-ink/75 text-sm leading-snug">{s.label}</p>
             </motion.div>
           ))}
         </div>
@@ -140,7 +140,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
                   <span className="text-gold text-sm whitespace-nowrap">{t.time}</span>
                 </li>
               ))}
-              <li className="pt-4 text-ink/45 text-xs">{c.location.note}</li>
+              <li className="pt-4 text-ink/65 text-xs">{c.location.note}</li>
             </motion.ul>
             <motion.div {...fade} className="rounded-2xl border border-gold/30 overflow-hidden">
               <iframe src={SOLAYA_LINKS.mapEmbed} title="SOLAYA — Plai Laem" width="100%" height="360"
@@ -162,7 +162,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
           <motion.div {...fade} className="rounded-2xl border border-gold/20 overflow-hidden">
             <SolayaVillaMap onInquire={() => document.getElementById('kontakt')?.scrollIntoView({ behavior: 'smooth' })} />
           </motion.div>
-          <p className="text-ink/40 text-xs mt-4">{c.masterplan.note} · {c.villas.note}</p>
+          <p className="text-ink/65 text-xs mt-4">{c.masterplan.note} · {c.villas.note}</p>
         </div>
       </section>
 
@@ -196,8 +196,8 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
                 <div className={i % 2 === 1 ? 'lg:order-1' : ''}>
                   <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-3">{v.tagline}</p>
                   <h3 className="font-serif text-2xl md:text-3xl text-ink mb-2">{v.name}</h3>
-                  <p className="text-gold/80 text-sm font-sans mb-4 tabular-nums">{v.area}</p>
-                  <p className="text-ink/60 text-base leading-relaxed mb-6">{v.desc}</p>
+                  <p className="text-gold text-sm font-sans mb-4 tabular-nums">{v.area}</p>
+                  <p className="text-ink/75 text-base leading-relaxed mb-6">{v.desc}</p>
                   <ul className="space-y-2.5 mb-7">
                     {v.features.map((f) => (
                       <li key={f} className="flex items-center gap-3 text-ink/75 text-sm">
@@ -211,7 +211,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
               </motion.div>
             ))}
           </div>
-          <motion.p {...fade} className="text-ink/40 text-xs mt-12 max-w-2xl">{c.villas.note}</motion.p>
+          <motion.p {...fade} className="text-ink/65 text-xs mt-12 max-w-2xl">{c.villas.note}</motion.p>
         </div>
       </section>
 
@@ -228,7 +228,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
               <motion.div key={it.title} {...fade} className="border-t border-gold/30 pt-5">
                 {FINISH_ICONS[i] && <div className="mb-3"><Icon d={FINISH_ICONS[i]} /></div>}
                 <h3 className="font-serif text-lg text-ink mb-2">{it.title}</h3>
-                <p className="text-ink/55 text-sm leading-relaxed">{it.desc}</p>
+                <p className="text-ink/75 text-sm leading-relaxed">{it.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -244,19 +244,19 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
           </motion.div>
           <motion.div {...fade} className="bg-surface shadow-card border border-gold/20 rounded-2xl p-8 mb-8">
             <h3 className="font-serif text-xl text-ink mb-3">{c.invest.leaseTitle}</h3>
-            <p className="text-ink/60 text-sm leading-relaxed">{c.invest.leaseDesc}</p>
+            <p className="text-ink/75 text-sm leading-relaxed">{c.invest.leaseDesc}</p>
           </motion.div>
           <div className="grid md:grid-cols-3 gap-6 mb-14">
             {c.invest.points.map((p) => (
               <motion.div key={p.title} {...fade} className="border border-gold/20 rounded-xl p-6">
                 <h4 className="font-serif text-lg text-ink mb-2">{p.title}</h4>
-                <p className="text-ink/55 text-sm leading-relaxed">{p.desc}</p>
+                <p className="text-ink/75 text-sm leading-relaxed">{p.desc}</p>
               </motion.div>
             ))}
           </div>
           <motion.div {...fade}>
             <h3 className="font-serif text-xl md:text-2xl text-ink mb-2">{c.invest.scheduleTitle}</h3>
-            <p className="text-ink/55 text-sm mb-6">{c.invest.scheduleIntro}</p>
+            <p className="text-ink/75 text-sm mb-6">{c.invest.scheduleIntro}</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
               {c.invest.stages.map((s, i) => (
                 <div key={s} className="flex items-center gap-4 py-2 border-b border-gold/15">
@@ -265,7 +265,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
                 </div>
               ))}
             </div>
-            <p className="text-ink/40 text-xs mt-6">{c.invest.scheduleNote}</p>
+            <p className="text-ink/65 text-xs mt-6">{c.invest.scheduleNote}</p>
           </motion.div>
         </div>
       </section>
@@ -283,7 +283,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
               <motion.div key={g.title} {...fade} className="bg-surface shadow-card border border-gold/20 rounded-xl p-7">
                 {MGMT_ICONS[i] && <div className="w-11 h-11 rounded-full border border-gold/30 flex items-center justify-center mb-4"><Icon d={MGMT_ICONS[i]} /></div>}
                 <h3 className="font-serif text-xl text-ink mb-3">{g.title}</h3>
-                <p className="text-ink/55 text-sm leading-relaxed">{g.desc}</p>
+                <p className="text-ink/75 text-sm leading-relaxed">{g.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -310,17 +310,17 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
                 <h3 className="font-serif text-xl text-ink mb-6">{v.name}</h3>
                 <div className="flex items-end justify-between gap-6">
                   <div>
-                    <p className="text-ink/40 text-xs uppercase tracking-wide mb-1">{c.roi.rateLabel}</p>
+                    <p className="text-ink/65 text-xs uppercase tracking-wide mb-1">{c.roi.rateLabel}</p>
                     <p className="font-serif text-3xl md:text-4xl text-gradient-gold leading-none whitespace-nowrap">{v.rate}</p>
-                    <p className="text-ink/35 text-[11px] mt-2">{c.roi.rateNote}</p>
+                    <p className="text-ink/65 text-[11px] mt-2">{c.roi.rateNote}</p>
                   </div>
                   <div className="text-right space-y-3 shrink-0">
                     <div>
-                      <p className="text-ink/40 text-[11px] uppercase tracking-wide">{c.roi.revenueLabel}</p>
+                      <p className="text-ink/65 text-[11px] uppercase tracking-wide">{c.roi.revenueLabel}</p>
                       <p className="text-ink text-sm font-medium">{v.revenue}</p>
                     </div>
                     <div>
-                      <p className="text-ink/40 text-[11px] uppercase tracking-wide">{c.roi.netLabel}</p>
+                      <p className="text-ink/65 text-[11px] uppercase tracking-wide">{c.roi.netLabel}</p>
                       <p className="text-gold text-sm font-medium">{v.net}</p>
                     </div>
                   </div>
@@ -344,11 +344,11 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
               {c.roi.seasons.map((s) => (
                 <div key={s.name} className="flex-1 text-center max-w-[150px]">
                   <p className="text-ink text-sm">{s.name}</p>
-                  <p className="text-ink/40 text-xs">{s.months}</p>
+                  <p className="text-ink/65 text-xs">{s.months}</p>
                 </div>
               ))}
             </div>
-            <p className="text-ink/55 text-sm leading-relaxed mt-8">{c.roi.chartNote}</p>
+            <p className="text-ink/75 text-sm leading-relaxed mt-8">{c.roi.chartNote}</p>
           </motion.div>
 
           {/* Costs deducted */}
@@ -361,7 +361,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
             </ul>
           </motion.div>
 
-          <motion.p {...fade} className="text-ink/40 text-xs leading-relaxed border-t border-gold/15 pt-6">{c.roi.disclaimer}</motion.p>
+          <motion.p {...fade} className="text-ink/65 text-xs leading-relaxed border-t border-gold/15 pt-6">{c.roi.disclaimer}</motion.p>
         </div>
       </section>
 
@@ -405,7 +405,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
             {c.team.members.map((m) => (
               <motion.div key={m.name} {...fade} className="border border-gold/20 rounded-xl p-6">
                 <p className="font-serif text-lg text-ink">{m.name}</p>
-                <p className="text-gold/80 text-xs tracking-wide uppercase mt-1">{m.role}</p>
+                <p className="text-gold text-xs tracking-wide uppercase mt-1">{m.role}</p>
               </motion.div>
             ))}
           </div>
@@ -430,7 +430,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
                     <span className={`text-gold text-xl leading-none transition-transform duration-300 flex-shrink-0 ${open ? 'rotate-45' : ''}`}>+</span>
                   </button>
                   <div className={`grid transition-all duration-300 ${open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
-                    <div className="overflow-hidden"><p className="px-5 pb-4 text-ink/60 text-sm leading-relaxed">{item.a}</p></div>
+                    <div className="overflow-hidden"><p className="px-5 pb-4 text-ink/75 text-sm leading-relaxed">{item.a}</p></div>
                   </div>
                 </div>
               )
@@ -451,7 +451,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
               <motion.div key={s.n} {...fade} className="text-center">
                 <div className="w-12 h-12 rounded-full border border-gold/40 text-gradient-gold font-serif text-xl flex items-center justify-center mx-auto mb-4">{s.n}</div>
                 <h3 className="font-serif text-lg text-ink mb-2">{s.title}</h3>
-                <p className="text-ink/55 text-sm leading-relaxed max-w-xs mx-auto">{s.desc}</p>
+                <p className="text-ink/75 text-sm leading-relaxed max-w-xs mx-auto">{s.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -466,7 +466,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
           <motion.div {...fade}>
             <div className="text-center mb-6">
               <h3 className="font-serif text-2xl text-ink mb-2">{c.cta.formTitle}</h3>
-              <p className="text-ink/55 text-sm">{c.cta.formNote}</p>
+              <p className="text-ink/75 text-sm">{c.cta.formNote}</p>
             </div>
             <SolayaForm t={c.cta.form} />
           </motion.div>
@@ -476,7 +476,7 @@ export default function SolayaContent({ lang }: { lang: SolayaLocale }) {
       {/* Disclaimer */}
       <section className="px-6 pb-20 pt-4">
         <div className="max-w-3xl mx-auto">
-          <p className="text-ink/40 text-xs leading-relaxed border-t border-gold/15 pt-6">{c.disclaimer}</p>
+          <p className="text-ink/65 text-xs leading-relaxed border-t border-gold/15 pt-6">{c.disclaimer}</p>
         </div>
       </section>
     </>

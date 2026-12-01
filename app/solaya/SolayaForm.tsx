@@ -44,7 +44,7 @@ export default function SolayaForm({ t }: { t: FormLabels }) {
           <svg className="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.6} d="M5 13l4 4L19 7" /></svg>
         </div>
         <h3 className="font-serif text-2xl text-ink mb-2">{t.okTitle}</h3>
-        <p className="text-ink/60 text-sm leading-relaxed max-w-md mx-auto">{t.okBody}</p>
+        <p className="text-ink/75 text-sm leading-relaxed max-w-md mx-auto">{t.okBody}</p>
       </div>
     )
   }
@@ -88,7 +88,7 @@ export default function SolayaForm({ t }: { t: FormLabels }) {
         className="mt-6 w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-btn text-btn-text text-sm font-medium tracking-wider uppercase px-8 py-3.5 rounded-md hover:bg-btn-hover transition-colors duration-300 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">
         {status === 'sending' ? t.sending : t.submit}
       </button>
-      <p className="text-ink/35 text-xs mt-4 leading-relaxed">{t.consent}</p>
+      <p className="text-ink/65 text-xs mt-4 leading-relaxed">{t.consent}</p>
     </form>
   )
 }

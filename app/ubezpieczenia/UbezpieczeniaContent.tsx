@@ -35,7 +35,7 @@ function Card({ p }: { p: InsuranceProduct }) {
         <Icon name={p.icon} />
       </div>
       <h3 className="font-serif text-xl text-ink mb-2 leading-snug">{p.title}</h3>
-      <p className="text-ink/55 text-sm leading-relaxed mb-6 flex-1">{p.desc}</p>
+      <p className="text-ink/75 text-sm leading-relaxed mb-6 flex-1">{p.desc}</p>
       <a
         href={p.href}
         target="_blank"
@@ -136,7 +136,7 @@ export default function UbezpieczeniaContent() {
               <motion.div key={s.n} {...fade} className="text-center">
                 <div className="w-12 h-12 rounded-full border border-gold/40 text-gradient-gold font-serif text-xl flex items-center justify-center mx-auto mb-5">{s.n}</div>
                 <h3 className="font-serif text-xl text-ink mb-2">{s.title}</h3>
-                <p className="text-ink/55 text-sm leading-relaxed max-w-xs mx-auto">{s.text}</p>
+                <p className="text-ink/75 text-sm leading-relaxed max-w-xs mx-auto">{s.text}</p>
               </motion.div>
             ))}
           </div>
@@ -163,7 +163,7 @@ export default function UbezpieczeniaContent() {
                   </button>
                   <div className={`grid transition-all duration-300 ${open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
                     <div className="overflow-hidden">
-                      <p className="px-5 pb-4 text-ink/60 text-sm leading-relaxed">{item.a}</p>
+                      <p className="px-5 pb-4 text-ink/75 text-sm leading-relaxed">{item.a}</p>
                     </div>
                   </div>
                 </div>
@@ -176,7 +176,7 @@ export default function UbezpieczeniaContent() {
       {/* G. Disclaimer */}
       <section className="px-6 pb-20">
         <div className="max-w-3xl mx-auto">
-          <p className="text-ink/40 text-xs leading-relaxed border-t border-gold/15 pt-6">
+          <p className="text-ink/65 text-xs leading-relaxed border-t border-gold/15 pt-6">
             Harmony Life występuje wyłącznie jako partner polecający KioskPolis.pl. Nie jesteśmy ubezpieczycielem ani pośrednikiem ubezpieczeniowym. Sprzedaż, obsługę i wypłatę świadczeń prowadzi KioskPolis.pl oraz wybrany ubezpieczyciel. Linki na tej stronie są linkami afiliacyjnymi.
           </p>
         </div>

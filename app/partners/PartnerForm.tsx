@@ -55,7 +55,7 @@ export default function PartnerForm() {
           <svg className="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.6} d="M5 13l4 4L19 7" /></svg>
         </div>
         <h3 className="font-serif text-2xl text-ink mb-2">{f.successTitle}</h3>
-        <p className="text-ink/60 text-sm leading-relaxed max-w-md mx-auto">{f.successText}</p>
+        <p className="text-ink/75 text-sm leading-relaxed max-w-md mx-auto">{f.successText}</p>
       </div>
     )
   }
@@ -110,7 +110,7 @@ export default function PartnerForm() {
         className="mt-6 w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-btn text-btn-text text-sm font-medium tracking-wider uppercase px-8 py-3.5 rounded-md hover:bg-btn-hover transition-colors duration-300 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">
         {status === 'sending' ? f.sending : f.submit}
       </button>
-      <p className="text-ink/35 text-xs mt-4 leading-relaxed">{f.privacy}</p>
+      <p className="text-ink/65 text-xs mt-4 leading-relaxed">{f.privacy}</p>
     </form>
   )
 }

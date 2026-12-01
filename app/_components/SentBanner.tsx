@@ -33,7 +33,7 @@ export default function SentBanner({ title, text }: { title: string; text: strin
           </div>
           <div>
             <p className="text-ink font-medium text-sm">{title}</p>
-            <p className="text-ink/60 text-xs">{text}</p>
+            <p className="text-ink/75 text-xs">{text}</p>
           </div>
         </motion.div>
       )}

@@ -45,10 +45,10 @@ export default function WhyInvestSection() {
                 {p.icon}
               </div>
               <h3 className="font-serif text-2xl text-ink mb-4">{p.title}</h3>
-              <p className="text-ink/55 text-sm leading-relaxed mb-8">{p.description}</p>
+              <p className="text-ink/75 text-sm leading-relaxed mb-8">{p.description}</p>
               <div className="pt-6 border-t border-gold/15">
                 <p className="font-serif text-3xl text-gradient-gold">{p.stat}</p>
-                <p className="text-ink/40 text-xs tracking-wide mt-1 uppercase">{p.statLabel}</p>
+                <p className="text-ink/65 text-xs tracking-wide mt-1 uppercase">{p.statLabel}</p>
               </div>
             </motion.div>
           ))}

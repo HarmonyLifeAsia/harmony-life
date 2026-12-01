@@ -120,7 +120,7 @@ export default function MembershipContent() {
           {VALUE.map((s) => (
             <motion.div key={s.l} {...fade}>
               <p className="font-serif text-2xl md:text-3xl text-gradient-gold mb-2">{s.v}</p>
-              <p className="text-ink/55 text-sm leading-snug">{s.l}</p>
+              <p className="text-ink/75 text-sm leading-snug">{s.l}</p>
             </motion.div>
           ))}
         </div>
@@ -137,7 +137,7 @@ export default function MembershipContent() {
             {PILLARS.map((p) => (
               <motion.div key={p.t} {...fade} className="bg-surface-soft border border-gold/20 rounded-xl p-8 hover:border-gold/35 transition-colors duration-300">
                 <h3 className="font-serif text-xl text-ink mb-3">{p.t}</h3>
-                <p className="text-ink/55 text-sm leading-relaxed">{p.d}</p>
+                <p className="text-ink/75 text-sm leading-relaxed">{p.d}</p>
               </motion.div>
             ))}
           </div>
@@ -171,11 +171,11 @@ export default function MembershipContent() {
               <motion.div key={s.n} {...fade} className="border border-gold/20 rounded-xl p-8">
                 <span className="font-serif text-2xl text-gradient-gold block mb-5">{s.n}</span>
                 <h3 className="font-serif text-xl text-ink mb-3">{s.t}</h3>
-                <p className="text-ink/55 text-sm leading-relaxed">{s.d}</p>
+                <p className="text-ink/75 text-sm leading-relaxed">{s.d}</p>
               </motion.div>
             ))}
           </div>
-          <motion.p {...fade} className="text-ink/40 text-xs mt-8">Członkostwo w klubie jest bezpłatne i dobrowolne — to benefit dla inwestorów Harmony Life, nie osobny produkt.</motion.p>
+          <motion.p {...fade} className="text-ink/65 text-xs mt-8">Członkostwo w klubie jest bezpłatne i dobrowolne — to benefit dla inwestorów Harmony Life, nie osobny produkt.</motion.p>
         </div>
       </section>
 
@@ -186,7 +186,7 @@ export default function MembershipContent() {
           <motion.blockquote {...fade} className="font-serif text-2xl md:text-3xl text-ink leading-snug mb-6">
             „Zbudowaliśmy coś więcej niż osiedla — krąg ludzi, którzy myślą podobnie. Sam przeniosłem się z Warszawy na Koh Samui i wiem, ile daje dobre otoczenie. Chcę, żeby każdy nasz inwestor miał wokół siebie ludzi, od których można się uczyć — i z którymi można robić większe rzeczy.”
           </motion.blockquote>
-          <motion.p {...fade} className="text-ink/60 text-sm">Robert Jakub Szymański · założyciel Harmony Life</motion.p>
+          <motion.p {...fade} className="text-ink/75 text-sm">Robert Jakub Szymański · założyciel Harmony Life</motion.p>
         </div>
       </section>
 
@@ -232,7 +232,7 @@ export default function MembershipContent() {
                   </button>
                   <div className={`grid transition-all duration-300 ${open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
                     <div className="overflow-hidden">
-                      <p className="px-5 pb-4 text-ink/60 text-sm leading-relaxed">{item.a}</p>
+                      <p className="px-5 pb-4 text-ink/75 text-sm leading-relaxed">{item.a}</p>
                     </div>
                   </div>
                 </div>
@@ -248,7 +248,7 @@ export default function MembershipContent() {
           <motion.div {...fade} className="text-center mb-10">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Zgłoszenie</p>
             <h2 className="font-serif text-3xl md:text-4xl text-ink leading-tight mb-4">Dołącz do Klubu Inwestora</h2>
-            <p className="text-ink/60 text-base leading-relaxed max-w-xl mx-auto">
+            <p className="text-ink/75 text-base leading-relaxed max-w-xl mx-auto">
               Zostaw zgłoszenie — odezwiemy się i opowiemy o społeczności, spotkaniach i aktualnych okazjach. Bez zobowiązań.
             </p>
           </motion.div>
@@ -261,7 +261,7 @@ export default function MembershipContent() {
       {/* Disclaimer */}
       <section className="px-6 pb-20 pt-4">
         <div className="max-w-3xl mx-auto">
-          <p className="text-ink/40 text-xs leading-relaxed border-t border-gold/15 pt-6">
+          <p className="text-ink/65 text-xs leading-relaxed border-t border-gold/15 pt-6">
             Klub Inwestora Harmony Life to społeczność i benefit dla inwestorów — nie stanowi produktu finansowego, oferty ani porady inwestycyjnej w rozumieniu prawa. Zakres aktywności i przywilejów może się zmieniać. Szczegóły dotyczące konkretnych inwestycji omawiamy indywidualnie.
           </p>
         </div>

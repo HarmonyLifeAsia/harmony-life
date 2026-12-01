@@ -78,10 +78,10 @@ export default function VillaQuickContact({
               exit={{ scale: 0.96, opacity: 0 }}
               className="bg-primary border border-gold/30 rounded-xl p-7 w-full max-w-md relative"
             >
-              <button onClick={() => setOpen(false)} aria-label="Close" className="absolute top-4 right-5 text-ink/60 hover:text-gold text-2xl leading-none cursor-pointer">×</button>
+              <button onClick={() => setOpen(false)} aria-label="Close" className="absolute top-4 right-5 text-ink/75 hover:text-gold text-2xl leading-none cursor-pointer">×</button>
               <p className="text-gold text-[10px] tracking-[0.3em] uppercase mb-1">{labels.quickContact}</p>
               <h3 className="font-serif text-xl text-ink mb-1">{villaName}</h3>
-              <p className="text-ink/50 text-sm mb-5">{labels.quickContactDesc}</p>
+              <p className="text-ink/75 text-sm mb-5">{labels.quickContactDesc}</p>
               <form action="https://api.web3forms.com/submit" method="POST" className="space-y-3">
                 <input type="hidden" name="access_key" value={WEB3FORMS_ACCESS_KEY} readOnly />
                 <input type="hidden" name="subject" value={`Szybki kontakt — ${villaName} (Harmony Life Oasis)`} readOnly />
@@ -96,7 +96,7 @@ export default function VillaQuickContact({
                 <button type="submit" className="w-full bg-btn text-btn-text py-3 text-sm font-medium tracking-wider hover:bg-btn-hover transition-colors cursor-pointer">
                   {labels.submit}
                 </button>
-                <p className="text-ink/25 text-[11px] text-center">{labels.privacy}</p>
+                <p className="text-ink/65 text-[11px] text-center">{labels.privacy}</p>
               </form>
             </motion.div>
           </motion.div>

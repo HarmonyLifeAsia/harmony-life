@@ -10,7 +10,7 @@ import {
 // teksty: dictionaries → oasisPromo). Blok na górze podstrony projektu oraz
 // ramka z ceną regularną i promocyjną przy Typie A w sekcji rodzajów willi.
 
-const labelCls = 'text-ink/40 text-[10px] tracking-widest uppercase mb-1'
+const labelCls = 'text-ink/65 text-[10px] tracking-widest uppercase mb-1'
 
 export default function OasisPromo({ lang, c }: { lang: OasisPromoLocale; c: OasisPromoCopy }) {
   const t = (s: string) => withOasisPromo(s, lang)
@@ -37,11 +37,11 @@ export default function OasisPromo({ lang, c }: { lang: OasisPromoLocale; c: Oas
         </div>
         <div>
           <dt className={labelCls}>{c.regularLabel}</dt>
-          <dd className="font-serif text-2xl text-ink/50 tabular-nums">{formatMlnTHB(OASIS_PROMO.regularTHB, lang)}</dd>
+          <dd className="font-serif text-2xl text-ink/75 tabular-nums">{formatMlnTHB(OASIS_PROMO.regularTHB, lang)}</dd>
         </div>
       </dl>
 
-      <p className="text-ink/45 text-xs leading-relaxed mt-6">{c.note}</p>
+      <p className="text-ink/65 text-xs leading-relaxed mt-6">{c.note}</p>
 
       <div className="flex flex-col sm:flex-row gap-3 mt-6">
         <a
@@ -69,14 +69,14 @@ export function OasisTypePromo({ lang, c }: { lang: OasisPromoLocale; c: OasisPr
       <dl className="grid grid-cols-2 gap-4">
         <div>
           <dt className={labelCls}>{c.regularLabel}</dt>
-          <dd className="text-ink/60 text-lg tabular-nums">{formatMlnTHB(OASIS_PROMO.regularTHB, lang)}</dd>
+          <dd className="text-ink/75 text-lg tabular-nums">{formatMlnTHB(OASIS_PROMO.regularTHB, lang)}</dd>
         </div>
         <div>
           <dt className={labelCls}>{c.promoLabel}</dt>
           <dd className="text-gold text-lg font-medium tabular-nums">{formatMlnTHB(OASIS_PROMO.priceTHB, lang)}</dd>
         </div>
       </dl>
-      <p className="text-ink/60 text-sm mt-3">{withOasisPromo(c.typeVillas, lang)}</p>
+      <p className="text-ink/75 text-sm mt-3">{withOasisPromo(c.typeVillas, lang)}</p>
     </div>
   )
 }

@@ -39,7 +39,7 @@ export default function ContactContent() {
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-3">{t.heroEyebrow}</p>
             <h1 className="font-serif text-5xl md:text-6xl text-ink leading-tight mb-4">{t.heroTitle}</h1>
-            <p className="text-ink/60 max-w-xl text-base leading-relaxed">{t.heroSubtitle}</p>
+            <p className="text-ink/75 max-w-xl text-base leading-relaxed">{t.heroSubtitle}</p>
           </motion.div>
         </div>
       </section>
@@ -64,7 +64,7 @@ export default function ContactContent() {
                     </svg>
                   </div>
                   <div>
-                    <p className="text-ink/40 text-xs tracking-wide uppercase mb-1">{label}</p>
+                    <p className="text-ink/65 text-xs tracking-wide uppercase mb-1">{label}</p>
                     {href ? (
                       <a href={href} className="text-ink/80 text-sm hover:text-gold transition-colors cursor-pointer whitespace-pre-line">
                         {value}
@@ -84,7 +84,7 @@ export default function ContactContent() {
                 className="bg-surface shadow-card border border-gold/20 rounded-xl px-5 py-5"
               >
                 <p className="text-ink font-serif text-lg mb-1">{t.videoCallTitle}</p>
-                <p className="text-ink/50 text-sm mb-4">{t.videoCallDesc}</p>
+                <p className="text-ink/75 text-sm mb-4">{t.videoCallDesc}</p>
                 <a
                   href={CALENDLY_URL}
                   target="_blank"
@@ -136,7 +136,7 @@ export default function ContactContent() {
                 className="bg-surface shadow-card border border-gold/15 rounded-xl p-8"
               >
                 <p className="font-serif text-2xl text-ink mb-2">{t.formTitle}</p>
-                <p className="text-ink/50 text-sm mb-8">{t.formSubtitle}</p>
+                <p className="text-ink/75 text-sm mb-8">{t.formSubtitle}</p>
                 <ContactForm />
               </motion.div>
             </div>

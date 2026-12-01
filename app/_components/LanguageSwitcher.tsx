@@ -29,13 +29,13 @@ export default function LanguageSwitcher() {
             className={`cursor-pointer font-sans tracking-wider transition-colors duration-200 ${
               currentLang === lang.code
                 ? 'text-gold'
-                : 'text-ink/50 hover:text-ink/80'
+                : 'text-ink/75 hover:text-ink/80'
             }`}
             aria-label={`Switch to ${lang.label}`}
           >
             {lang.label}
           </button>
-          {i < langs.length - 1 && <span className="text-ink/20">|</span>}
+          {i < langs.length - 1 && <span className="text-ink/65">|</span>}
         </span>
       ))}
     </div>

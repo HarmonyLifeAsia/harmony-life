@@ -36,7 +36,7 @@ export default function ContactForm({ projectName, compact = false }: ContactFor
 
   const inputClass =
     'w-full bg-field border border-gold/30 text-ink text-sm px-4 py-3 rounded-sm placeholder:text-ink/30 focus:outline-none focus:border-gold/60 transition-colors'
-  const labelClass = 'block text-ink/50 text-xs tracking-wide uppercase mb-1.5'
+  const labelClass = 'block text-ink/75 text-xs tracking-wide uppercase mb-1.5'
 
   if (submitted) {
     return (
@@ -47,7 +47,7 @@ export default function ContactForm({ projectName, compact = false }: ContactFor
           </svg>
         </div>
         <h3 className="font-serif text-2xl text-ink mb-2">{t.successTitle}</h3>
-        <p className="text-ink/60 text-sm">{t.successText}</p>
+        <p className="text-ink/75 text-sm">{t.successText}</p>
       </motion.div>
     )
   }
@@ -65,7 +65,7 @@ export default function ContactForm({ projectName, compact = false }: ContactFor
 
       {projectName && (
         <div className="bg-gold/10 border border-gold/30 rounded-sm px-4 py-3">
-          <p className="text-gold/80 text-xs tracking-wide">{t.enquiryAbout} <span className="font-medium">{projectName}</span></p>
+          <p className="text-gold text-xs tracking-wide">{t.enquiryAbout} <span className="font-medium">{projectName}</span></p>
         </div>
       )}
 
@@ -121,7 +121,7 @@ export default function ContactForm({ projectName, compact = false }: ContactFor
         {t.submit}
       </button>
 
-      <p className="text-ink/25 text-xs text-center">{t.privacy}</p>
+      <p className="text-ink/65 text-xs text-center">{t.privacy}</p>
     </form>
   )
 }

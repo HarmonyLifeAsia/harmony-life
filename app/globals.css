@@ -19,7 +19,7 @@
   --color-onscrim: #F5F0E8;
   --color-onscrim-gold: #C9A876;
   --color-onscrim-gold-light: #DFC49A;
-  --color-gold: #8F7140;
+  --color-gold: #7C6136; /* 1.12.2026: ciemniejszy brąz, kontrast ≥4,5:1 także na sand */
   --color-gold-light: #A8894F;
   --color-gold-dark: #6F5630;
   --color-ink: #1B1B2F;
