@@ -18,6 +18,8 @@ Projekt Harmony Life Wellness usunięty ze strony (1.12.2026). Harmony Life One 
 
 Jasna wersja strony (1.12.2026, decyzja Roberta po makiecie): jedyna wersja, bez przełącznika. Tokeny semantyczne w `app/globals.css`: `primary` (len), `ink` (tekst, dawniej `cream`), `gold` (brąz w tekście), `surface`/`surface-soft` (karty), `sand` (pasma sekcji), `field` (pola), `btn`/`btn-text` (przycisk główny), cienie `shadow-card`/`lift`/`float`/`modal`. Stałe kolory nad wideo i zdjęciami: `scrim`/`onscrim`/`onscrim-gold`. Klasa `.dark-island` (stopka, sticky CTA) przełącza tokeny na dawną ciemną paletę. Nawigacja jest przezroczysta tylko na trasach z ciemnym hero (regex w `Navigation.tsx`).
 
+Audyt całej strony w nocy 1/2.12.2026: raport `docs/audyt/2026-12-02-audyt-strony.md` (ustalenia, decyzje Roberta, lista commitów). Poprawki z audytu siedzą w osobnych commitach na `main` i czekają na „publikuj”; przed pracą sprawdź `git log origin/main..main`. Adresy profili społecznościowych w `SOCIAL_LINKS` (`app/_data/site.ts`), puste = ikona ukryta. Piksel Meta ładuje `MetaPixel.tsx` dopiero po zgodzie z banera. Canonical i hreflang stron robi `app/_i18n/seo.ts` (`localizedAlternates`, `plOnlyAlternates`); nowa strona dostaje je w `generateMetadata`. Kontrast: tekst pomocniczy minimum `text-ink/65`, złoto `#7C6136`.
+
 ## Zasady
 
 - Treści inwestycyjne: żadnych obietnic zwrotu, procentów ani gwarancji bez akceptacji prawnika (zasada ze skilla `glos-harmony-life`).
