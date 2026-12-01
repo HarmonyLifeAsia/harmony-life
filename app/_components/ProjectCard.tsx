@@ -34,10 +34,10 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-50px' }}
       transition={{ duration: 0.7, delay: index * 0.1, ease: [0.25, 0.46, 0.45, 0.94] }}
-      className="group"
+      className="group h-full"
     >
-      <Link href={`/${lang}/projects/${project.slug}`} className="block cursor-pointer">
-        <div className="relative bg-surface shadow-card border border-gold/15 rounded-lg overflow-hidden hover:border-gold/30 transition-all duration-500 hover:-translate-y-1 hover:shadow-lift">
+      <Link href={`/${lang}/projects/${project.slug}`} className="block cursor-pointer h-full">
+        <div className="relative h-full flex flex-col bg-surface shadow-card border border-gold/15 rounded-lg overflow-hidden hover:border-gold/30 transition-all duration-500 hover:-translate-y-1 hover:shadow-lift">
           <div className="relative h-56 overflow-hidden" onMouseEnter={() => setShowHover(true)}>
             <Image
               src={project.thumbnail}
@@ -74,16 +74,16 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
             </div>
           </div>
 
-          <div className="p-5">
+          <div className="p-5 flex flex-col flex-1">
             <h3 className="font-serif text-xl text-ink mb-1 group-hover:text-gold transition-colors duration-300">{project.name}</h3>
             <p className="text-gold text-xs tracking-wider mb-3">{project.tagline}</p>
             <p className="text-ink/50 text-sm leading-relaxed mb-4 line-clamp-2">{project.description}</p>
 
             {project.promoNote && (
-              <p className="mb-4 rounded-md bg-sand px-3 py-2 text-xs leading-relaxed text-ink/70">{project.promoNote}</p>
+              <p className="mb-4 rounded-md bg-[#E8771F] px-3 py-2 text-xs font-semibold leading-relaxed text-white">{project.promoNote}</p>
             )}
 
-            <div className="grid grid-cols-3 gap-3 pt-4 border-t border-gold/15">
+            <div className="mt-auto grid grid-cols-3 gap-3 pt-4 border-t border-gold/15">
               <div>
                 <p className="text-ink/30 text-[10px] uppercase tracking-wide mb-0.5">{t.beds}</p>
                 <p className="text-ink/80 text-xs font-medium">{project.bedrooms}</p>
