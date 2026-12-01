@@ -11,6 +11,10 @@ export const CALENDLY_URL =
 export const WEB3FORMS_ACCESS_KEY: string = '4e74606e-aa83-4830-b740-63b82440a3f9'
 export const MEMBERSHIP_LEADS_EMAIL = 'robert@harmonylife.asia'
 
+// Profile społecznościowe w stopce. Pusty adres = ikona ukryta.
+// 1.12.2026: adresy do potwierdzenia przez Roberta (kandydaci: instagram.com/harmonylife.asia, instagram.com/robert_samui).
+export const SOCIAL_LINKS = { instagram: '', facebook: '', linkedin: '' }
+
 // Strona VSL (/film) — reklamy kierujące na film promocyjny.
 // WHATSAPP_PHONE: pełny numer z kierunkowym, same cyfry (np. '66XXXXXXXXX' lub '48XXXXXXXXX').
 // Po wysłaniu formularza lead jest przekierowany prosto do rozmowy na WhatsApp.
