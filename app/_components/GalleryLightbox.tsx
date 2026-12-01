@@ -63,6 +63,8 @@ export default function GalleryLightbox({ images, projectName }: Props) {
             >
               <img
                 src={images[1]}
+                loading="lazy"
+                decoding="async"
                 alt={`${projectName} — interior`}
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />
@@ -75,6 +77,8 @@ export default function GalleryLightbox({ images, projectName }: Props) {
             >
               <img
                 src={images[2]}
+                loading="lazy"
+                decoding="async"
                 alt={`${projectName} — detail`}
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />
@@ -89,6 +93,8 @@ export default function GalleryLightbox({ images, projectName }: Props) {
           >
             <img
               src={img}
+              loading="lazy"
+              decoding="async"
               alt={`${projectName} — photo ${i + 4}`}
               className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
             />
