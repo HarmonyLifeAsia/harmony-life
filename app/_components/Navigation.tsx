@@ -42,10 +42,7 @@ export default function Navigation() {
 
   return (
     <>
-      <motion.header
-        initial={{ y: -100, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.6, ease: 'easeOut' }}
+      <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${solid ? 'bg-primary/95 backdrop-blur-md shadow-float' : 'bg-transparent'} ${scrolled ? 'py-3' : 'py-5'}`}
       >
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
@@ -100,7 +97,7 @@ export default function Navigation() {
             <motion.span animate={menuOpen ? { rotate: -45, y: -7 } : { rotate: 0, y: 0 }} transition={{ duration: 0.25 }} className={`block w-6 h-px ${solid ? 'bg-ink' : 'bg-onscrim'}`} />
           </button>
         </div>
-      </motion.header>
+      </header>
 
       <AnimatePresence>
         {menuOpen && (
