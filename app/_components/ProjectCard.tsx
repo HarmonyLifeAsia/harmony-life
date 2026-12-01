@@ -1,6 +1,5 @@
 'use client'
 
-import { useState } from 'react'
 import { motion } from 'framer-motion'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -26,7 +25,6 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
   const dict = useDict()
   const t = dict.projects
   const project = localizeProject(rawProject, dict)
-  const [showHover, setShowHover] = useState(false)
 
   return (
     <motion.div
@@ -37,8 +35,8 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
       className="group h-full"
     >
       <Link href={`/${lang}/projects/${project.slug}`} className="block cursor-pointer h-full">
-        <div className="relative h-full flex flex-col bg-surface shadow-card border border-gold/15 rounded-lg overflow-hidden hover:border-gold/30 transition-all duration-500 hover:-translate-y-1 hover:shadow-lift">
-          <div className="relative h-56 overflow-hidden" onMouseEnter={() => setShowHover(true)}>
+        <div className="relative h-full flex flex-col bg-surface shadow-card border border-gold/15 rounded-lg overflow-hidden hover:border-gold/30 transition-all duration-500 hover:shadow-lift">
+          <div className="relative h-56 overflow-hidden">
             <Image
               src={project.thumbnail}
               alt={project.name}
@@ -46,7 +44,7 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
               sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 33vw"
               className="object-cover transition-all duration-700 group-hover:scale-110 group-hover:opacity-0"
             />
-            {showHover && project.images[3] && (
+            {project.images[3] && (
               <Image
                 src={project.images[3]}
                 alt={`${project.name} — interior`}
