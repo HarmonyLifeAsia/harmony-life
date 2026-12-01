@@ -18,15 +18,14 @@ export default function ProjectHero({ project }: ProjectHeroProps) {
           <div className="absolute inset-0">
             <img src={heroBg} alt={project.name} className="w-full h-full object-cover" />
           </div>
-          <div className="absolute inset-0 bg-gradient-to-r from-shade/90 via-shade/70 to-shade/40" />
-          <div className="absolute inset-0 bg-gradient-to-t from-shade via-transparent to-shade/60" />
+          <div className="absolute inset-0 bg-gradient-to-r from-shade/60 via-shade/30 to-shade/0" />
+          <div className="absolute inset-0 bg-gradient-to-t from-shade/40 via-transparent to-shade/10" />
         </>
       ) : (
         <div className="absolute inset-0" style={{ background: `linear-gradient(160deg, ${project.gradientFrom}, #1a1a2e)` }} />
       )}
-      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-b from-transparent to-primary" />
 
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="max-w-7xl mx-auto relative z-10 [text-shadow:0_1px_18px_rgba(0,0,0,0.45)]">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
