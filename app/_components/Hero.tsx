@@ -36,8 +36,8 @@ export default function Hero() {
       {/* Tablet/desktop: looping YouTube background (clean segment) */}
       <HeroVideo />
 
-      {/* Navy shadow — strongest at bottom-left, fading to top-right (stays dark in light mode) */}
-      <div className="absolute inset-0 bg-gradient-to-tr from-scrim via-scrim/60 to-scrim/15" />
+      {/* Black shade — strongest at bottom-left, fading to top-right (stays dark in light mode) */}
+      <div className="absolute inset-0 bg-gradient-to-tr from-shade via-shade/60 to-shade/15" />
 
       <motion.div
         style={{ y: textY, opacity }}

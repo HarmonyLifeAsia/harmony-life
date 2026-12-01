@@ -152,7 +152,7 @@ export default function CinematicTour({ lang }: Props) {
         {/* Soft shadow only in the bottom-left corner (behind the captions); rest stays clean. */}
         <div
           className="absolute inset-0 pointer-events-none z-10"
-          style={{ background: 'radial-gradient(115% 100% at 0% 100%, rgba(26,26,46,0.85) 0%, rgba(26,26,46,0.45) 20%, rgba(26,26,46,0) 52%)' }}
+          style={{ background: 'radial-gradient(115% 100% at 0% 100%, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.45) 20%, rgba(0,0,0,0) 52%)' }}
         />
 
         {scenes.map((scene, i) => {

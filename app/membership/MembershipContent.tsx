@@ -67,7 +67,7 @@ export default function MembershipContent() {
       <section className="relative min-h-[88vh] flex items-center px-6 overflow-hidden">
         <div className="absolute inset-0">
           <img src="/images/projects/solaya/v2/02-osiedle-morze.webp" alt="" aria-hidden="true" fetchPriority="high" decoding="async" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-scrim via-scrim/75 to-scrim/55" />
+          <div className="absolute inset-0 bg-gradient-to-t from-shade via-shade/75 to-shade/55" />
         </div>
         <div className="max-w-3xl mx-auto relative z-10 text-center">
           <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="text-onscrim-gold text-xs tracking-[0.35em] uppercase font-sans mb-5">
@@ -148,7 +148,7 @@ export default function MembershipContent() {
       <section className="dark-island relative px-6 py-28 overflow-hidden">
         <div className="absolute inset-0">
           <img src="/images/projects/solaya/v2/03-osiedle-widok.webp" alt="" aria-hidden="true" loading="lazy" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-primary/85" />
+          <div className="absolute inset-0 bg-shade/85" />
         </div>
         <div className="max-w-4xl mx-auto relative z-10 text-center">
           <motion.p {...fade} className="text-onscrim-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Investor Days</motion.p>
@@ -194,7 +194,7 @@ export default function MembershipContent() {
       <section className="dark-island relative px-6 py-28 overflow-hidden">
         <div className="absolute inset-0">
           <img src="/images/projects/solaya/v2/04-osiedle-rzedy.webp" alt="" aria-hidden="true" loading="lazy" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-primary/85" />
+          <div className="absolute inset-0 bg-shade/85" />
         </div>
         <div className="max-w-3xl mx-auto relative z-10 text-center">
           <motion.h2 {...fade} className="font-serif text-3xl md:text-5xl text-onscrim leading-tight mb-5">Wejdź do kręgu</motion.h2>

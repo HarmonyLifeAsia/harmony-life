@@ -12,7 +12,8 @@
 @theme {
   --color-primary: #F4EEE4;
   --color-primary-light: #FFFFFF;
-  /* Fixed dark scrim for image/video overlays */
+  /* Fixed dark colors on media: shade = czarne przyciemnienie zdjęć i wideo, scrim = granat pod tekstem i na przyciskach */
+  --color-shade: #000000;
   --color-scrim: #1a1a2e;
   /* Fixed colors for content sitting on top of a scrim */
   --color-onscrim: #F5F0E8;

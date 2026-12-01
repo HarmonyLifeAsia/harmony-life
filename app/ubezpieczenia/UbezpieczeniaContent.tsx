@@ -76,7 +76,7 @@ export default function UbezpieczeniaContent() {
       <section className="relative min-h-[88vh] flex items-center px-6 overflow-hidden">
         <div className="absolute inset-0">
           <img src="/images/hero/bg.webp" alt="" aria-hidden="true" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-scrim via-scrim/70 to-scrim/55" />
+          <div className="absolute inset-0 bg-gradient-to-t from-shade via-shade/70 to-shade/55" />
         </div>
         <div className="max-w-3xl mx-auto relative z-10 text-center">
           <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="text-onscrim-gold text-xs tracking-[0.35em] uppercase font-sans mb-5">
