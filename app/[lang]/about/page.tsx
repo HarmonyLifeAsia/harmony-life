@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getDictionary, hasLocale } from '../../_i18n/dictionaries'
 import AboutContent from '../../about/AboutContent'
+import { localizedAlternates, OG_LOCALE } from '../../_i18n/seo'
 
 export async function generateMetadata({
   params,
@@ -11,7 +12,12 @@ export async function generateMetadata({
   const { lang } = await params
   if (!hasLocale(lang)) return {}
   const dict = await getDictionary(lang)
-  return { title: dict.about.heroTitle }
+  return {
+    title: dict.about.heroTitle,
+    description: dict.about.heroSubtitle,
+    alternates: localizedAlternates(lang, '/about'),
+    openGraph: { locale: OG_LOCALE[lang] },
+  }
 }
 
 export default async function AboutPage({

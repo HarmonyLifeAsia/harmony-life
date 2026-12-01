@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
+import { localizedAlternates, OG_LOCALE } from '../../../../_i18n/seo'
 import { hasLocale, locales } from '../../../../_i18n/dictionaries'
 import { SITE_URL } from '../../../../_data/site'
 import {
@@ -25,11 +26,11 @@ export async function generateMetadata({
   const c = OASIS_MODEL_COPY[lang as OasisModelLocale]
   const url = `${SITE_URL}/${lang}/projects/harmony-life-oasis/model`
   return {
-    title: `${c.metaTitle} | Harmony Life`,
+    title: c.metaTitle,
     description: c.metaDescription,
-    alternates: { canonical: url },
+    alternates: localizedAlternates(lang, '/projects/harmony-life-oasis/model'),
     openGraph: {
-      type: 'website', url, siteName: 'Harmony Life',
+      type: 'website', url, siteName: 'Harmony Life', locale: OG_LOCALE[lang],
       title: c.metaTitle, description: c.metaDescription,
     },
   }

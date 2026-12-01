@@ -5,6 +5,7 @@ import { visibleProjects, getProjectBySlug } from '../../../_data/projects'
 import { localizeProject, statusLabel, formatUnits } from '../../../_data/localizeProject'
 import { CALENDLY_URL, SITE_URL } from '../../../_data/site'
 import { getDictionary, hasLocale } from '../../../_i18n/dictionaries'
+import { localizedAlternates, OG_LOCALE } from '../../../_i18n/seo'
 import ContactForm from '../../../_components/ContactForm'
 import GalleryLightbox from '../../../_components/GalleryLightbox'
 import MediaGallery from '../../../_components/MediaGallery'
@@ -53,11 +54,19 @@ export async function generateMetadata({
     }
   }
 
-  const project = hasLocale(lang) ? localizeProject(raw, await getDictionary(lang)) : raw
+  if (!hasLocale(lang)) return {}
+  const project = localizeProject(raw, await getDictionary(lang))
   return {
-    title: `${project.name} | Harmony Life`,
+    title: project.name,
     description: project.description,
-    openGraph: { title: `${project.name} | Harmony Life`, description: project.description },
+    alternates: localizedAlternates(lang, `/projects/${slug}`),
+    openGraph: {
+      title: `${project.name} | Harmony Life`,
+      description: project.description,
+      locale: OG_LOCALE[lang],
+      url: `${SITE_URL}/${lang}/projects/${slug}`,
+      images: [{ url: `${SITE_URL}${raw.thumbnail}`, alt: project.name }],
+    },
   }
 }
 

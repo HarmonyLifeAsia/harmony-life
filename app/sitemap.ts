@@ -5,7 +5,8 @@ import { visibleProjects } from './_data/projects'
 
 // Every page × every locale. Keeps Google pointed at harmonylife.co.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPaths = ['', '/guide', '/partners', '/about', '/contact', '/privacy']
+  // /partners i /privacy mają noindex, więc nie trafiają do sitemapy.
+  const staticPaths = ['', '/guide', '/about', '/contact']
   const projectPaths = visibleProjects.map((p) => `/projects/${p.slug}`)
   const allPaths = [...staticPaths, ...projectPaths, '/projects/harmony-life-oasis/model']
 
@@ -14,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/${lang}${path}`,
       changeFrequency: 'monthly' as const,
       priority: path === '' ? 1 : 0.7,
+      alternates: { languages: Object.fromEntries(locales.map((l) => [l, `${SITE_URL}/${l}${path}`])) },
     }))
   )
 

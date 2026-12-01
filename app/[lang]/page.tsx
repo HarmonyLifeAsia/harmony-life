@@ -15,6 +15,7 @@ import ContactForm from '../_components/ContactForm'
 import NewsletterSection from '../_components/NewsletterSection'
 import { visibleProjects } from '../_data/projects'
 import { CONTACT_EMAIL } from '../_data/site'
+import { localizedAlternates, OG_LOCALE } from '../_i18n/seo'
 
 export async function generateMetadata({
   params,
@@ -33,7 +34,8 @@ export async function generateMetadata({
   return {
     title,
     description: dict.hero.subtitle,
-    openGraph: { locale: lang === 'pl' ? 'pl_PL' : lang === 'de' ? 'de_DE' : 'en_US' },
+    alternates: localizedAlternates(lang),
+    openGraph: { locale: OG_LOCALE[lang] },
   }
 }
 

@@ -1,5 +1,6 @@
 // Single source of truth for site-wide contact + booking details.
-export const SITE_URL = 'https://harmonylife.co'
+// Adres kanoniczny z www (apex harmonylife.co przekierowuje 308 na www).
+export const SITE_URL = 'https://www.harmonylife.co'
 export const CONTACT_EMAIL = 'office@harmonylife.asia'
 export const CALENDLY_URL =
   'https://calendly.com/robert-samui/spotkanie-inwestycyjne-harmony-life'

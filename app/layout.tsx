@@ -39,10 +39,6 @@ export const metadata: Metadata = {
     index: true, follow: true,
     googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
   },
-  alternates: {
-    canonical: '/',
-    languages: { 'pl-PL': '/pl', 'en-US': '/en', 'de-DE': '/de' },
-  },
   openGraph: {
     type: 'website',
     siteName: 'Harmony Life',

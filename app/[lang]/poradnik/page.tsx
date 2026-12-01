@@ -2,10 +2,12 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { hasLocale } from '../../_i18n/dictionaries'
 import CopyPrompt from '../../_components/CopyPrompt'
+import { plOnlyAlternates } from '../../_i18n/seo'
 
 export const metadata: Metadata = {
   title: 'Jak zbudować nowoczesną stronę dla swojego biznesu z AI — przewodnik',
   description: 'Uniwersalny przewodnik krok po kroku: jak z pomocą AI zbudować i wdrożyć profesjonalną stronę dla dowolnego biznesu. Gotowe prompty do skopiowania i linki do narzędzi.',
+  alternates: plOnlyAlternates('/poradnik'),
 }
 
 function A({ href, children }: { href: string; children: React.ReactNode }) {
