@@ -23,7 +23,7 @@ export default function Navigation() {
     { label: dict.nav.projects, href: `/${lang}/#projects` },
     // { label: 'Membership', href: `/pl/membership`, highlight: true }, // ukryte na razie
     { label: dict.nav.guide, href: `/${lang}/guide` },
-    { label: dict.nav.partners, href: `/${lang}/partners` },
+    // { label: dict.nav.partners, href: `/${lang}/partners` }, // ukryte 1.12.2026 (strona dostępna z linku)
     { label: dict.nav.about, href: `/${lang}/about` },
     { label: dict.nav.contact, href: `/${lang}/contact` },
   ]

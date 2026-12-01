@@ -14,7 +14,12 @@ export async function generateMetadata({
   const { lang } = await params
   if (!hasLocale(lang)) return {}
   const dict = await getDictionary(lang)
-  return { title: dict.partners.metaTitle, description: withRates(dict.partners.metaDescription, lang) }
+  return {
+    title: dict.partners.metaTitle,
+    description: withRates(dict.partners.metaDescription, lang),
+    // Strona ukryta z menu (1.12.2026): dostępna tylko z bezpośredniego linku, bez indeksowania.
+    robots: { index: false, follow: false },
+  }
 }
 
 export default async function PartnersPage({

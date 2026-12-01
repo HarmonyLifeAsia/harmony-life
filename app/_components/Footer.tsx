@@ -53,7 +53,7 @@ export default function Footer() {
                 { label: nav.projects, href: `/${lang}/#projects` },
                 // { label: 'Membership', href: `/pl/membership` }, // ukryte na razie
                 { label: nav.about, href: `/${lang}/about` },
-                { label: nav.partners, href: `/${lang}/partners` },
+                // { label: nav.partners, href: `/${lang}/partners` }, // ukryte 1.12.2026
                 { label: nav.insurance, href: `/pl/ubezpieczenia` },
                 { label: nav.contact, href: `/${lang}/contact` },
               ].map(({ label, href }) => (
