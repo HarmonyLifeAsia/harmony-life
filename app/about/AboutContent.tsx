@@ -32,11 +32,12 @@ export default function AboutContent() {
     { icon: valueIcons[3], title: t.value4Title, description: t.value4Desc },
   ]
 
+  // Nazwiska zespołu do uzupełnienia przez Roberta (1.12.2026); bez nazwiska karta pokazuje samą rolę.
   const team = [
     { name: 'Robert Szymański', role: t.teamFounderRole, bio: t.teamFounderBio },
-    { name: 'Team Member', role: t.teamMember2Role, bio: t.teamMember2Bio },
-    { name: 'Team Member', role: t.teamMember3Role, bio: t.teamMember3Bio },
-    { name: 'Team Member', role: t.teamMember4Role, bio: t.teamMember4Bio },
+    { name: '', role: t.teamMember2Role, bio: t.teamMember2Bio },
+    { name: '', role: t.teamMember3Role, bio: t.teamMember3Bio },
+    { name: '', role: t.teamMember4Role, bio: t.teamMember4Bio },
   ]
 
   const founderBullets = [t.founderBullet1, t.founderBullet2, t.founderBullet3, t.founderBullet4]
@@ -189,7 +190,7 @@ export default function AboutContent() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {team.map((member, i) => (
               <motion.div
-                key={member.name + i}
+                key={member.role + i}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -204,8 +205,14 @@ export default function AboutContent() {
                     className="object-cover group-hover:opacity-90 transition-opacity"
                   />
                 </div>
-                <p className="text-ink font-medium text-sm">{member.name}</p>
-                <p className="text-gold text-xs mt-0.5">{member.role}</p>
+                {member.name ? (
+                  <>
+                    <p className="text-ink font-medium text-sm">{member.name}</p>
+                    <p className="text-gold text-xs mt-0.5">{member.role}</p>
+                  </>
+                ) : (
+                  <p className="text-ink font-medium text-sm">{member.role}</p>
+                )}
                 <p className="text-ink/45 text-xs mt-2 leading-relaxed">{member.bio}</p>
               </motion.div>
             ))}
@@ -243,7 +250,8 @@ export default function AboutContent() {
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-sm">
               {[
                 { label: t.companyNameLabel, value: 'Harmony Life Samui Co., Ltd.' },
-                { label: t.companyRegLabel, value: 'Thai Company Registration TBA' },
+                // [DO SPRAWDZENIA] numer rejestru jak na stronie Oasis; polityka prywatności podaje 08455670210090 (14 cyfr).
+                { label: t.companyRegLabel, value: '0845567021090' },
                 { label: t.companyOfficeLabel, value: 'Bo Phut, Koh Samui, Surat Thani 84320' },
                 { label: t.companyContactLabel, value: CONTACT_EMAIL },
               ].map(({ label, value }) => (
