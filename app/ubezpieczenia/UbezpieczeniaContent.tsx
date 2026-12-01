@@ -30,18 +30,18 @@ function Icon({ name }: { name: InsuranceProduct['icon'] }) {
 
 function Card({ p }: { p: InsuranceProduct }) {
   return (
-    <motion.div {...fade} className="flex flex-col bg-charcoal/30 border border-gold/12 rounded-xl p-6 hover:border-gold/30 transition-colors duration-300">
-      <div className="w-12 h-12 rounded-full border border-gold/25 flex items-center justify-center mb-5">
+    <motion.div {...fade} className="flex flex-col bg-surface shadow-card border border-gold/20 rounded-xl p-6 hover:border-gold/30 transition-colors duration-300">
+      <div className="w-12 h-12 rounded-full border border-gold/30 flex items-center justify-center mb-5">
         <Icon name={p.icon} />
       </div>
-      <h3 className="font-serif text-xl text-cream mb-2 leading-snug">{p.title}</h3>
-      <p className="text-cream/55 text-sm leading-relaxed mb-6 flex-1">{p.desc}</p>
+      <h3 className="font-serif text-xl text-ink mb-2 leading-snug">{p.title}</h3>
+      <p className="text-ink/55 text-sm leading-relaxed mb-6 flex-1">{p.desc}</p>
       <a
         href={p.href}
         target="_blank"
         rel="sponsored noopener noreferrer"
         aria-label={`${p.cta} — ${p.title} (otwiera KioskPolis.pl w nowej karcie)`}
-        className="inline-flex items-center justify-center gap-2 bg-gold text-primary text-sm font-medium tracking-wider uppercase px-5 py-3 rounded-md hover:bg-gold-light transition-colors duration-300 cursor-pointer"
+        className="inline-flex items-center justify-center gap-2 bg-btn text-btn-text text-sm font-medium tracking-wider uppercase px-5 py-3 rounded-md hover:bg-btn-hover transition-colors duration-300 cursor-pointer"
       >
         {p.cta}
         <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -98,12 +98,12 @@ export default function UbezpieczeniaContent() {
       {/* C. Trust */}
       <section className="px-6 py-20">
         <motion.div {...fade} className="max-w-3xl mx-auto text-center">
-          <p className="text-cream/70 text-lg leading-relaxed">
+          <p className="text-ink/70 text-lg leading-relaxed">
             Polisy kupujesz bezpośrednio u <span className="text-gold">KioskPolis.pl</span> — licencjonowanego pośrednika ubezpieczeniowego. My pomagamy Ci tylko wybrać ochronę dopasowaną do wyjazdu na wyspę i wynajmu auta. Klikając z tej strony nie płacisz ani złotówki więcej.
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             {MICRO.map((m) => (
-              <span key={m} className="inline-flex items-center gap-2 border border-gold/20 rounded-full px-4 py-2 text-cream/70 text-sm">
+              <span key={m} className="inline-flex items-center gap-2 border border-gold/30 rounded-full px-4 py-2 text-ink/70 text-sm">
                 <span className="w-1.5 h-1.5 rounded-full bg-gold" /> {m}
               </span>
             ))}
@@ -116,7 +116,7 @@ export default function UbezpieczeniaContent() {
         <div className="max-w-6xl mx-auto space-y-16">
           {INSURANCE_ZONES.map((zone) => (
             <div key={zone.group}>
-              <motion.h2 {...fade} className="font-serif text-2xl md:text-3xl text-cream mb-8">{zone.title}</motion.h2>
+              <motion.h2 {...fade} className="font-serif text-2xl md:text-3xl text-ink mb-8">{zone.title}</motion.h2>
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {INSURANCE_PRODUCTS.filter((p) => p.group === zone.group).map((p) => (
                   <Card key={p.title} p={p} />
@@ -128,15 +128,15 @@ export default function UbezpieczeniaContent() {
       </section>
 
       {/* E. How it works */}
-      <section className="px-6 py-20 mt-8" style={{ background: 'linear-gradient(160deg, #252542, #1a1a2e)' }}>
+      <section className="px-6 py-20 mt-8 bg-sand">
         <div className="max-w-5xl mx-auto">
-          <motion.h2 {...fade} className="font-serif text-3xl text-cream text-center mb-12">Jak to działa</motion.h2>
+          <motion.h2 {...fade} className="font-serif text-3xl text-ink text-center mb-12">Jak to działa</motion.h2>
           <div className="grid md:grid-cols-3 gap-8">
             {STEPS.map((s) => (
               <motion.div key={s.n} {...fade} className="text-center">
                 <div className="w-12 h-12 rounded-full border border-gold/40 text-gradient-gold font-serif text-xl flex items-center justify-center mx-auto mb-5">{s.n}</div>
-                <h3 className="font-serif text-xl text-cream mb-2">{s.title}</h3>
-                <p className="text-cream/55 text-sm leading-relaxed max-w-xs mx-auto">{s.text}</p>
+                <h3 className="font-serif text-xl text-ink mb-2">{s.title}</h3>
+                <p className="text-ink/55 text-sm leading-relaxed max-w-xs mx-auto">{s.text}</p>
               </motion.div>
             ))}
           </div>
@@ -146,24 +146,24 @@ export default function UbezpieczeniaContent() {
       {/* F. FAQ */}
       <section className="px-6 py-20">
         <div className="max-w-3xl mx-auto">
-          <motion.h2 {...fade} className="font-serif text-3xl text-cream mb-8 text-center">Najczęstsze pytania</motion.h2>
+          <motion.h2 {...fade} className="font-serif text-3xl text-ink mb-8 text-center">Najczęstsze pytania</motion.h2>
           <div className="space-y-2">
             {FAQ.map((item, i) => {
               const open = openFaq === i
               return (
-                <div key={i} className="border border-gold/12 rounded-lg overflow-hidden bg-charcoal/20">
+                <div key={i} className="border border-gold/20 rounded-lg overflow-hidden bg-surface-soft">
                   <button
                     type="button"
                     onClick={() => setOpenFaq(open ? null : i)}
                     aria-expanded={open}
-                    className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left hover:bg-white/5 transition-colors cursor-pointer"
+                    className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left hover:bg-field-hover transition-colors cursor-pointer"
                   >
-                    <span className="text-cream text-sm md:text-base font-medium">{item.q}</span>
+                    <span className="text-ink text-sm md:text-base font-medium">{item.q}</span>
                     <span className={`text-gold text-xl leading-none transition-transform duration-300 flex-shrink-0 ${open ? 'rotate-45' : ''}`}>+</span>
                   </button>
                   <div className={`grid transition-all duration-300 ${open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
                     <div className="overflow-hidden">
-                      <p className="px-5 pb-4 text-cream/60 text-sm leading-relaxed">{item.a}</p>
+                      <p className="px-5 pb-4 text-ink/60 text-sm leading-relaxed">{item.a}</p>
                     </div>
                   </div>
                 </div>
@@ -176,7 +176,7 @@ export default function UbezpieczeniaContent() {
       {/* G. Disclaimer */}
       <section className="px-6 pb-20">
         <div className="max-w-3xl mx-auto">
-          <p className="text-cream/40 text-xs leading-relaxed border-t border-gold/10 pt-6">
+          <p className="text-ink/40 text-xs leading-relaxed border-t border-gold/15 pt-6">
             Harmony Life występuje wyłącznie jako partner polecający KioskPolis.pl. Nie jesteśmy ubezpieczycielem ani pośrednikiem ubezpieczeniowym. Sprzedaż, obsługę i wypłatę świadczeń prowadzi KioskPolis.pl oraz wybrany ubezpieczyciel. Linki na tej stronie są linkami afiliacyjnymi.
           </p>
         </div>

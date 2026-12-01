@@ -27,21 +27,21 @@ export default function OasisMedia({ o, cf, lang }: { o: Record<string, string>;
 
       {/* Development gallery */}
       <div>
-        <p className="font-serif text-2xl text-cream mb-6">{o.mainGalleryTitle}</p>
+        <p className="font-serif text-2xl text-ink mb-6">{o.mainGalleryTitle}</p>
         <MediaGallery images={OASIS_MAIN_GALLERY} alt="Harmony Life Oasis" placeholderLabel={o.imageComing} />
       </div>
 
       {/* Villa types */}
       <div>
         <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-3">{o.villaTypesSubtitle}</p>
-        <p className="font-serif text-2xl text-cream mb-8">{o.villaTypesTitle}</p>
+        <p className="font-serif text-2xl text-ink mb-8">{o.villaTypesTitle}</p>
         <div className="space-y-14">
           {OASIS_VILLAS.map((v) => (
-            <div key={v.id} className="border-t border-gold/10 pt-8 first:border-0 first:pt-0">
-              <h3 className="font-serif text-xl text-cream mb-1">{o[v.nameKey]}</h3>
+            <div key={v.id} className="border-t border-gold/15 pt-8 first:border-0 first:pt-0">
+              <h3 className="font-serif text-xl text-ink mb-1">{o[v.nameKey]}</h3>
               <OasisVillaSpecs villa={v} lang={lang} />
 
-              <p className="text-cream/40 text-[10px] tracking-widest uppercase mb-2">{o.floorPlanLabel}</p>
+              <p className="text-ink/40 text-[10px] tracking-widest uppercase mb-2">{o.floorPlanLabel}</p>
               <div className="mb-6">
                 <MediaGallery
                   images={v.floorPlans}
@@ -52,7 +52,7 @@ export default function OasisMedia({ o, cf, lang }: { o: Record<string, string>;
                 />
               </div>
 
-              <p className="text-cream/40 text-[10px] tracking-widest uppercase mb-2">{o.visualsLabel}</p>
+              <p className="text-ink/40 text-[10px] tracking-widest uppercase mb-2">{o.visualsLabel}</p>
               <MediaGallery images={v.images} alt={o[v.nameKey]} placeholderLabel={o.imageComing} cols="grid-cols-2 md:grid-cols-4" />
 
               <VillaQuickContact
@@ -81,16 +81,16 @@ export default function OasisMedia({ o, cf, lang }: { o: Record<string, string>;
 
       {/* Construction progress */}
       <div>
-        <p className="font-serif text-2xl text-cream mb-1">{o.constructionTitle}</p>
-        <p className="text-cream/40 text-sm mb-6">{o.constructionAsOf} {OASIS_CONSTRUCTION_DATE}</p>
+        <p className="font-serif text-2xl text-ink mb-1">{o.constructionTitle}</p>
+        <p className="text-ink/40 text-sm mb-6">{o.constructionAsOf} {OASIS_CONSTRUCTION_DATE}</p>
         <MediaGallery images={OASIS_CONSTRUCTION} alt={o.constructionTitle} placeholderLabel={o.imageComing} />
       </div>
 
       {/* Video */}
       <div>
-        <p className="font-serif text-2xl text-cream mb-6">{o.videoTitle}</p>
+        <p className="font-serif text-2xl text-ink mb-6">{o.videoTitle}</p>
         {OASIS_YOUTUBE_ID ? (
-          <div className="aspect-video w-full overflow-hidden rounded-xl border border-gold/20">
+          <div className="aspect-video w-full overflow-hidden rounded-xl border border-gold/30">
             <iframe
               className="w-full h-full"
               src={`https://www.youtube.com/embed/${OASIS_YOUTUBE_ID}`}
@@ -102,8 +102,8 @@ export default function OasisMedia({ o, cf, lang }: { o: Record<string, string>;
           </div>
         ) : (
           <div
-            className="aspect-video w-full rounded-xl border border-gold/20 flex items-center justify-center"
-            style={{ background: 'linear-gradient(135deg, #1a1a2e, #252542)' }}
+            className="aspect-video w-full rounded-xl border border-gold/30 flex items-center justify-center"
+            style={{ background: 'linear-gradient(135deg, #ECE4D6, #F4EEE4)' }}
           >
             <div className="text-center">
               <div className="w-16 h-16 border border-gold/30 rounded-full flex items-center justify-center mx-auto mb-3">

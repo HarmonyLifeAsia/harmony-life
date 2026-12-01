@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { motion, AnimatePresence } from 'framer-motion'
+import { usePathname } from 'next/navigation'
 import LanguageSwitcher from './LanguageSwitcher'
 import { useDict, useLocale } from './LangProvider'
 import { CALENDLY_URL } from '../_data/site'
@@ -13,6 +14,10 @@ export default function Navigation() {
   const [menuOpen, setMenuOpen] = useState(false)
   const dict = useDict()
   const lang = useLocale()
+  const pathname = usePathname()
+  // Przezroczysty pasek tylko nad ciemnym hero (wideo lub zdjęcie ze scrimem); na jasnych stronach od razu pełne tło.
+  const darkHero = /^\/(pl|en|de)(\/(projects\/[^/]+|membership|ubezpieczenia))?\/?$/.test(pathname ?? '')
+  const solid = scrolled || !darkHero
 
   const navLinks: { label: string; href: string; highlight?: boolean }[] = [
     { label: dict.nav.projects, href: `/${lang}/#projects` },
@@ -41,11 +46,7 @@ export default function Navigation() {
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: 'easeOut' }}
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-          scrolled
-            ? 'bg-primary/95 backdrop-blur-md shadow-lg shadow-black/20 py-3'
-            : 'bg-transparent py-5'
-        }`}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${solid ? 'bg-primary/95 backdrop-blur-md shadow-float' : 'bg-transparent'} ${scrolled ? 'py-3' : 'py-5'}`}
       >
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
           <Link href={`/${lang}`} className="flex items-center gap-3 cursor-pointer">
@@ -59,8 +60,8 @@ export default function Navigation() {
               className="h-9 w-auto md:h-10"
             />
             <span className="flex flex-col leading-none">
-              <span className={`font-serif text-xl tracking-wide ${scrolled ? 'text-cream' : 'text-onscrim'}`}>Harmony Life</span>
-              <span className={`text-[10px] tracking-[0.25em] uppercase font-sans ${scrolled ? 'text-gold' : 'text-onscrim-gold'}`}>Koh Samui</span>
+              <span className={`font-serif text-xl tracking-wide ${solid ? 'text-ink' : 'text-onscrim'}`}>Harmony Life</span>
+              <span className={`text-[10px] tracking-[0.25em] uppercase font-sans ${solid ? 'text-gold' : 'text-onscrim-gold'}`}>Koh Samui</span>
             </span>
           </Link>
 
@@ -71,8 +72,8 @@ export default function Navigation() {
                 href={link.href}
                 className={`hover:text-gold text-sm tracking-wide whitespace-nowrap transition-colors duration-200 cursor-pointer ${
                   link.highlight
-                    ? (scrolled ? 'text-gold' : 'text-onscrim-gold')
-                    : (scrolled ? 'text-cream/80' : 'text-onscrim/80')
+                    ? (solid ? 'text-gold' : 'text-onscrim-gold')
+                    : (solid ? 'text-ink/80' : 'text-onscrim/80')
                 }`}
               >
                 {link.label}
@@ -82,7 +83,7 @@ export default function Navigation() {
               href={CALENDLY_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className={`border hover:bg-gold hover:text-scrim text-sm px-5 py-2 rounded-sm whitespace-nowrap transition-all duration-300 tracking-wider cursor-pointer ${scrolled ? 'border-gold/60 text-gold' : 'border-onscrim-gold/60 text-onscrim-gold'}`}
+              className={`border hover:bg-gold hover:text-scrim text-sm px-5 py-2 rounded-sm whitespace-nowrap transition-all duration-300 tracking-wider cursor-pointer ${solid ? 'border-gold/60 text-gold' : 'border-onscrim-gold/60 text-onscrim-gold'}`}
             >
               {dict.nav.bookConsultation}
             </a>
@@ -94,9 +95,9 @@ export default function Navigation() {
             className="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-[5px] cursor-pointer z-50"
             aria-label={menuOpen ? 'Close menu' : 'Open menu'}
           >
-            <motion.span animate={menuOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }} transition={{ duration: 0.25 }} className={`block w-6 h-px ${scrolled ? 'bg-cream' : 'bg-onscrim'}`} />
-            <motion.span animate={menuOpen ? { opacity: 0 } : { opacity: 1 }} transition={{ duration: 0.2 }} className={`block w-6 h-px ${scrolled ? 'bg-cream' : 'bg-onscrim'}`} />
-            <motion.span animate={menuOpen ? { rotate: -45, y: -7 } : { rotate: 0, y: 0 }} transition={{ duration: 0.25 }} className={`block w-6 h-px ${scrolled ? 'bg-cream' : 'bg-onscrim'}`} />
+            <motion.span animate={menuOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }} transition={{ duration: 0.25 }} className={`block w-6 h-px ${solid ? 'bg-ink' : 'bg-onscrim'}`} />
+            <motion.span animate={menuOpen ? { opacity: 0 } : { opacity: 1 }} transition={{ duration: 0.2 }} className={`block w-6 h-px ${solid ? 'bg-ink' : 'bg-onscrim'}`} />
+            <motion.span animate={menuOpen ? { rotate: -45, y: -7 } : { rotate: 0, y: 0 }} transition={{ duration: 0.25 }} className={`block w-6 h-px ${solid ? 'bg-ink' : 'bg-onscrim'}`} />
           </button>
         </div>
       </motion.header>
@@ -112,7 +113,7 @@ export default function Navigation() {
           >
             {navLinks.map((link, i) => (
               <motion.div key={link.href} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 + i * 0.07 }}>
-                <Link href={link.href} onClick={() => setMenuOpen(false)} className="font-serif text-3xl text-cream hover:text-gold transition-colors duration-200 cursor-pointer">
+                <Link href={link.href} onClick={() => setMenuOpen(false)} className="font-serif text-3xl text-ink hover:text-gold transition-colors duration-200 cursor-pointer">
                   {link.label}
                 </Link>
               </motion.div>

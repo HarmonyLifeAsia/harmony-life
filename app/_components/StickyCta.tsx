@@ -40,13 +40,13 @@ export default function StickyCta() {
           transition={{ duration: 0.35, ease: [0.25, 0.46, 0.45, 0.94] }}
           className="fixed bottom-4 inset-x-4 sm:inset-x-auto sm:right-6 z-40"
         >
-          <div className="mx-auto sm:mx-0 max-w-md flex items-center gap-4 rounded-xl border border-gold/25 bg-scrim/90 backdrop-blur-md px-5 py-3.5 shadow-xl shadow-black/30">
+          <div className="mx-auto sm:mx-0 max-w-md flex items-center gap-4 dark-island rounded-xl border border-gold/30 bg-scrim/90 backdrop-blur-md px-5 py-3.5 shadow-float">
             <p className="text-onscrim/85 text-sm leading-snug flex-1 hidden sm:block">{t.text}</p>
             <a
               href={CALENDLY_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 sm:flex-none text-center whitespace-nowrap bg-gold text-primary text-xs sm:text-sm font-medium tracking-wider uppercase px-5 py-2.5 rounded-md hover:bg-gold-light transition-colors cursor-pointer"
+              className="flex-1 sm:flex-none text-center whitespace-nowrap bg-btn text-btn-text text-xs sm:text-sm font-medium tracking-wider uppercase px-5 py-2.5 rounded-md hover:bg-btn-hover transition-colors cursor-pointer"
             >
               {t.button}
             </a>

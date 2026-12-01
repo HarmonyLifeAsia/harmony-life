@@ -85,7 +85,7 @@ const JSON_LD = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pl" className={`${playfair.variable} ${inter.variable}`}>
-      <body className="bg-primary text-cream font-sans antialiased grain-overlay">
+      <body className="bg-primary text-ink font-sans antialiased grain-overlay">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
         {/* Meta Pixel */}
         <Script id="meta-pixel" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: `

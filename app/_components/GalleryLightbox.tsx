@@ -109,15 +109,15 @@ export default function GalleryLightbox({ images, projectName }: Props) {
           >
             {/* Top bar */}
             <div className="absolute top-0 left-0 right-0 flex items-center justify-between px-6 py-5 z-10">
-              <p className="text-cream/40 text-xs tracking-[0.3em] uppercase font-sans">
+              <p className="text-onscrim/40 text-xs tracking-[0.3em] uppercase font-sans">
                 {projectName}
               </p>
-              <p className="text-cream/30 text-xs tracking-widest font-sans">
+              <p className="text-onscrim/30 text-xs tracking-widest font-sans">
                 {open + 1} / {images.length}
               </p>
               <button
                 onClick={() => setOpen(null)}
-                className="w-9 h-9 flex items-center justify-center text-cream/50 hover:text-cream transition-colors"
+                className="w-9 h-9 flex items-center justify-center text-onscrim/50 hover:text-onscrim transition-colors"
                 aria-label="Close"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -149,7 +149,7 @@ export default function GalleryLightbox({ images, projectName }: Props) {
             {/* Prev / Next */}
             <button
               onClick={(e) => { e.stopPropagation(); prev() }}
-              className="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 border border-white/15 rounded-full flex items-center justify-center text-cream/50 hover:text-cream hover:border-white/40 transition-all"
+              className="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 border border-white/15 rounded-full flex items-center justify-center text-onscrim/50 hover:text-onscrim hover:border-white/40 transition-all"
               aria-label="Previous"
             >
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -158,7 +158,7 @@ export default function GalleryLightbox({ images, projectName }: Props) {
             </button>
             <button
               onClick={(e) => { e.stopPropagation(); next() }}
-              className="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 border border-white/15 rounded-full flex items-center justify-center text-cream/50 hover:text-cream hover:border-white/40 transition-all"
+              className="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 border border-white/15 rounded-full flex items-center justify-center text-onscrim/50 hover:text-onscrim hover:border-white/40 transition-all"
               aria-label="Next"
             >
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

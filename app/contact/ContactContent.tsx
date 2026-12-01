@@ -28,18 +28,18 @@ export default function ContactContent() {
       {/* Hero */}
       <section
         className="relative pt-32 pb-20 px-6 overflow-hidden"
-        style={{ background: 'linear-gradient(160deg, #2a1a2e, #1a1a2e)' }}
+        style={{ background: 'linear-gradient(160deg, #ECE4D6, #F4EEE4)' }}
       >
         <div
           className="absolute inset-0"
-          style={{ backgroundImage: 'radial-gradient(ellipse at 60% 40%, rgba(201,168,118,0.07) 0%, transparent 60%)' }}
+          style={{ backgroundImage: 'radial-gradient(ellipse at 60% 40%, rgba(143,113,64,0.10) 0%, transparent 60%)' }}
         />
         <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-b from-transparent to-primary" />
         <div className="max-w-7xl mx-auto relative z-10">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-3">{t.heroEyebrow}</p>
-            <h1 className="font-serif text-5xl md:text-6xl text-cream leading-tight mb-4">{t.heroTitle}</h1>
-            <p className="text-cream/60 max-w-xl text-base leading-relaxed">{t.heroSubtitle}</p>
+            <h1 className="font-serif text-5xl md:text-6xl text-ink leading-tight mb-4">{t.heroTitle}</h1>
+            <p className="text-ink/60 max-w-xl text-base leading-relaxed">{t.heroSubtitle}</p>
           </motion.div>
         </div>
       </section>
@@ -64,13 +64,13 @@ export default function ContactContent() {
                     </svg>
                   </div>
                   <div>
-                    <p className="text-cream/40 text-xs tracking-wide uppercase mb-1">{label}</p>
+                    <p className="text-ink/40 text-xs tracking-wide uppercase mb-1">{label}</p>
                     {href ? (
-                      <a href={href} className="text-cream/80 text-sm hover:text-gold transition-colors cursor-pointer whitespace-pre-line">
+                      <a href={href} className="text-ink/80 text-sm hover:text-gold transition-colors cursor-pointer whitespace-pre-line">
                         {value}
                       </a>
                     ) : (
-                      <p className="text-cream/80 text-sm whitespace-pre-line">{value}</p>
+                      <p className="text-ink/80 text-sm whitespace-pre-line">{value}</p>
                     )}
                   </div>
                 </motion.div>
@@ -81,15 +81,15 @@ export default function ContactContent() {
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.45 }}
-                className="bg-charcoal/30 border border-gold/15 rounded-xl px-5 py-5"
+                className="bg-surface shadow-card border border-gold/20 rounded-xl px-5 py-5"
               >
-                <p className="text-cream font-serif text-lg mb-1">{t.videoCallTitle}</p>
-                <p className="text-cream/50 text-sm mb-4">{t.videoCallDesc}</p>
+                <p className="text-ink font-serif text-lg mb-1">{t.videoCallTitle}</p>
+                <p className="text-ink/50 text-sm mb-4">{t.videoCallDesc}</p>
                 <a
                   href={CALENDLY_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block w-full text-center bg-gold text-primary text-sm py-3 font-medium tracking-wider hover:bg-gold-light transition-colors cursor-pointer"
+                  className="block w-full text-center bg-btn text-btn-text text-sm py-3 font-medium tracking-wider hover:bg-btn-hover transition-colors cursor-pointer"
                 >
                   {t.videoCallButton}
                 </a>
@@ -100,7 +100,7 @@ export default function ContactContent() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.65 }}
-                className="rounded-xl border border-gold/15 overflow-hidden"
+                className="rounded-xl border border-gold/20 overflow-hidden"
               >
                 <iframe
                   src={OFFICE_MAP_EMBED}
@@ -116,7 +116,7 @@ export default function ContactContent() {
                   href={OFFICE_MAP_LINK}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 bg-charcoal/40 text-cream/70 hover:text-gold text-xs tracking-wider uppercase py-3 transition-colors cursor-pointer"
+                  className="flex items-center justify-center gap-2 bg-surface text-ink/70 hover:text-gold text-xs tracking-wider uppercase py-3 transition-colors cursor-pointer"
                 >
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -133,10 +133,10 @@ export default function ContactContent() {
                 initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                className="bg-charcoal/30 border border-gold/10 rounded-xl p-8"
+                className="bg-surface shadow-card border border-gold/15 rounded-xl p-8"
               >
-                <p className="font-serif text-2xl text-cream mb-2">{t.formTitle}</p>
-                <p className="text-cream/50 text-sm mb-8">{t.formSubtitle}</p>
+                <p className="font-serif text-2xl text-ink mb-2">{t.formTitle}</p>
+                <p className="text-ink/50 text-sm mb-8">{t.formSubtitle}</p>
                 <ContactForm />
               </motion.div>
             </div>

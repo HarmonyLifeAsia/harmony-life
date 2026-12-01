@@ -46,20 +46,20 @@ export default function AboutContent() {
       {/* Hero */}
       <section
         className="relative pt-32 pb-20 px-6 overflow-hidden"
-        style={{ background: 'linear-gradient(160deg, #1a2e2a, #1a1a2e)' }}
+        style={{ background: 'linear-gradient(160deg, #ECE4D6, #F4EEE4)' }}
       >
         <div
           className="absolute inset-0"
-          style={{ backgroundImage: 'radial-gradient(ellipse at 30% 50%, rgba(201,168,118,0.06) 0%, transparent 60%)' }}
+          style={{ backgroundImage: 'radial-gradient(ellipse at 30% 50%, rgba(143,113,64,0.10) 0%, transparent 60%)' }}
         />
         <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-b from-transparent to-primary" />
         <div className="max-w-7xl mx-auto relative z-10">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-3">{t.heroEyebrow}</p>
-            <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl text-cream leading-tight mb-6">
+            <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl text-ink leading-tight mb-6">
               {t.heroTitle}
             </h1>
-            <p className="text-cream/60 max-w-2xl text-lg leading-relaxed">{t.heroSubtitle}</p>
+            <p className="text-ink/60 max-w-2xl text-lg leading-relaxed">{t.heroSubtitle}</p>
           </motion.div>
         </div>
       </section>
@@ -74,10 +74,10 @@ export default function AboutContent() {
               transition={{ duration: 0.7 }}
             >
               <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">{t.storyEyebrow}</p>
-              <h2 className="font-serif text-4xl text-cream leading-tight mb-6">{t.storyTitle}</h2>
-              <p className="text-cream/65 text-base leading-relaxed mb-4">{t.storyP1}</p>
-              <p className="text-cream/65 text-base leading-relaxed mb-4">{t.storyP2}</p>
-              <p className="text-cream/65 text-base leading-relaxed">{t.storyP3}</p>
+              <h2 className="font-serif text-4xl text-ink leading-tight mb-6">{t.storyTitle}</h2>
+              <p className="text-ink/65 text-base leading-relaxed mb-4">{t.storyP1}</p>
+              <p className="text-ink/65 text-base leading-relaxed mb-4">{t.storyP2}</p>
+              <p className="text-ink/65 text-base leading-relaxed">{t.storyP3}</p>
             </motion.div>
 
             <motion.div
@@ -112,12 +112,12 @@ export default function AboutContent() {
                   className="object-cover object-top"
                 />
               </div>
-              <div className="mt-4 bg-charcoal/30 border border-gold/10 rounded-lg p-4">
-                <p className="text-cream text-sm font-medium">Robert Szymański</p>
+              <div className="mt-4 bg-surface shadow-card border border-gold/15 rounded-lg p-4">
+                <p className="text-ink text-sm font-medium">Robert Szymański</p>
                 <p className="text-gold text-xs mt-0.5">Founder & CEO, Harmony Life</p>
-                <div className="mt-3 pt-3 border-t border-gold/10 flex flex-col gap-1.5">
+                <div className="mt-3 pt-3 border-t border-gold/15 flex flex-col gap-1.5">
                   {founderBullets.map((item) => (
-                    <p key={item} className="text-cream/50 text-xs flex items-start gap-2">
+                    <p key={item} className="text-ink/50 text-xs flex items-start gap-2">
                       <svg className="w-3 h-3 text-gold mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" />
                       </svg>
@@ -135,15 +135,15 @@ export default function AboutContent() {
               className="lg:col-span-3"
             >
               <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">{t.founderEyebrow}</p>
-              <h2 className="font-serif text-4xl text-cream mb-6">{t.founderHeading}</h2>
-              <div className="space-y-4 text-cream/65 text-base leading-relaxed">
+              <h2 className="font-serif text-4xl text-ink mb-6">{t.founderHeading}</h2>
+              <div className="space-y-4 text-ink/65 text-base leading-relaxed">
                 <p>{t.founderBio1}</p>
                 <p>{t.founderBio2}</p>
                 <p>{t.founderBio3}</p>
                 <p>{t.founderBio4}</p>
               </div>
               <blockquote className="mt-8 pl-6 border-l-2 border-gold/40">
-                <p className="font-serif text-xl text-cream/80 italic">“{t.founderQuote}”</p>
+                <p className="font-serif text-xl text-ink/80 italic">“{t.founderQuote}”</p>
                 <p className="text-gold/60 text-sm mt-3">— Robert Szymański</p>
               </blockquote>
             </motion.div>
@@ -152,7 +152,7 @@ export default function AboutContent() {
       </section>
 
       {/* Values */}
-      <section className="py-24 px-6 bg-charcoal/15">
+      <section className="py-24 px-6 bg-sand">
         <div className="max-w-7xl mx-auto">
           <div className="mb-14 flex justify-center">
             <SectionHeading eyebrow={t.valuesEyebrow} title={t.valuesTitle} />
@@ -165,15 +165,15 @@ export default function AboutContent() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: i * 0.1 }}
-                className="bg-charcoal/30 border border-gold/10 rounded-xl p-7 hover:border-gold/25 transition-colors duration-300"
+                className="bg-surface shadow-card border border-gold/15 rounded-xl p-7 hover:border-gold/30 transition-colors duration-300"
               >
                 <div className="w-12 h-12 rounded-full border border-gold/30 flex items-center justify-center text-gold mb-5">
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={v.icon} />
                   </svg>
                 </div>
-                <h3 className="font-serif text-xl text-cream mb-3">{v.title}</h3>
-                <p className="text-cream/55 text-sm leading-relaxed">{v.description}</p>
+                <h3 className="font-serif text-xl text-ink mb-3">{v.title}</h3>
+                <p className="text-ink/55 text-sm leading-relaxed">{v.description}</p>
               </motion.div>
             ))}
           </div>
@@ -196,7 +196,7 @@ export default function AboutContent() {
                 transition={{ duration: 0.6, delay: i * 0.1 }}
                 className="group"
               >
-                <div className="relative aspect-square overflow-hidden rounded-xl mb-4 bg-charcoal/30">
+                <div className="relative aspect-square overflow-hidden rounded-xl mb-4 bg-surface">
                   <Image
                     src={i === 0 ? '/images/about.webp' : `/images/projects/harmony-life-hill-2/0${i + 1}.webp`}
                     alt={member.name}
@@ -204,9 +204,9 @@ export default function AboutContent() {
                     className="object-cover group-hover:opacity-90 transition-opacity"
                   />
                 </div>
-                <p className="text-cream font-medium text-sm">{member.name}</p>
+                <p className="text-ink font-medium text-sm">{member.name}</p>
                 <p className="text-gold text-xs mt-0.5">{member.role}</p>
-                <p className="text-cream/45 text-xs mt-2 leading-relaxed">{member.bio}</p>
+                <p className="text-ink/45 text-xs mt-2 leading-relaxed">{member.bio}</p>
               </motion.div>
             ))}
           </div>
@@ -214,7 +214,7 @@ export default function AboutContent() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 px-6 bg-charcoal/15">
+      <section className="py-24 px-6 bg-sand">
         <div className="max-w-3xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -223,11 +223,11 @@ export default function AboutContent() {
             transition={{ duration: 0.6 }}
           >
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">{t.ctaEyebrow}</p>
-            <h2 className="font-serif text-4xl md:text-5xl text-cream leading-tight mb-4">{t.ctaTitle}</h2>
-            <p className="text-cream/60 text-base leading-relaxed mb-8 max-w-xl mx-auto">{t.ctaSubtitle}</p>
+            <h2 className="font-serif text-4xl md:text-5xl text-ink leading-tight mb-4">{t.ctaTitle}</h2>
+            <p className="text-ink/60 text-base leading-relaxed mb-8 max-w-xl mx-auto">{t.ctaSubtitle}</p>
             <Link
               href={`/${lang}/#projects`}
-              className="inline-block bg-gold text-primary font-medium px-10 py-4 text-sm tracking-wider hover:bg-gold-light transition-colors duration-300 cursor-pointer"
+              className="inline-block bg-btn text-btn-text font-medium px-10 py-4 text-sm tracking-wider hover:bg-btn-hover transition-colors duration-300 cursor-pointer"
             >
               {t.ctaButton}
             </Link>
@@ -236,9 +236,9 @@ export default function AboutContent() {
       </section>
 
       {/* Company Registration */}
-      <section className="py-12 px-6 border-t border-gold/10">
+      <section className="py-12 px-6 border-t border-gold/15">
         <div className="max-w-7xl mx-auto">
-          <div className="bg-charcoal/20 rounded-xl p-8">
+          <div className="bg-surface-soft rounded-xl p-8">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">{t.companyEyebrow}</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-sm">
               {[
@@ -248,8 +248,8 @@ export default function AboutContent() {
                 { label: t.companyContactLabel, value: CONTACT_EMAIL },
               ].map(({ label, value }) => (
                 <div key={label}>
-                  <p className="text-cream/30 text-xs uppercase tracking-wide mb-1">{label}</p>
-                  <p className="text-cream/70">{value}</p>
+                  <p className="text-ink/30 text-xs uppercase tracking-wide mb-1">{label}</p>
+                  <p className="text-ink/70">{value}</p>
                 </div>
               ))}
             </div>

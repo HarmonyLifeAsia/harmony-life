@@ -32,11 +32,11 @@ export default function CookieBanner() {
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 100, opacity: 0 }}
           transition={{ duration: 0.4, ease: 'easeOut' }}
-          className="fixed bottom-6 left-4 right-4 md:left-auto md:right-6 md:max-w-md z-[9999] bg-charcoal border border-gold/20 rounded-lg p-5 shadow-2xl shadow-black/50"
+          className="fixed bottom-6 left-4 right-4 md:left-auto md:right-6 md:max-w-md z-[9999] bg-white border border-gold/30 rounded-lg p-5 shadow-modal"
           role="dialog"
           aria-label="Cookie consent"
         >
-          <p className="text-cream/80 text-sm leading-relaxed mb-4">
+          <p className="text-ink/80 text-sm leading-relaxed mb-4">
             {t.messagePart1}{' '}
             <span className="text-gold">{t.accept}</span>
             {t.messagePart2}{' '}
@@ -48,13 +48,13 @@ export default function CookieBanner() {
           <div className="flex gap-3">
             <button
               onClick={accept}
-              className="flex-1 bg-gold text-primary text-xs font-medium py-2.5 rounded-sm hover:bg-gold-light transition-colors cursor-pointer"
+              className="flex-1 bg-btn text-btn-text text-xs font-medium py-2.5 rounded-sm hover:bg-btn-hover transition-colors cursor-pointer"
             >
               {t.accept}
             </button>
             <button
               onClick={decline}
-              className="flex-1 border border-gold/30 text-cream/60 text-xs py-2.5 rounded-sm hover:text-cream hover:border-gold/60 transition-colors cursor-pointer"
+              className="flex-1 border border-gold/30 text-ink/60 text-xs py-2.5 rounded-sm hover:text-ink hover:border-gold/60 transition-colors cursor-pointer"
             >
               {t.decline}
             </button>

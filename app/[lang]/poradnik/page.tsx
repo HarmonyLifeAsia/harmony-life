@@ -18,12 +18,12 @@ function A({ href, children }: { href: string; children: React.ReactNode }) {
 
 function Step({ n, title, children }: { n: string; title: string; children: React.ReactNode }) {
   return (
-    <section className="border-t border-gold/10 pt-8">
+    <section className="border-t border-gold/15 pt-8">
       <div className="flex items-baseline gap-3 mb-3">
         <span className="font-serif text-gradient-gold text-2xl">{n}</span>
-        <h2 className="font-serif text-2xl text-cream">{title}</h2>
+        <h2 className="font-serif text-2xl text-ink">{title}</h2>
       </div>
-      <div className="text-cream/70 text-base leading-relaxed space-y-3">{children}</div>
+      <div className="text-ink/70 text-base leading-relaxed space-y-3">{children}</div>
     </section>
   )
 }
@@ -35,31 +35,31 @@ export default async function PoradnikPage({ params }: { params: Promise<{ lang:
   return (
     <>
       {/* Hero */}
-      <section className="relative pt-32 pb-16 px-6" style={{ background: 'linear-gradient(160deg, #1a2e3a, #1a1a2e)' }}>
+      <section className="relative pt-32 pb-16 px-6" style={{ background: 'linear-gradient(160deg, #ECE4D6, #F4EEE4)' }}>
         <div className="max-w-3xl mx-auto">
           <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-3">Przewodnik · AI + strona WWW</p>
-          <h1 className="font-serif text-4xl md:text-5xl text-cream leading-tight mb-5">Jak zbudować nowoczesną stronę dla swojego biznesu z AI</h1>
-          <p className="text-cream/65 text-lg leading-relaxed">
-            Praktyczny przewodnik krok po kroku — od pustego folderu do strony w internecie z własną domeną. Działa dla <b className="text-cream/90">dowolnego biznesu</b>: usług, sklepu, restauracji, gabinetu, agencji, twórcy. Nie musisz umieć programować. Każdy prompt możesz skopiować jednym kliknięciem i wkleić swoje treści.
+          <h1 className="font-serif text-4xl md:text-5xl text-ink leading-tight mb-5">Jak zbudować nowoczesną stronę dla swojego biznesu z AI</h1>
+          <p className="text-ink/65 text-lg leading-relaxed">
+            Praktyczny przewodnik krok po kroku — od pustego folderu do strony w internecie z własną domeną. Działa dla <b className="text-ink/90">dowolnego biznesu</b>: usług, sklepu, restauracji, gabinetu, agencji, twórcy. Nie musisz umieć programować. Każdy prompt możesz skopiować jednym kliknięciem i wkleić swoje treści.
           </p>
         </div>
       </section>
 
       <div className="max-w-3xl mx-auto px-6 py-14 space-y-10">
         {/* Jak używać */}
-        <div className="rounded-xl border border-gold/20 bg-charcoal/20 p-6 space-y-3">
-          <p className="text-cream/80 text-base leading-relaxed">
-            <span className="text-gold font-medium">Jak używać tego przewodnika:</span> idź krok po kroku. W każdym kroku jest gotowy <b className="text-cream/90">prompt</b> (polecenie dla AI). Skopiuj go przyciskiem „Kopiuj”, a w miejscach w <b className="text-cream/90">[nawiasach kwadratowych]</b> wpisz dane swojego biznesu. Wklej do AI i zobacz efekt. Poprawiasz, prosząc o zmiany zwykłym językiem.
+        <div className="rounded-xl border border-gold/30 bg-surface-soft p-6 space-y-3">
+          <p className="text-ink/80 text-base leading-relaxed">
+            <span className="text-gold font-medium">Jak używać tego przewodnika:</span> idź krok po kroku. W każdym kroku jest gotowy <b className="text-ink/90">prompt</b> (polecenie dla AI). Skopiuj go przyciskiem „Kopiuj”, a w miejscach w <b className="text-ink/90">[nawiasach kwadratowych]</b> wpisz dane swojego biznesu. Wklej do AI i zobacz efekt. Poprawiasz, prosząc o zmiany zwykłym językiem.
           </p>
-          <p className="text-cream/55 text-sm leading-relaxed">
-            Zasada nadrzędna: <b className="text-cream/80">buduj zaufanie, nie krzykiem.</b> Spokojny, konkretny ton działa lepiej niż agresywna sprzedaż.
+          <p className="text-ink/55 text-sm leading-relaxed">
+            Zasada nadrzędna: <b className="text-ink/80">buduj zaufanie, nie krzykiem.</b> Spokojny, konkretny ton działa lepiej niż agresywna sprzedaż.
           </p>
         </div>
 
         {/* Narzędzia */}
         <section>
-          <h2 className="font-serif text-2xl text-cream mb-4">Czego potrzebujesz (wszystko z darmowym startem)</h2>
-          <ul className="space-y-2.5 text-cream/70 text-sm">
+          <h2 className="font-serif text-2xl text-ink mb-4">Czego potrzebujesz (wszystko z darmowym startem)</h2>
+          <ul className="space-y-2.5 text-ink/70 text-sm">
             <li className="flex gap-2"><span className="text-gold">·</span><span><A href="https://claude.com/claude-code">Claude Code</A> — asystent AI, który pisze i wdraża kod (alternatywa: <A href="https://cursor.com">Cursor</A>)</span></li>
             <li className="flex gap-2"><span className="text-gold">·</span><span><A href="https://nodejs.org">Node.js</A> (wersja LTS) — środowisko uruchomieniowe</span></li>
             <li className="flex gap-2"><span className="text-gold">·</span><span><A href="https://github.com">GitHub</A> — przechowywanie kodu</span></li>
@@ -69,7 +69,7 @@ export default async function PoradnikPage({ params }: { params: Promise<{ lang:
             <li className="flex gap-2"><span className="text-gold">·</span><span><A href="https://calendly.com">Calendly</A> — rezerwacja spotkań (opcjonalnie)</span></li>
             <li className="flex gap-2"><span className="text-gold">·</span><span><A href="https://klingai.com">Kling AI</A> — filmy z Twoich zdjęć (opcjonalnie)</span></li>
           </ul>
-          <p className="text-cream/50 text-sm mt-4">
+          <p className="text-ink/50 text-sm mt-4">
             Stack, który polecam: <A href="https://nextjs.org">Next.js</A> + <A href="https://tailwindcss.com">Tailwind CSS</A> + framer-motion (animacje). Nie musisz tego rozumieć — wystarczy, że poprosisz o to AI.
           </p>
         </section>
@@ -100,7 +100,7 @@ Przygotuj czystą strukturę i powiedz mi, jak uruchomić podgląd lokalnie.`} /
 - fonty: elegancki nagłówkowy + czysty do tekstu (z Google Fonts)
 - zaokrąglenia, odstępy i subtelne animacje pojawiania się przy przewijaniu
 - dodaj przełącznik trybu jasny/ciemny.`} />
-          <p className="text-cream/50 text-sm">Gotowe palety i fonty znajdziesz na <A href="https://fonts.google.com">Google Fonts</A>.</p>
+          <p className="text-ink/50 text-sm">Gotowe palety i fonty znajdziesz na <A href="https://fonts.google.com">Google Fonts</A>.</p>
         </Step>
 
         <Step n="3" title="Treści i ton (najważniejszy etap)">
@@ -129,9 +129,9 @@ i podepnij je w odpowiednich sekcjach/galeriach.`} />
         <Step n="5" title="Efektowna sekcja — wideo lub galeria (opcjonalnie)">
           <p>Filmowy akcent buduje prestiż. Możesz użyć gotowego wideo albo wygenerować krótkie ujęcia ze swoich zdjęć w <A href="https://klingai.com">Kling AI</A> (funkcja image-to-video).</p>
           <CopyPrompt text={`Dodaj sekcję z zapętlonym, wyciszonym filmem w tle (bez sterowania i logo), z nagłówkiem na wierzchu. Na telefonie pokaż statyczne zdjęcie zamiast filmu (oszczędność danych). Skompresuj wideo do 1080p, żeby strona ładowała się szybko.`} />
-          <p className="text-cream/55 text-sm">Przykładowy prompt do Kling (image-to-video), podmień opis sceny:</p>
+          <p className="text-ink/55 text-sm">Przykładowy prompt do Kling (image-to-video), podmień opis sceny:</p>
           <CopyPrompt text={`Slow, cinematic camera move over [opis Twojego ujęcia, np. a cozy café interior / a modern office / a product on a table], soft natural light, subtle motion, smooth slow motion, no text, no logos. 4K, photorealistic, no warping.`} />
-          <p className="text-cream/50 text-sm">⚠️ Pliki 4K bywają ogromne (30–60 MB). Zawsze proś o kompresję do 1080p.</p>
+          <p className="text-ink/50 text-sm">⚠️ Pliki 4K bywają ogromne (30–60 MB). Zawsze proś o kompresję do 1080p.</p>
         </Step>
 
         <Step n="6" title="Dane na żywo / oferta (opcjonalnie)">
@@ -156,14 +156,14 @@ i podepnij je w odpowiednich sekcjach/galeriach.`} />
         <Step n="10" title="Wdrożenie (publikacja) + domena">
           <p>Publikujesz przez <A href="https://vercel.com">Vercel</A> (połącz repozytorium z GitHub → Deploy). Dostajesz adres typu <code className="text-gold/80">nazwa.vercel.app</code>. Potem podpinasz własną domenę.</p>
           <CopyPrompt text={`Przygotuj stronę do publikacji: ustaw adres strony (metadataBase) na [twoja domena], wygeneruj sitemap.xml i robots.txt, dodaj tytuły i opisy meta (SEO) dla podstron. Następnie wdróż na Vercel i podaj mi link.`} />
-          <p className="text-cream/70 text-base leading-relaxed">
-            <b className="text-cream/90">Domena:</b> w panelu Vercel → Settings → Domains dodaj swój adres. Vercel pokaże, co ustawić u rejestratora (zwykle: zmiana <i>nameserverów</i> na Vercel, albo rekordy A/CNAME). Kłódka SSL pojawi się automatycznie. Pełne kroki znajdziesz w <A href="https://vercel.com/docs/projects/domains">dokumentacji Vercel</A>.
+          <p className="text-ink/70 text-base leading-relaxed">
+            <b className="text-ink/90">Domena:</b> w panelu Vercel → Settings → Domains dodaj swój adres. Vercel pokaże, co ustawić u rejestratora (zwykle: zmiana <i>nameserverów</i> na Vercel, albo rekordy A/CNAME). Kłódka SSL pojawi się automatycznie. Pełne kroki znajdziesz w <A href="https://vercel.com/docs/projects/domains">dokumentacji Vercel</A>.
           </p>
         </Step>
 
         <Step n="11" title="Pracuj iteracyjnie (najlepszy nawyk)">
           <p>Nie planuj wszystkiego naraz. Mów krótko, co poprawić — AI wprowadza, buduje i wdraża, a Ty oglądasz efekt:</p>
-          <ul className="list-disc pl-5 space-y-1 text-cream/70">
+          <ul className="list-disc pl-5 space-y-1 text-ink/70">
             <li>„zmień nagłówek hero na…”,</li>
             <li>„powiększ zdjęcia w galerii”,</li>
             <li>„dodaj sekcję z cennikiem”,</li>
@@ -172,24 +172,24 @@ i podepnij je w odpowiednich sekcjach/galeriach.`} />
         </Step>
 
         {/* Pułapki */}
-        <section className="border-t border-gold/10 pt-8">
-          <h2 className="font-serif text-2xl text-cream mb-4">Najczęstsze pułapki</h2>
-          <ol className="space-y-2 text-cream/70 text-base list-decimal pl-5">
-            <li><b className="text-cream/90">Ciężkie pliki</b> — zawsze WebP (zdjęcia) i 1080p (wideo). To #1 zabójca szybkości.</li>
-            <li><b className="text-cream/90">Za dużo naraz</b> — buduj sekcjami, sprawdzaj efekt po każdej zmianie.</li>
-            <li><b className="text-cream/90">Responsywność</b> — proś o sprawdzenie wyglądu na telefonie po każdej większej zmianie.</li>
-            <li><b className="text-cream/90">Hasła i klucze prywatne</b> — trzymaj w zmiennych środowiskowych, nie w kodzie.</li>
-            <li><b className="text-cream/90">Bez agresji</b> — popupy na wejściu i puste obietnice odstraszają. Wygrywa konkret i zaufanie.</li>
+        <section className="border-t border-gold/15 pt-8">
+          <h2 className="font-serif text-2xl text-ink mb-4">Najczęstsze pułapki</h2>
+          <ol className="space-y-2 text-ink/70 text-base list-decimal pl-5">
+            <li><b className="text-ink/90">Ciężkie pliki</b> — zawsze WebP (zdjęcia) i 1080p (wideo). To #1 zabójca szybkości.</li>
+            <li><b className="text-ink/90">Za dużo naraz</b> — buduj sekcjami, sprawdzaj efekt po każdej zmianie.</li>
+            <li><b className="text-ink/90">Responsywność</b> — proś o sprawdzenie wyglądu na telefonie po każdej większej zmianie.</li>
+            <li><b className="text-ink/90">Hasła i klucze prywatne</b> — trzymaj w zmiennych środowiskowych, nie w kodzie.</li>
+            <li><b className="text-ink/90">Bez agresji</b> — popupy na wejściu i puste obietnice odstraszają. Wygrywa konkret i zaufanie.</li>
           </ol>
         </section>
 
         {/* Skrót */}
-        <section className="border-t border-gold/10 pt-8">
-          <h2 className="font-serif text-2xl text-cream mb-3">Skrót: cała ścieżka</h2>
-          <p className="text-cream/70 leading-relaxed">
+        <section className="border-t border-gold/15 pt-8">
+          <h2 className="font-serif text-2xl text-ink mb-3">Skrót: cała ścieżka</h2>
+          <p className="text-ink/70 leading-relaxed">
             Start → kolory/fonty → treści/ton → zdjęcia (WebP) → sekcja „wow” → dane/oferta → formularz → blog/FAQ → języki → wdrożenie + domena → iteracja.
           </p>
-          <p className="text-cream/50 text-sm mt-4">Wszystkie prompty możesz kopiować i dostosować do siebie. Powodzenia z Twoją stroną! 🚀</p>
+          <p className="text-ink/50 text-sm mt-4">Wszystkie prompty możesz kopiować i dostosować do siebie. Powodzenia z Twoją stroną! 🚀</p>
         </section>
       </div>
     </>

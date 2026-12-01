@@ -39,16 +39,16 @@ export default function WhyInvestSection() {
               initial={{ opacity: 0, y: 40 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.7, delay: i * 0.15, ease: [0.25, 0.46, 0.45, 0.94] }}
-              className="relative bg-charcoal/30 border border-gold/10 rounded-xl p-8 hover:border-gold/25 transition-colors duration-500"
+              className="relative bg-surface shadow-card border border-gold/15 rounded-xl p-8 hover:border-gold/30 transition-colors duration-500"
             >
-              <div className="w-12 h-12 rounded-xl border border-gold/20 flex items-center justify-center text-gold mb-6">
+              <div className="w-12 h-12 rounded-xl border border-gold/30 flex items-center justify-center text-gold mb-6">
                 {p.icon}
               </div>
-              <h3 className="font-serif text-2xl text-cream mb-4">{p.title}</h3>
-              <p className="text-cream/55 text-sm leading-relaxed mb-8">{p.description}</p>
-              <div className="pt-6 border-t border-gold/10">
+              <h3 className="font-serif text-2xl text-ink mb-4">{p.title}</h3>
+              <p className="text-ink/55 text-sm leading-relaxed mb-8">{p.description}</p>
+              <div className="pt-6 border-t border-gold/15">
                 <p className="font-serif text-3xl text-gradient-gold">{p.stat}</p>
-                <p className="text-cream/40 text-xs tracking-wide mt-1 uppercase">{p.statLabel}</p>
+                <p className="text-ink/40 text-xs tracking-wide mt-1 uppercase">{p.statLabel}</p>
               </div>
             </motion.div>
           ))}

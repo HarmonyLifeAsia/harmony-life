@@ -11,8 +11,8 @@ interface ImagePlaceholderProps {
 export default function ImagePlaceholder({
   label,
   aspectRatio = 'aspect-video',
-  gradientFrom = '#2D4A3E',
-  gradientTo = '#1a1a2e',
+  gradientFrom = '#E4E8E0',
+  gradientTo = '#F4EEE4',
   className = '',
 }: ImagePlaceholderProps) {
   return (

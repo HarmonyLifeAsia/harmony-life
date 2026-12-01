@@ -13,8 +13,8 @@ export default function CopyPrompt({ text }: { text: string }) {
     } catch { /* clipboard blocked */ }
   }
   return (
-    <div className="my-4 rounded-lg border border-gold/25 bg-charcoal/30 overflow-hidden">
-      <div className="flex items-center justify-between px-4 py-2 border-b border-gold/12 bg-charcoal/30">
+    <div className="my-4 rounded-lg border border-gold/30 bg-surface shadow-card overflow-hidden">
+      <div className="flex items-center justify-between px-4 py-2 border-b border-gold/20 bg-surface">
         <span className="text-gold text-[10px] tracking-[0.3em] uppercase font-sans">Prompt — skopiuj</span>
         <button
           type="button"
@@ -24,7 +24,7 @@ export default function CopyPrompt({ text }: { text: string }) {
           {copied ? 'Skopiowano ✓' : 'Kopiuj'}
         </button>
       </div>
-      <p className="px-5 py-4 text-cream/85 text-sm leading-relaxed whitespace-pre-wrap font-sans">{text}</p>
+      <p className="px-5 py-4 text-ink/85 text-sm leading-relaxed whitespace-pre-wrap font-sans">{text}</p>
     </div>
   )
 }

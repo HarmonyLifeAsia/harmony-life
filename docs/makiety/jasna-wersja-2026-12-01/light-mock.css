@@ -1,0 +1,78 @@
+/* Harmony Life — makieta jasnej wersji (tylko podgląd, nic nie zmienia w repo) */
+
+/* 1. Tokeny: linen zamiast granatu, granat zamiast kremu, brąz zamiast szampańskiego złota w tekście */
+html:root {
+  --color-primary: #F4EEE4;
+  --color-primary-light: #FFFFFF;
+  --color-cream: #1B1B2F;
+  --color-cream-dark: #2A2A42;
+  --color-charcoal: #FFFFFF;
+  --color-muted: #6E6878;
+  --color-gold: #8F7140;
+  --color-gold-light: #A8894F;
+  --color-gold-dark: #6F5630;
+  --color-jungle-light: #3F7A52;
+}
+body { background-color: var(--color-primary); color: var(--color-cream); }
+::-webkit-scrollbar-track { background: #F4EEE4; }
+
+/* 2. Powierzchnie: karty bielsze niż strona, pasma sekcji w głębszym piasku */
+.bg-charcoal\/40, .bg-charcoal\/30 { background-color: rgba(255,255,255,.72) !important; }
+.bg-charcoal\/25, .bg-charcoal\/15 { background-color: rgba(255,255,255,.5) !important; }
+section.bg-charcoal\/20, div.bg-charcoal\/20 { background-color: #ECE4D6 !important; }
+.bg-charcoal\/40.border, .bg-charcoal\/30.border {
+  box-shadow: 0 1px 2px rgba(27,27,47,.03), 0 10px 28px -16px rgba(27,27,47,.14);
+}
+
+/* 3. Linie: złote hairline'y odrobinę mocniejsze, bo na jasnym 10% znika */
+.border-gold\/10 { border-color: rgba(143,113,64,.16) !important; }
+.border-gold\/12 { border-color: rgba(143,113,64,.18) !important; }
+.border-gold\/15 { border-color: rgba(143,113,64,.22) !important; }
+.border-gold\/20 { border-color: rgba(143,113,64,.28) !important; }
+.border-gold\/25 { border-color: rgba(143,113,64,.32) !important; }
+
+/* 4. Pola formularzy i wiersze hover: biel zamiast 5% bieli */
+.bg-white\/5 { background-color: rgba(255,255,255,.75) !important; }
+.hover\:bg-white\/5:hover { background-color: rgba(255,255,255,.6) !important; }
+
+/* 5. Przyciski główne na jasnym tle: granat + szampańskie złoto (brand), na ciemnym wideo zostaje złoto */
+.bg-gold.text-primary { background-color: #1B1B2F !important; color: #E3CDA0 !important; }
+.bg-gold.text-primary:hover { background-color: #2B2B47 !important; }
+.bg-gold.text-scrim { background-color: #C9A876 !important; }
+.bg-gold.text-scrim:hover { background-color: #DFC49A !important; }
+
+/* 6. Złoty gradient w liczbach i nagłówkach: głębszy na jasnym, oryginalny w hero (na scrimie) */
+.text-gradient-gold { background-image: linear-gradient(135deg, #8F7140 0%, #B8975A 50%, #6F5630 100%) !important; }
+h1 .text-gradient-gold { background-image: linear-gradient(135deg, #C9A876 0%, #F0D9A8 50%, #A8894F 100%) !important; }
+
+/* 7. Cienie: niskie, ciepło-granatowe, zamiast czarnych 30–50% */
+.shadow-lg  { box-shadow: 0 1px 0 rgba(27,27,47,.04), 0 10px 30px -14px rgba(27,27,47,.14) !important; }
+.shadow-xl  { box-shadow: 0 1px 2px rgba(27,27,47,.04), 0 16px 40px -18px rgba(27,27,47,.18) !important; }
+.shadow-2xl { box-shadow: 0 2px 4px rgba(27,27,47,.05), 0 28px 56px -20px rgba(27,27,47,.22) !important; }
+.hover\:shadow-xl:hover { box-shadow: 0 1px 2px rgba(27,27,47,.04), 0 20px 44px -18px rgba(27,27,47,.22) !important; }
+
+/* 8. Drobiazgi na zdjęciach */
+.bg-cream\/10.text-cream\/60 { background-color: rgba(244,238,228,.9) !important; color: #1B1B2F !important; border-color: rgba(27,27,47,.1) !important; }
+
+/* 9. Ciemne wyspy w oryginalnej palecie: stopka i pasek sticky CTA */
+footer, .bg-scrim\/90 {
+  --color-primary: #1A1A2E; --color-primary-light: #252542;
+  --color-cream: #F5F0E8; --color-cream-dark: #E8DFD0;
+  --color-charcoal: #2A2A42; --color-muted: #8B8B9E;
+  --color-gold: #C9A876; --color-gold-light: #DFC49A; --color-gold-dark: #A8894F;
+}
+footer .bg-gold.text-primary, .bg-scrim\/90 .bg-gold.text-primary { background-color: #C9A876 !important; color: #1A1A2E !important; }
+footer .bg-gold.text-primary:hover, .bg-scrim\/90 .bg-gold.text-primary:hover { background-color: #DFC49A !important; }
+footer .bg-white\/5 { background-color: rgba(255,255,255,.05) !important; }
+footer [class*="border-gold/"] { border-color: rgba(201,168,118,.15) !important; }
+footer .text-gradient-gold { background-image: linear-gradient(135deg, #C9A876 0%, #F0D9A8 50%, #A8894F 100%) !important; }
+
+/* 10. Chipy statusu na zdjęciach kart: jasna pastylka, czytelna na każdym zdjęciu */
+span.rounded-full.backdrop-blur-sm { background-color: rgba(255,255,255,.88) !important; border-color: rgba(27,27,47,.08) !important; }
+span.rounded-full.backdrop-blur-sm.text-jungle-light { color: #2F6B43 !important; }
+span.rounded-full.backdrop-blur-sm.text-gold { color: #8F7140 !important; }
+span.rounded-full.backdrop-blur-sm.text-blue-300 { color: #2F5FA8 !important; }
+span.rounded-full.backdrop-blur-sm[class*="text-cream/60"] { color: #1B1B2F !important; }
+
+/* 11. Karty bez tła (sekcja „Dlaczego to bezpieczne”): lekka biel, żeby nie były puste */
+.border-gold\/15.rounded-xl.p-8 { background-color: rgba(255,255,255,.55); }

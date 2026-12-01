@@ -31,23 +31,23 @@ export default function LifestyleSection() {
             <motion.p initial={{ opacity: 0, y: 10 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.5 }} className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">
               {t.eyebrow}
             </motion.p>
-            <motion.h2 initial={{ opacity: 0, y: 20 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.1 }} className="font-serif text-4xl md:text-5xl text-cream leading-tight mb-6">
+            <motion.h2 initial={{ opacity: 0, y: 20 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.1 }} className="font-serif text-4xl md:text-5xl text-ink leading-tight mb-6">
               {t.title}{' '}
               <span className="text-gradient-gold">{t.titleHighlight}</span>
             </motion.h2>
-            <motion.p initial={{ opacity: 0, y: 15 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.2 }} className="text-cream/60 text-base leading-relaxed mb-4">
+            <motion.p initial={{ opacity: 0, y: 15 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.2 }} className="text-ink/60 text-base leading-relaxed mb-4">
               {t.p1}
             </motion.p>
-            <motion.p initial={{ opacity: 0, y: 15 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.28 }} className="text-cream/60 text-base leading-relaxed mb-8">
+            <motion.p initial={{ opacity: 0, y: 15 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.28 }} className="text-ink/60 text-base leading-relaxed mb-8">
               {t.p2}
             </motion.p>
             <motion.div initial={{ opacity: 0, y: 15 }} animate={isInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: 0.35 }} className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {amenityLabels.map((label, i) => (
-                <div key={label} className="flex items-center gap-2.5 bg-charcoal/30 border border-gold/10 rounded-lg px-3 py-2.5">
+                <div key={label} className="flex items-center gap-2.5 bg-surface shadow-card border border-gold/15 rounded-lg px-3 py-2.5">
                   <svg className="w-4 h-4 text-gold flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={amenityIcons[i]} />
                   </svg>
-                  <span className="text-cream/70 text-xs">{label}</span>
+                  <span className="text-ink/70 text-xs">{label}</span>
                 </div>
               ))}
             </motion.div>
@@ -58,10 +58,10 @@ export default function LifestyleSection() {
               <Image src="/images/projects/harmony-life-oasis/gallery/04.webp" alt="Luxury pool villa lifestyle at Harmony Life, Koh Samui" fill sizes="(max-width:1024px) 100vw, 50vw" className="object-cover" />
               <LoopingVideo videoId="OTLTdxleNV4" start={0} endTrim={6} />
             </div>
-            <div className="absolute -bottom-4 -right-4 w-full h-full border border-gold/20 rounded-lg pointer-events-none" />
-            <div className="absolute -bottom-6 -left-6 bg-primary border border-gold/30 rounded-lg p-4 shadow-xl shadow-black/40">
+            <div className="absolute -bottom-4 -right-4 w-full h-full border border-gold/30 rounded-lg pointer-events-none" />
+            <div className="absolute -bottom-6 -left-6 bg-primary border border-gold/30 rounded-lg p-4 shadow-float">
               <p className="font-serif text-2xl text-gradient-gold">300+</p>
-              <p className="text-cream/50 text-xs tracking-wide mt-0.5">{t.statLabel}</p>
+              <p className="text-ink/50 text-xs tracking-wide mt-0.5">{t.statLabel}</p>
             </div>
           </motion.div>
         </div>

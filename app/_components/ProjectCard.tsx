@@ -15,10 +15,10 @@ interface ProjectCardProps {
 }
 
 const statusColors = {
-  'Selling': 'bg-jungle/20 text-jungle-light border-jungle/30',
-  'Coming Soon': 'bg-gold/10 text-gold border-gold/30',
-  'Under Construction': 'bg-blue-500/10 text-blue-300 border-blue-400/30',
-  'Sold Out': 'bg-cream/10 text-cream/60 border-cream/20',
+  'Selling': 'bg-white/90 text-jungle border-jungle/30',
+  'Coming Soon': 'bg-white/90 text-gold border-gold/30',
+  'Under Construction': 'bg-white/90 text-blue-700 border-blue-400/30',
+  'Sold Out': 'bg-white/90 text-ink border-ink/10',
 }
 
 export default function ProjectCard({ project: rawProject, index, lang }: ProjectCardProps) {
@@ -36,7 +36,7 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
       className="group"
     >
       <Link href={`/${lang}/projects/${project.slug}`} className="block cursor-pointer">
-        <div className="relative bg-charcoal/40 border border-gold/10 rounded-lg overflow-hidden hover:border-gold/30 transition-all duration-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-black/30">
+        <div className="relative bg-surface shadow-card border border-gold/15 rounded-lg overflow-hidden hover:border-gold/30 transition-all duration-500 hover:-translate-y-1 hover:shadow-lift">
           <div className="relative h-56 overflow-hidden" onMouseEnter={() => setShowHover(true)}>
             <Image
               src={project.thumbnail}
@@ -74,22 +74,22 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
           </div>
 
           <div className="p-5">
-            <h3 className="font-serif text-xl text-cream mb-1 group-hover:text-gold transition-colors duration-300">{project.name}</h3>
+            <h3 className="font-serif text-xl text-ink mb-1 group-hover:text-gold transition-colors duration-300">{project.name}</h3>
             <p className="text-gold text-xs tracking-wider mb-3">{project.tagline}</p>
-            <p className="text-cream/50 text-sm leading-relaxed mb-4 line-clamp-2">{project.description}</p>
+            <p className="text-ink/50 text-sm leading-relaxed mb-4 line-clamp-2">{project.description}</p>
 
-            <div className="grid grid-cols-3 gap-3 pt-4 border-t border-gold/10">
+            <div className="grid grid-cols-3 gap-3 pt-4 border-t border-gold/15">
               <div>
-                <p className="text-cream/30 text-[10px] uppercase tracking-wide mb-0.5">{t.beds}</p>
-                <p className="text-cream/80 text-xs font-medium">{project.bedrooms}</p>
+                <p className="text-ink/30 text-[10px] uppercase tracking-wide mb-0.5">{t.beds}</p>
+                <p className="text-ink/80 text-xs font-medium">{project.bedrooms}</p>
               </div>
               <div>
-                <p className="text-cream/30 text-[10px] uppercase tracking-wide mb-0.5">{t.from}</p>
+                <p className="text-ink/30 text-[10px] uppercase tracking-wide mb-0.5">{t.from}</p>
                 <p className="text-gold text-xs font-medium">{project.priceFrom}</p>
               </div>
               <div>
-                <p className="text-cream/30 text-[10px] uppercase tracking-wide mb-0.5">{t.units}</p>
-                <p className="text-cream/80 text-xs font-medium">{project.units > 0 ? project.units : 'TBA'}</p>
+                <p className="text-ink/30 text-[10px] uppercase tracking-wide mb-0.5">{t.units}</p>
+                <p className="text-ink/80 text-xs font-medium">{project.units > 0 ? project.units : 'TBA'}</p>
               </div>
             </div>
 
@@ -100,7 +100,7 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
               </span>
-              <span className="text-[10px] text-cream/30">{project.location}</span>
+              <span className="text-[10px] text-ink/30">{project.location}</span>
             </div>
           </div>
         </div>

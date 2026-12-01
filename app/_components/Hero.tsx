@@ -52,13 +52,13 @@ export default function Hero() {
         <motion.h1 variants={itemVariants} className="font-serif text-[1.4rem] sm:text-3xl md:text-5xl lg:text-6xl text-onscrim leading-[1.2] md:leading-[1.1] mb-6">
           {t.title}
           <br />
-          <span className="text-gradient-gold">{t.titleHighlight}</span>
+          <span className="text-gradient-gold-bright">{t.titleHighlight}</span>
         </motion.h1>
         <motion.p variants={itemVariants} className="text-onscrim/70 text-sm sm:text-base md:text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
           {t.subtitle}
         </motion.p>
         <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 items-center justify-center">
-          <Link href={`/${lang}/#projects`} className="group bg-gold text-scrim px-8 py-4 text-sm tracking-wider font-medium hover:bg-gold-light transition-all duration-300 cursor-pointer inline-flex items-center gap-2">
+          <Link href={`/${lang}/#projects`} className="group bg-onscrim-gold text-scrim px-8 py-4 text-sm tracking-wider font-medium hover:bg-onscrim-gold-light transition-all duration-300 cursor-pointer inline-flex items-center gap-2">
             {t.ctaExplore}
             <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />

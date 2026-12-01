@@ -8,7 +8,7 @@ import { useLocale } from './LangProvider'
 export default function OasisVillaMapSection() {
   const lang = useLocale()
   return (
-    <div className="rounded-xl overflow-hidden border border-gold/15">
+    <div className="rounded-xl overflow-hidden border border-gold/20">
       <HarmonyVillaMap onInquire={() => { window.location.href = `/${lang}/contact` }} />
     </div>
   )

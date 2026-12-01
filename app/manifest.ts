@@ -7,8 +7,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: 'Villas and apartments on Koh Samui, built to European construction standards.',
     start_url: '/',
     display: 'standalone',
-    background_color: '#1a1a2e',
-    theme_color: '#1a1a2e',
+    background_color: '#F4EEE4',
+    theme_color: '#F4EEE4',
     icons: [
       { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
       { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },

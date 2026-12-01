@@ -51,12 +51,12 @@ export default function MembershipForm() {
 
   if (status === 'ok') {
     return (
-      <div className="bg-charcoal/40 border border-gold/25 rounded-2xl p-10 text-center">
+      <div className="bg-surface shadow-card border border-gold/30 rounded-2xl p-10 text-center">
         <div className="w-14 h-14 rounded-full border border-gold/40 flex items-center justify-center mx-auto mb-5">
           <svg className="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.6} d="M5 13l4 4L19 7" /></svg>
         </div>
-        <h3 className="font-serif text-2xl text-cream mb-2">Dziękujemy za zgłoszenie</h3>
-        <p className="text-cream/60 text-sm leading-relaxed max-w-md mx-auto">
+        <h3 className="font-serif text-2xl text-ink mb-2">Dziękujemy za zgłoszenie</h3>
+        <p className="text-ink/60 text-sm leading-relaxed max-w-md mx-auto">
           Odezwiemy się do Ciebie z informacjami o Klubie Inwestora Harmony Life. Zwykle odpowiadamy w ciągu 24 godzin.
         </p>
       </div>
@@ -64,33 +64,33 @@ export default function MembershipForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="bg-charcoal/30 border border-gold/15 rounded-2xl p-7 md:p-9">
+    <form onSubmit={handleSubmit} className="bg-surface shadow-card border border-gold/20 rounded-2xl p-7 md:p-9">
       {/* Honeypot antyspamowy */}
       <input type="checkbox" name="botcheck" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 
       <div className="grid sm:grid-cols-2 gap-5">
         <div className="flex flex-col gap-2">
-          <label htmlFor="m-name" className="text-cream/70 text-xs tracking-wide">Imię i nazwisko *</label>
+          <label htmlFor="m-name" className="text-ink/70 text-xs tracking-wide">Imię i nazwisko *</label>
           <input id="m-name" name="name" type="text" required autoComplete="name"
-            className="bg-white/5 border border-gold/20 text-cream text-sm px-4 py-3 rounded-md placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors"
+            className="bg-field border border-gold/30 text-ink text-sm px-4 py-3 rounded-md placeholder:text-ink/30 focus:outline-none focus:border-gold/60 transition-colors"
             placeholder="Jan Kowalski" />
         </div>
         <div className="flex flex-col gap-2">
-          <label htmlFor="m-email" className="text-cream/70 text-xs tracking-wide">E-mail *</label>
+          <label htmlFor="m-email" className="text-ink/70 text-xs tracking-wide">E-mail *</label>
           <input id="m-email" name="email" type="email" required autoComplete="email"
-            className="bg-white/5 border border-gold/20 text-cream text-sm px-4 py-3 rounded-md placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors"
+            className="bg-field border border-gold/30 text-ink text-sm px-4 py-3 rounded-md placeholder:text-ink/30 focus:outline-none focus:border-gold/60 transition-colors"
             placeholder="jan@email.com" />
         </div>
         <div className="flex flex-col gap-2">
-          <label htmlFor="m-phone" className="text-cream/70 text-xs tracking-wide">Telefon</label>
+          <label htmlFor="m-phone" className="text-ink/70 text-xs tracking-wide">Telefon</label>
           <input id="m-phone" name="phone" type="tel" autoComplete="tel"
-            className="bg-white/5 border border-gold/20 text-cream text-sm px-4 py-3 rounded-md placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors"
+            className="bg-field border border-gold/30 text-ink text-sm px-4 py-3 rounded-md placeholder:text-ink/30 focus:outline-none focus:border-gold/60 transition-colors"
             placeholder="+48 600 000 000" />
         </div>
         <div className="flex flex-col gap-2">
-          <label htmlFor="m-stage" className="text-cream/70 text-xs tracking-wide">Etap</label>
+          <label htmlFor="m-stage" className="text-ink/70 text-xs tracking-wide">Etap</label>
           <select id="m-stage" name="etap" defaultValue=""
-            className="bg-white/5 border border-gold/20 text-cream text-sm px-4 py-3 rounded-md focus:outline-none focus:border-gold/60 transition-colors">
+            className="bg-field border border-gold/30 text-ink text-sm px-4 py-3 rounded-md focus:outline-none focus:border-gold/60 transition-colors">
             <option value="" className="bg-primary">— wybierz —</option>
             <option value="Jestem już inwestorem Harmony Life" className="bg-primary">Jestem już inwestorem Harmony Life</option>
             <option value="Rozważam inwestycję" className="bg-primary">Rozważam inwestycję</option>
@@ -100,21 +100,21 @@ export default function MembershipForm() {
       </div>
 
       <div className="flex flex-col gap-2 mt-5">
-        <label htmlFor="m-msg" className="text-cream/70 text-xs tracking-wide">Wiadomość</label>
+        <label htmlFor="m-msg" className="text-ink/70 text-xs tracking-wide">Wiadomość</label>
         <textarea id="m-msg" name="message" rows={4}
-          className="bg-white/5 border border-gold/20 text-cream text-sm px-4 py-3 rounded-md placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors resize-y"
+          className="bg-field border border-gold/30 text-ink text-sm px-4 py-3 rounded-md placeholder:text-ink/30 focus:outline-none focus:border-gold/60 transition-colors resize-y"
           placeholder="Napisz, o czym chcesz porozmawiać, lub zostaw puste." />
       </div>
 
       {status === 'error' && (
-        <p className="text-red-300/90 text-sm mt-5">Nie udało się wysłać zgłoszenia. Spróbuj ponownie lub napisz na office@harmonylife.asia.</p>
+        <p className="text-red-600 text-sm mt-5">Nie udało się wysłać zgłoszenia. Spróbuj ponownie lub napisz na office@harmonylife.asia.</p>
       )}
 
       <button type="submit" disabled={status === 'sending'}
-        className="mt-6 w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gold text-primary text-sm font-medium tracking-wider uppercase px-8 py-3.5 rounded-md hover:bg-gold-light transition-colors duration-300 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">
+        className="mt-6 w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-btn text-btn-text text-sm font-medium tracking-wider uppercase px-8 py-3.5 rounded-md hover:bg-btn-hover transition-colors duration-300 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">
         {status === 'sending' ? 'Wysyłanie…' : 'Wyślij zgłoszenie'}
       </button>
-      <p className="text-cream/35 text-xs mt-4 leading-relaxed">
+      <p className="text-ink/35 text-xs mt-4 leading-relaxed">
         Zgłoszenie nie jest zobowiązujące. Wysyłając formularz zgadzasz się na kontakt w sprawie Klubu Inwestora Harmony Life. Twoje dane wykorzystamy wyłącznie do odpowiedzi na zgłoszenie.
       </p>
     </form>

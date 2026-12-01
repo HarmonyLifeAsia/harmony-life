@@ -80,7 +80,7 @@ export default function MembershipContent() {
             Każdy, kto inwestuje z Harmony Life, dołącza do klubu polskich przedsiębiorców na Koh Samui: coroczne spotkania na wyspie, grupy mentoringowe i pierwszeństwo do nowych okazji oraz wspólnych inwestycji.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.3 }} className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="#zgloszenie" className="inline-flex items-center gap-2 bg-gold text-primary text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-md hover:bg-gold-light transition-colors duration-300 cursor-pointer">
+            <a href="#zgloszenie" className="inline-flex items-center gap-2 bg-onscrim-gold text-scrim text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-md hover:bg-onscrim-gold-light transition-colors duration-300 cursor-pointer">
               Dołącz do klubu
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
             </a>
@@ -100,11 +100,11 @@ export default function MembershipContent() {
         <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-14 items-center">
           <motion.div {...fade}>
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Idea klubu</p>
-            <h2 className="font-serif text-3xl md:text-4xl text-cream mb-6 leading-tight">Więcej niż inwestycja — krąg ludzi, którzy myślą podobnie</h2>
-            <p className="text-cream/65 text-base leading-relaxed mb-4">
+            <h2 className="font-serif text-3xl md:text-4xl text-ink mb-6 leading-tight">Więcej niż inwestycja — krąg ludzi, którzy myślą podobnie</h2>
+            <p className="text-ink/65 text-base leading-relaxed mb-4">
               Zbudowaliśmy coś więcej niż osiedla. Zbudowaliśmy społeczność — przedsiębiorców z Polski, którzy chcą mieć kawałek Tajlandii i realny dochód, ale też ludzi wokół siebie, od których można się uczyć.
             </p>
-            <p className="text-cream/65 text-base leading-relaxed">
+            <p className="text-ink/65 text-base leading-relaxed">
               Klub nie jest produktem do kupienia. To warstwa, którą dostajesz jako inwestor Harmony Life — dobrowolna i bezpłatna. Przychodzisz, kiedy chcesz, i bierzesz z niej tyle, ile potrzebujesz.
             </p>
           </motion.div>
@@ -115,12 +115,12 @@ export default function MembershipContent() {
       </section>
 
       {/* Value strip */}
-      <section className="px-6 py-16" style={{ background: 'linear-gradient(160deg, #252542, #1a1a2e)' }}>
+      <section className="px-6 py-16 bg-sand">
         <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           {VALUE.map((s) => (
             <motion.div key={s.l} {...fade}>
               <p className="font-serif text-2xl md:text-3xl text-gradient-gold mb-2">{s.v}</p>
-              <p className="text-cream/55 text-sm leading-snug">{s.l}</p>
+              <p className="text-ink/55 text-sm leading-snug">{s.l}</p>
             </motion.div>
           ))}
         </div>
@@ -131,13 +131,13 @@ export default function MembershipContent() {
         <div className="max-w-6xl mx-auto">
           <motion.div {...fade} className="mb-12 max-w-2xl">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Co daje klub</p>
-            <h2 className="font-serif text-3xl md:text-4xl text-cream leading-tight">Sześć powodów, dla których warto być w środku</h2>
+            <h2 className="font-serif text-3xl md:text-4xl text-ink leading-tight">Sześć powodów, dla których warto być w środku</h2>
           </motion.div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {PILLARS.map((p) => (
-              <motion.div key={p.t} {...fade} className="border border-gold/15 rounded-xl p-8 hover:border-gold/35 transition-colors duration-300">
-                <h3 className="font-serif text-xl text-cream mb-3">{p.t}</h3>
-                <p className="text-cream/55 text-sm leading-relaxed">{p.d}</p>
+              <motion.div key={p.t} {...fade} className="bg-surface-soft border border-gold/20 rounded-xl p-8 hover:border-gold/35 transition-colors duration-300">
+                <h3 className="font-serif text-xl text-ink mb-3">{p.t}</h3>
+                <p className="text-ink/55 text-sm leading-relaxed">{p.d}</p>
               </motion.div>
             ))}
           </div>
@@ -145,7 +145,7 @@ export default function MembershipContent() {
       </section>
 
       {/* Coroczne spotkanie — Investor Days */}
-      <section className="relative px-6 py-28 overflow-hidden">
+      <section className="dark-island relative px-6 py-28 overflow-hidden">
         <div className="absolute inset-0">
           <img src="/images/projects/solaya/v2/03-osiedle-widok.webp" alt="" aria-hidden="true" loading="lazy" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-primary/85" />
@@ -164,34 +164,34 @@ export default function MembershipContent() {
         <div className="max-w-5xl mx-auto">
           <motion.div {...fade} className="mb-12 max-w-2xl">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Jak dołączyć</p>
-            <h2 className="font-serif text-3xl md:text-4xl text-cream leading-tight">Inwestujesz z nami — jesteś w klubie</h2>
+            <h2 className="font-serif text-3xl md:text-4xl text-ink leading-tight">Inwestujesz z nami — jesteś w klubie</h2>
           </motion.div>
           <div className="grid md:grid-cols-3 gap-6">
             {STEPS.map((s) => (
-              <motion.div key={s.n} {...fade} className="border border-gold/15 rounded-xl p-8">
+              <motion.div key={s.n} {...fade} className="border border-gold/20 rounded-xl p-8">
                 <span className="font-serif text-2xl text-gradient-gold block mb-5">{s.n}</span>
-                <h3 className="font-serif text-xl text-cream mb-3">{s.t}</h3>
-                <p className="text-cream/55 text-sm leading-relaxed">{s.d}</p>
+                <h3 className="font-serif text-xl text-ink mb-3">{s.t}</h3>
+                <p className="text-ink/55 text-sm leading-relaxed">{s.d}</p>
               </motion.div>
             ))}
           </div>
-          <motion.p {...fade} className="text-cream/40 text-xs mt-8">Członkostwo w klubie jest bezpłatne i dobrowolne — to benefit dla inwestorów Harmony Life, nie osobny produkt.</motion.p>
+          <motion.p {...fade} className="text-ink/40 text-xs mt-8">Członkostwo w klubie jest bezpłatne i dobrowolne — to benefit dla inwestorów Harmony Life, nie osobny produkt.</motion.p>
         </div>
       </section>
 
       {/* Głos założyciela */}
-      <section className="px-6 py-24" style={{ background: 'linear-gradient(160deg, #252542, #1a1a2e)' }}>
+      <section className="px-6 py-24 bg-sand">
         <div className="max-w-3xl mx-auto text-center">
           <motion.p {...fade} className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-6">Słowo założyciela</motion.p>
-          <motion.blockquote {...fade} className="font-serif text-2xl md:text-3xl text-cream leading-snug mb-6">
+          <motion.blockquote {...fade} className="font-serif text-2xl md:text-3xl text-ink leading-snug mb-6">
             „Zbudowaliśmy coś więcej niż osiedla — krąg ludzi, którzy myślą podobnie. Sam przeniosłem się z Warszawy na Koh Samui i wiem, ile daje dobre otoczenie. Chcę, żeby każdy nasz inwestor miał wokół siebie ludzi, od których można się uczyć — i z którymi można robić większe rzeczy.”
           </motion.blockquote>
-          <motion.p {...fade} className="text-cream/60 text-sm">Robert Jakub Szymański · założyciel Harmony Life</motion.p>
+          <motion.p {...fade} className="text-ink/60 text-sm">Robert Jakub Szymański · założyciel Harmony Life</motion.p>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="relative px-6 py-28 overflow-hidden">
+      <section className="dark-island relative px-6 py-28 overflow-hidden">
         <div className="absolute inset-0">
           <img src="/images/projects/solaya/v2/04-osiedle-rzedy.webp" alt="" aria-hidden="true" loading="lazy" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-primary/85" />
@@ -202,7 +202,7 @@ export default function MembershipContent() {
             Zostań inwestorem Harmony Life i dołącz do społeczności — albo umów niezobowiązującą rozmowę, na której opowiemy o projektach i o tym, jak działa klub.
           </motion.p>
           <motion.div {...fade} className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/pl/projects/solaya-residence" className="inline-flex items-center gap-2 bg-gold text-primary text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-md hover:bg-gold-light transition-colors duration-300 cursor-pointer">
+            <Link href="/pl/projects/solaya-residence" className="inline-flex items-center gap-2 bg-btn text-btn-text text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-md hover:bg-btn-hover transition-colors duration-300 cursor-pointer">
               Poznaj projekt SOLAYA Residence
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
             </Link>
@@ -218,21 +218,21 @@ export default function MembershipContent() {
         <div className="max-w-3xl mx-auto">
           <motion.div {...fade} className="mb-10">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Najczęstsze pytania</p>
-            <h2 className="font-serif text-3xl md:text-4xl text-cream leading-tight">Klub Inwestora — jak to działa</h2>
+            <h2 className="font-serif text-3xl md:text-4xl text-ink leading-tight">Klub Inwestora — jak to działa</h2>
           </motion.div>
           <div className="space-y-2">
             {FAQ.map((item, i) => {
               const open = openFaq === i
               return (
-                <div key={i} className="border border-gold/12 rounded-lg overflow-hidden bg-charcoal/20">
+                <div key={i} className="border border-gold/20 rounded-lg overflow-hidden bg-surface-soft">
                   <button type="button" onClick={() => setOpenFaq(open ? null : i)} aria-expanded={open}
-                    className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left hover:bg-white/5 transition-colors cursor-pointer">
-                    <span className="text-cream text-sm md:text-base font-medium">{item.q}</span>
+                    className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left hover:bg-field-hover transition-colors cursor-pointer">
+                    <span className="text-ink text-sm md:text-base font-medium">{item.q}</span>
                     <span className={`text-gold text-xl leading-none transition-transform duration-300 flex-shrink-0 ${open ? 'rotate-45' : ''}`}>+</span>
                   </button>
                   <div className={`grid transition-all duration-300 ${open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
                     <div className="overflow-hidden">
-                      <p className="px-5 pb-4 text-cream/60 text-sm leading-relaxed">{item.a}</p>
+                      <p className="px-5 pb-4 text-ink/60 text-sm leading-relaxed">{item.a}</p>
                     </div>
                   </div>
                 </div>
@@ -243,12 +243,12 @@ export default function MembershipContent() {
       </section>
 
       {/* Formularz zgłoszeniowy */}
-      <section id="zgloszenie" className="scroll-mt-24 px-6 py-24" style={{ background: 'linear-gradient(160deg, #252542, #1a1a2e)' }}>
+      <section id="zgloszenie" className="scroll-mt-24 px-6 py-24 bg-sand">
         <div className="max-w-3xl mx-auto">
           <motion.div {...fade} className="text-center mb-10">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Zgłoszenie</p>
-            <h2 className="font-serif text-3xl md:text-4xl text-cream leading-tight mb-4">Dołącz do Klubu Inwestora</h2>
-            <p className="text-cream/60 text-base leading-relaxed max-w-xl mx-auto">
+            <h2 className="font-serif text-3xl md:text-4xl text-ink leading-tight mb-4">Dołącz do Klubu Inwestora</h2>
+            <p className="text-ink/60 text-base leading-relaxed max-w-xl mx-auto">
               Zostaw zgłoszenie — odezwiemy się i opowiemy o społeczności, spotkaniach i aktualnych okazjach. Bez zobowiązań.
             </p>
           </motion.div>
@@ -261,7 +261,7 @@ export default function MembershipContent() {
       {/* Disclaimer */}
       <section className="px-6 pb-20 pt-4">
         <div className="max-w-3xl mx-auto">
-          <p className="text-cream/40 text-xs leading-relaxed border-t border-gold/10 pt-6">
+          <p className="text-ink/40 text-xs leading-relaxed border-t border-gold/15 pt-6">
             Klub Inwestora Harmony Life to społeczność i benefit dla inwestorów — nie stanowi produktu finansowego, oferty ani porady inwestycyjnej w rozumieniu prawa. Zakres aktywności i przywilejów może się zmieniać. Szczegóły dotyczące konkretnych inwestycji omawiamy indywidualnie.
           </p>
         </div>

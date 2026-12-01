@@ -1,22 +1,45 @@
 @import "tailwindcss";
 
+/*
+  Jasna wersja (1.12.2026). Tokeny semantyczne:
+  - primary: tło strony (len), primary-light: bielsze pasmo
+  - ink: kolor tekstu (granat), gold: złoto w tekście i liniach (brąz, kontrast 4:1 na lnie)
+  - surface / surface-soft: karty bielsze niż strona; sand: pasma sekcji o ton ciemniejsze
+  - field: pola formularzy; btn: przycisk główny (granat + szampańskie złoto)
+  - scrim / onscrim / onscrim-gold: stałe kolory na ciemnym wideo i zdjęciach (nie zmieniają się)
+  Klasa .dark-island (stopka, sticky CTA) przełącza te same tokeny na pierwotną ciemną paletę.
+*/
 @theme {
-  --color-primary: #1a1a2e;
-  --color-primary-light: #252542;
-  /* Fixed dark scrim for image/video overlays — stays dark in light mode too */
+  --color-primary: #F4EEE4;
+  --color-primary-light: #FFFFFF;
+  /* Fixed dark scrim for image/video overlays */
   --color-scrim: #1a1a2e;
-  /* Fixed text colors for content sitting on top of a scrim — match dark mode in both themes */
+  /* Fixed colors for content sitting on top of a scrim */
   --color-onscrim: #F5F0E8;
   --color-onscrim-gold: #C9A876;
-  --color-gold: #C9A876;
-  --color-gold-light: #DFC49A;
-  --color-gold-dark: #A8894F;
-  --color-cream: #F5F0E8;
-  --color-cream-dark: #E8DFD0;
+  --color-onscrim-gold-light: #DFC49A;
+  --color-gold: #8F7140;
+  --color-gold-light: #A8894F;
+  --color-gold-dark: #6F5630;
+  --color-ink: #1B1B2F;
+  --color-ink-dark: #2A2A42;
   --color-jungle: #4A7C59;
-  --color-jungle-light: #5A9A6E;
-  --color-charcoal: #2a2a42;
-  --color-muted: #8B8B9E;
+  --color-jungle-light: #3F7A52;
+  --color-muted: #6E6878;
+  --color-surface: rgba(255, 255, 255, 0.72);
+  --color-surface-soft: rgba(255, 255, 255, 0.5);
+  --color-sand: #ECE4D6;
+  --color-field: rgba(255, 255, 255, 0.75);
+  --color-field-hover: rgba(255, 255, 255, 0.6);
+  --color-btn: #1B1B2F;
+  --color-btn-hover: #2B2B47;
+  --color-btn-text: #E3CDA0;
+
+  /* Cienie: granatowe, niskie, zamiast czarnych */
+  --shadow-card: 0 1px 2px rgba(27, 27, 47, 0.03), 0 10px 28px -16px rgba(27, 27, 47, 0.14);
+  --shadow-lift: 0 1px 2px rgba(27, 27, 47, 0.04), 0 20px 44px -18px rgba(27, 27, 47, 0.22);
+  --shadow-float: 0 1px 2px rgba(27, 27, 47, 0.04), 0 16px 40px -18px rgba(27, 27, 47, 0.18);
+  --shadow-modal: 0 2px 4px rgba(27, 27, 47, 0.05), 0 28px 56px -20px rgba(27, 27, 47, 0.22);
 
   --font-serif: var(--font-playfair), Georgia, serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;
@@ -27,13 +50,34 @@
   --radius-xl: 24px;
 }
 
+/* Ciemne wyspy w pierwotnej palecie: te same klasy, inne wartości tokenów */
+.dark-island {
+  --color-primary: #1a1a2e;
+  --color-primary-light: #252542;
+  --color-gold: #C9A876;
+  --color-gold-light: #DFC49A;
+  --color-gold-dark: #A8894F;
+  --color-ink: #F5F0E8;
+  --color-ink-dark: #E8DFD0;
+  --color-jungle-light: #5A9A6E;
+  --color-muted: #8B8B9E;
+  --color-surface: rgba(42, 42, 66, 0.4);
+  --color-surface-soft: rgba(42, 42, 66, 0.25);
+  --color-sand: rgba(42, 42, 66, 0.2);
+  --color-field: rgba(255, 255, 255, 0.05);
+  --color-field-hover: rgba(255, 255, 255, 0.08);
+  --color-btn: #C9A876;
+  --color-btn-hover: #DFC49A;
+  --color-btn-text: #1a1a2e;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
   background-color: var(--color-primary);
-  color: var(--color-cream);
+  color: var(--color-ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -59,12 +103,17 @@ body {
   border: 0;
 }
 
-/* Gold gradient text utility */
-.text-gradient-gold {
-  background: linear-gradient(135deg, #C9A876 0%, #F0D9A8 50%, #A8894F 100%);
+/* Gold gradient text: głębszy na jasnym tle, jaśniejszy na scrimie i w ciemnych wyspach */
+.text-gradient-gold,
+.text-gradient-gold-bright {
+  background: linear-gradient(135deg, #8F7140 0%, #B8975A 50%, #6F5630 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+.text-gradient-gold-bright,
+.dark-island .text-gradient-gold {
+  background-image: linear-gradient(135deg, #C9A876 0%, #F0D9A8 50%, #A8894F 100%);
 }
 
 /* Subtle grain texture overlay */
@@ -83,7 +132,7 @@ body {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #1a1a2e;
+  background: #F4EEE4;
 }
 ::-webkit-scrollbar-thumb {
   background: #C9A876;

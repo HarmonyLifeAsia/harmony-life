@@ -20,7 +20,7 @@ export default function MediaImage({ src, alt, label = 'Image coming soon', imgC
     return (
       <div
         className="w-full h-full flex items-center justify-center"
-        style={{ background: 'linear-gradient(135deg, #252542, #1a1a2e)' }}
+        style={{ background: 'linear-gradient(135deg, #ECE4D6, #F4EEE4)' }}
       >
         <div className="text-center px-4">
           <div className="w-10 h-10 mx-auto mb-2 border border-gold/30 rounded-full flex items-center justify-center">

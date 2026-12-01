@@ -41,14 +41,14 @@ export default function NewsletterForm({ size = 'default' }: { size?: 'default' 
           aria-label="Email for newsletter"
           required
           disabled={status === 'sending'}
-          className={`flex-1 bg-white/5 border border-gold/20 text-cream rounded-sm placeholder:text-cream/30 focus:outline-none focus:border-gold/60 transition-colors disabled:opacity-50 ${
+          className={`flex-1 bg-field border border-gold/30 text-ink rounded-sm placeholder:text-ink/30 focus:outline-none focus:border-gold/60 transition-colors disabled:opacity-50 ${
             large ? 'text-base px-5 py-3.5' : 'text-xs px-3 py-2'
           }`}
         />
         <button
           type="submit"
           disabled={status === 'sending'}
-          className={`bg-gold text-primary rounded-sm hover:bg-gold-light transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-wait ${
+          className={`bg-btn text-btn-text rounded-sm hover:bg-btn-hover transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-wait ${
             large ? 'text-sm tracking-wide px-8 py-3.5 font-medium' : 'text-xs px-4 py-2'
           }`}
         >
@@ -56,7 +56,7 @@ export default function NewsletterForm({ size = 'default' }: { size?: 'default' 
         </button>
       </div>
       {status === 'error' && (
-        <p className={`text-red-400 ${large ? 'text-sm' : 'text-xs'}`}>{t.subscribeError}</p>
+        <p className={`text-red-600 ${large ? 'text-sm' : 'text-xs'}`}>{t.subscribeError}</p>
       )}
     </form>
   )

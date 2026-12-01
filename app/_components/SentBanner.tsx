@@ -24,7 +24,7 @@ export default function SentBanner({ title, text }: { title: string; text: strin
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
-          className="fixed top-24 left-1/2 -translate-x-1/2 z-[110] bg-primary border border-gold/40 rounded-lg px-6 py-4 shadow-xl shadow-black/40 flex items-center gap-3 max-w-[90vw]"
+          className="fixed top-24 left-1/2 -translate-x-1/2 z-[110] bg-primary border border-gold/40 rounded-lg px-6 py-4 shadow-float flex items-center gap-3 max-w-[90vw]"
         >
           <div className="w-9 h-9 rounded-full border border-gold/40 flex items-center justify-center flex-shrink-0">
             <svg className="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -32,8 +32,8 @@ export default function SentBanner({ title, text }: { title: string; text: strin
             </svg>
           </div>
           <div>
-            <p className="text-cream font-medium text-sm">{title}</p>
-            <p className="text-cream/60 text-xs">{text}</p>
+            <p className="text-ink font-medium text-sm">{title}</p>
+            <p className="text-ink/60 text-xs">{text}</p>
           </div>
         </motion.div>
       )}

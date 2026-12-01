@@ -167,7 +167,7 @@ export default function CinematicTour({ lang }: Props) {
               <p className="font-serif text-4xl md:text-6xl lg:text-7xl text-onscrim leading-[1.05] whitespace-pre-line mb-8">{scene.caption}</p>
               {isLast && (
                 <motion.div style={isMobile ? { opacity: 1 } : { opacity: ctaOpacity, y: ctaY }}>
-                  <Link href={`/${lang}/projects/harmony-life-oasis`} className="inline-flex items-center gap-2 bg-gold text-scrim px-7 py-3.5 text-sm font-medium tracking-wider hover:bg-gold-light transition-colors duration-300">
+                  <Link href={`/${lang}/projects/harmony-life-oasis`} className="inline-flex items-center gap-2 bg-onscrim-gold text-scrim px-7 py-3.5 text-sm font-medium tracking-wider hover:bg-onscrim-gold-light transition-colors duration-300">
                     {t.cta}
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />

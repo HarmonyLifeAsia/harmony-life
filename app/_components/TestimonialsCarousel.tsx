@@ -18,7 +18,7 @@ export default function TestimonialsCarousel() {
   }
 
   return (
-    <section className="py-24 px-6 bg-charcoal/20">
+    <section className="py-24 px-6 bg-sand">
       <div className="max-w-7xl mx-auto">
         <div className="mb-16 flex justify-center">
           <SectionHeading eyebrow={t.eyebrow} title={t.title} subtitle={t.subtitle} />
@@ -40,13 +40,13 @@ export default function TestimonialsCarousel() {
               </svg>
               <div className="space-y-5 mb-10">
                 {testimonials[current].quote.split('\n\n').map((paragraph, i) => (
-                  <p key={i} className="font-serif text-base md:text-lg text-cream/85 leading-relaxed italic">
+                  <p key={i} className="font-serif text-base md:text-lg text-ink/85 leading-relaxed italic">
                     {paragraph}
                   </p>
                 ))}
               </div>
               <div className="text-center">
-                <p className="text-cream font-medium">{testimonials[current].author}</p>
+                <p className="text-ink font-medium">{testimonials[current].author}</p>
                 <p className="text-gold/60 text-sm mt-1 tracking-wide">{testimonials[current].property}</p>
               </div>
             </motion.div>
