@@ -30,7 +30,7 @@ export interface Project {
   bookingUrl?: string // delivered/rentable project — show a "book your stay" CTA instead of payment schedule
   available?: number // units currently for sale (shown as "3 of 10" next to units)
   promoNote?: string // short promotion line under the price on cards and partner pages (localized via projectContent)
-  hidden?: boolean // kept in data, but out of lists, sitemap and partner pages; page stays reachable by direct link, noindex
+  hidden?: boolean // phased out: kept in data, never shown; lists, sitemap and partners skip it, its page redirects to the projects list
 }
 
 export const projects: Project[] = [

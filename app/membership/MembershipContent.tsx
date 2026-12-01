@@ -66,7 +66,7 @@ export default function MembershipContent() {
       {/* Hero */}
       <section className="relative min-h-[88vh] flex items-center px-6 overflow-hidden">
         <div className="absolute inset-0">
-          <img src="/images/projects/solaya/v2/02-osiedle-morze.webp" alt="" aria-hidden="true" fetchPriority="high" decoding="async" className="w-full h-full object-cover" />
+          <img src="/images/projects/harmony-life-oasis/gallery/02.webp" alt="" aria-hidden="true" fetchPriority="high" decoding="async" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-shade via-shade/75 to-shade/55" />
         </div>
         <div className="max-w-3xl mx-auto relative z-10 text-center">
@@ -109,7 +109,7 @@ export default function MembershipContent() {
             </p>
           </motion.div>
           <motion.div {...fade} className="relative">
-            <img src="/images/projects/solaya/v2/10-willa-taras.webp" alt="Willa Harmony Life z prywatnym basenem i widokiem na morze, Koh Samui" loading="lazy" decoding="async" className="w-full h-[420px] object-cover rounded-2xl" />
+            <img src="/images/projects/harmony-life-one/basen-dzien.webp" alt="Willa Harmony Life One z prywatnym basenem, Koh Samui" loading="lazy" decoding="async" className="w-full h-[420px] object-cover rounded-2xl" />
           </motion.div>
         </div>
       </section>
@@ -147,7 +147,7 @@ export default function MembershipContent() {
       {/* Coroczne spotkanie — Investor Days */}
       <section className="dark-island relative px-6 py-28 overflow-hidden">
         <div className="absolute inset-0">
-          <img src="/images/projects/solaya/v2/03-osiedle-widok.webp" alt="" aria-hidden="true" loading="lazy" className="w-full h-full object-cover" />
+          <img src="/images/projects/harmony-life-oasis/gallery/03.webp" alt="" aria-hidden="true" loading="lazy" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-shade/85" />
         </div>
         <div className="max-w-4xl mx-auto relative z-10 text-center">
@@ -193,7 +193,7 @@ export default function MembershipContent() {
       {/* CTA */}
       <section className="dark-island relative px-6 py-28 overflow-hidden">
         <div className="absolute inset-0">
-          <img src="/images/projects/solaya/v2/04-osiedle-rzedy.webp" alt="" aria-hidden="true" loading="lazy" className="w-full h-full object-cover" />
+          <img src="/images/projects/harmony-life-oasis/gallery/01.webp" alt="" aria-hidden="true" loading="lazy" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-shade/85" />
         </div>
         <div className="max-w-3xl mx-auto relative z-10 text-center">
@@ -202,8 +202,8 @@ export default function MembershipContent() {
             Zostań inwestorem Harmony Life i dołącz do społeczności — albo umów niezobowiązującą rozmowę, na której opowiemy o projektach i o tym, jak działa klub.
           </motion.p>
           <motion.div {...fade} className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/pl/projects/solaya-residence" className="inline-flex items-center gap-2 bg-btn text-btn-text text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-md hover:bg-btn-hover transition-colors duration-300 cursor-pointer">
-              Poznaj projekt SOLAYA Residence
+            <Link href="/pl/projects/harmony-life-oasis" className="inline-flex items-center gap-2 bg-btn text-btn-text text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-md hover:bg-btn-hover transition-colors duration-300 cursor-pointer">
+              Poznaj projekt Harmony Life Oasis
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
             </Link>
             <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border border-onscrim-gold/60 text-onscrim-gold text-sm tracking-wider uppercase px-7 py-3.5 rounded-md hover:bg-onscrim-gold hover:text-scrim transition-all duration-300 cursor-pointer">

@@ -3,6 +3,7 @@
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { useDict } from './LangProvider'
+import { visibleProjects } from '../_data/projects'
 
 interface StatProps {
   numeric: number
@@ -36,7 +37,7 @@ export default function CounterBar() {
   const t = dict.stats
 
   const stats = [
-    { numeric: 5,   suffix: '',  label: t.developments },
+    { numeric: visibleProjects.length, suffix: '', label: t.developments },
     { numeric: 10,  suffix: '+', label: t.experience },
     { numeric: 150, suffix: '+', label: t.projectsEurope },
     { numeric: 300, suffix: '+', label: t.sunnyDays },

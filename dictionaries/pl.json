@@ -27,7 +27,7 @@
   "projects": {
     "eyebrow": "Nasze portfolio",
     "title": "Wyjątkowe inwestycje",
-    "subtitle": "Sześć projektów na Koh Samui — od willi z prywatnym basenem po apartamenty z widokiem na morze.",
+    "subtitle": "Wille na Koh Samui: oddane osiedla, które pracują w najmie, i nowe projekty w sprzedaży.",
     "viewDetails": "Zobacz szczegóły",
     "beds": "Sypialnie",
     "from": "Od",
@@ -143,7 +143,7 @@
     "selectPlaceholder": "— wybierz —",
     "investmentHill": "Harmony Life Hill",
     "investmentOasis": "Harmony Life Oasis",
-    "investmentSolaya": "Harmony Life Solaya",
+    "investmentOne": "Harmony Life One",
     "investmentBest": "Wybierz dla mnie najlepszą inwestycję",
     "budgetLabel": "Mój budżet",
     "budget1": "do 500 tys zł",
@@ -162,7 +162,7 @@
     "enquiryAbout": "Zapytanie o:"
   },
   "footer": {
-    "tagline": "Europejskie standardy budowlane spotykają tropikalną azjatycką harmonię. Ekskluzywne wille i apartamenty na Koh Samui, realizowane przez Roberta Szymańskiego z ponad 10-letnim doświadczeniem.",
+    "tagline": "Europejskie standardy budowlane spotykają tropikalną azjatycką harmonię. Ekskluzywne wille na Koh Samui, realizowane przez Roberta Szymańskiego z ponad 10-letnim doświadczeniem.",
     "quickLinks": "Szybkie linki",
     "contact": "Kontakt",
     "newsletter": "Bądź na bieżąco",
@@ -321,7 +321,7 @@
     "founderBio1": "Urodzony w Gdańsku, z wykształcenia inżynier i kierownik projektów, Robert rozpoczął karierę w budownictwie mieszkaniowym w Warszawie na początku lat 2000. Przez staranne rzemiosło i bezwzględną odmowę iść na skróty, zbudował jedno z najbardziej szanowanych portfeli w polskim sektorze luksusowych nieruchomości.",
     "founderBio2": "Jego projekty były znane z trwałości konstrukcji, efektywności energetycznej dekady wyprzedzającej regulacje i poziomu wykończenia uzasadniającego ceny premium. Nabywcy wiedzieli: jeśli Robert to zbudował, będzie trwać.",
     "founderBio3": "Przeprowadzka na Koh Samui w 2019 r. nie była emeryturą — była ekspansją. Robert zidentyfikował niedosłużony rynek: międzynarodowych nabywców i inwestorów, którzy pragnęli tropikalnego luksusu, ale wymagali europejskich standardów budowlanych. Nie tylko estetyki, ale autentycznie lepszych budynków.",
-    "founderBio4": "Dziś Harmony Life realizuje pięć projektów na wyspie, a Robert osobiście nadzoruje kontrolę jakości na każdej budowie. Jego filozofia nie zmieniła się: buduj tak, jakby twoja rodzina miała tam mieszkać.",
+    "founderBio4": "Dziś Harmony Life ma na wyspie oddane, wynajmowane osiedla i kolejne projekty w sprzedaży, a Robert osobiście nadzoruje kontrolę jakości na każdej budowie. Jego filozofia nie zmieniła się: buduj tak, jakby twoja rodzina miała tam mieszkać.",
     "founderQuote": "Koh Samui to raj. Ale raj zasługuje na budynki, które przetrwają pokolenie, a nie pięć lat. To właśnie budujemy.",
     "founderBullet1": "Ponad 10 lat w budownictwie",
     "founderBullet2": "150+ projektów w Warszawie",

@@ -1,8 +1,8 @@
 import { redirect } from 'next/navigation'
-import { projects } from '../../_data/projects'
+import { visibleProjects } from '../../_data/projects'
 
 export function generateStaticParams() {
-  return projects.map((p) => ({ slug: p.slug }))
+  return visibleProjects.map((p) => ({ slug: p.slug }))
 }
 
 export default async function OldProjectPage({ params }: { params: Promise<{ slug: string }> }) {

@@ -27,7 +27,7 @@
   "projects": {
     "eyebrow": "Unser Portfolio",
     "title": "Außergewöhnliche Projekte",
-    "subtitle": "Sechs Projekte auf Koh Samui — von Villen mit Privatpool bis zu Apartments mit Meerblick.",
+    "subtitle": "Villen auf Koh Samui: übergebene Anlagen in Vermietung und neue Projekte im Verkauf.",
     "viewDetails": "Details ansehen",
     "beds": "Schlafzimmer",
     "from": "Ab",
@@ -143,7 +143,7 @@
     "selectPlaceholder": "— auswählen —",
     "investmentHill": "Harmony Life Hill",
     "investmentOasis": "Harmony Life Oasis",
-    "investmentSolaya": "Harmony Life Solaya",
+    "investmentOne": "Harmony Life One",
     "investmentBest": "Wählen Sie die beste Investition für mich",
     "budgetLabel": "Mein Budget",
     "budget1": "bis 125 Tsd. USD",
@@ -162,7 +162,7 @@
     "enquiryAbout": "Anfrage zu:"
   },
   "footer": {
-    "tagline": "Europäische Baustandards treffen auf tropische asiatische Harmonie. Premium-Villen und Apartments auf Koh Samui, entwickelt von Robert Szymański mit über 10 Jahren Erfahrung.",
+    "tagline": "Europäische Baustandards treffen auf tropische asiatische Harmonie. Premium-Villen auf Koh Samui, entwickelt von Robert Szymański mit über 10 Jahren Erfahrung.",
     "quickLinks": "Schnellzugriff",
     "contact": "Kontakt",
     "newsletter": "Immer aktuell",
@@ -321,7 +321,7 @@
     "founderBio1": "In Danzig geboren und als Ingenieur und Projektmanager ausgebildet, begann Robert seine Karriere im Wohnungsbau in Warschau Anfang der 2000er Jahre. Durch sorgfältige Handwerkskunst und die absolute Weigerung, Abstriche zu machen, baute er eines der angesehensten Portfolios im polnischen Luxuswohnungssektor.",
     "founderBio2": "Seine Projekte waren bekannt für strukturelle Langlebigkeit, Energieeffizienz weit vor den Vorschriften und ein Ausbaustandard, der Premiumpreise rechtfertigte. Käufer wussten: Wenn Robert es gebaut hat, hält es.",
     "founderBio3": "Der Umzug nach Koh Samui im Jahr 2019 war keine Pensionierung — es war eine Expansion. Robert identifizierte einen unterversorgten Markt: internationale Käufer und Investoren, die tropischen Luxus wollten, aber europäische Baustandards forderten. Nicht nur Ästhetik, sondern wirklich überlegene Gebäude.",
-    "founderBio4": "Heute betreibt Harmony Life fünf Projekte auf der Insel, und Robert überwacht persönlich die Qualitätskontrolle bei jeder Entwicklung. Seine Philosophie hat sich nicht geändert: Baue es so, als ob deine Familie dort leben würde.",
+    "founderBio4": "Heute hat Harmony Life auf der Insel übergebene, vermietete Anlagen und weitere Projekte im Verkauf, und Robert überwacht persönlich die Qualitätskontrolle bei jeder Entwicklung. Seine Philosophie hat sich nicht geändert: Baue es so, als ob deine Familie dort leben würde.",
     "founderQuote": "Koh Samui ist das Paradies. Aber das Paradies verdient Gebäude, die eine Generation überdauern — nicht fünf Jahre. Das ist es, was wir bauen.",
     "founderBullet1": "Über 10 Jahre in der Entwicklung",
     "founderBullet2": "150+ Projekte in Warschau",

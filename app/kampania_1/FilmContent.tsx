@@ -28,15 +28,15 @@ const FIT_YES = [
 const TRUST = [
   { t: 'Polski deweloper', d: '100+ mieszkań inwestycyjnych w Polsce, 200+ najemców w zarządzaniu. Dziś buduje na Koh Samui w europejskich standardach.' },
   { t: 'Legalnie i przejrzyście', d: 'Konstrukcja prawna oparta o rekomendacje tajskiego rządu, prowadzona z prawnikami. Bez ukrytych haczyków.' },
-  { t: 'Dowozimy, co pokazujemy', d: 'Harmony Life One — wyprzedane na starcie. Kolejne osiedla w budowie i sprzedaży. Render → rzeczywistość.' },
+  { t: 'Dowozimy, co pokazujemy', d: 'Harmony Life One — oddane i od lat w najmie. Kolejne osiedla w budowie i sprzedaży. Render → rzeczywistość.' },
   { t: 'Realny benchmark', d: 'Podobne wille w okolicy wynajmują się za 383–522 tys. THB / 30 nocy w średnim sezonie (Booking.com).' },
 ]
 
 // Zajawki aktualnie dostępnych inwestycji (otwierane w nowej karcie,
 // żeby nie wybijać leada ze strony kampanii).
 const PROJECTS = [
-  { img: '/images/projects/solaya/v2/02-osiedle-morze.webp', name: 'SOLAYA Residence', desc: 'Wille premium 2–3 sypialnie z widokiem na morze · Plai Laem', href: '/pl/projects/solaya-residence' },
   { img: '/images/projects/harmony-life-oasis/gallery/01.webp', name: 'Harmony Life Oasis', desc: '53 wille z widokiem na morze · od 6,2 mln THB', href: '/pl/projects/harmony-life-oasis' },
+  { img: '/images/projects/harmony-life-one/basen-dzien.webp', name: 'Harmony Life One', desc: 'Gotowe wille boho, od lat w najmie · 3 wille po 8,9 mln THB', href: '/pl/projects/harmony-life-one' },
   { img: '/images/projects/harmony-life-hill-2/01.webp', name: 'Harmony Life Hill 2', desc: '5 willi premium na wzgórzu — etap drugi', href: '/pl/projects/harmony-life-hill-2' },
 ]
 

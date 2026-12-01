@@ -17,7 +17,7 @@ interface ContactFormProps {
 function presetInvestment(name?: string) {
   if (!name) return ''
   if (/oasis/i.test(name)) return 'Harmony Life Oasis'
-  if (/solaya/i.test(name)) return 'Harmony Life Solaya'
+  if (/\bone\b/i.test(name)) return 'Harmony Life One'
   if (/hill/i.test(name)) return 'Harmony Life Hill'
   return ''
 }
@@ -91,7 +91,7 @@ export default function ContactForm({ projectName, compact = false }: ContactFor
             <option value="">{t.selectPlaceholder}</option>
             <option value={t.investmentHill}>{t.investmentHill}</option>
             <option value={t.investmentOasis}>{t.investmentOasis}</option>
-            <option value={t.investmentSolaya}>{t.investmentSolaya}</option>
+            <option value={t.investmentOne}>{t.investmentOne}</option>
             <option value={t.investmentBest}>{t.investmentBest}</option>
           </select>
         </div>

@@ -1,7 +1,7 @@
 import Link from 'next/link'
-import { notFound } from 'next/navigation'
+import { notFound, redirect } from 'next/navigation'
 import type { Metadata } from 'next'
-import { projects, getProjectBySlug } from '../../../_data/projects'
+import { visibleProjects, getProjectBySlug } from '../../../_data/projects'
 import { localizeProject, statusLabel, formatUnits } from '../../../_data/localizeProject'
 import { CALENDLY_URL, SITE_URL } from '../../../_data/site'
 import { getDictionary, hasLocale } from '../../../_i18n/dictionaries'
@@ -20,7 +20,7 @@ import HlOneVillas from '../../../_components/HlOneVillas'
 import { SOLAYA_COPY, SOLAYA_IMAGES, type SolayaLocale } from '../../../_data/solayaContent'
 
 export function generateStaticParams() {
-  return projects.flatMap(p => [
+  return visibleProjects.flatMap(p => [
     { lang: 'en', slug: p.slug },
     { lang: 'pl', slug: p.slug },
     { lang: 'de', slug: p.slug },
@@ -34,7 +34,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang, slug } = await params
   const raw = getProjectBySlug(slug)
-  if (!raw) return {}
+  if (!raw || raw.hidden) return {}
 
   if (slug === 'solaya-residence' && hasLocale(lang)) {
     const c = SOLAYA_COPY[lang]
@@ -45,8 +45,6 @@ export async function generateMetadata({
       title: `SOLAYA Residence — ${c.hero.title} | Harmony Life`,
       description: desc,
       alternates: { canonical: url },
-      // Projekt ukryty (1.12.2026): strona tylko z bezpośredniego linku, bez indeksowania.
-      robots: { index: false, follow: false },
       openGraph: {
         type: 'website', url, siteName: 'Harmony Life',
         title: `SOLAYA Residence — ${c.hero.title}`, description: c.hero.subtitle,
@@ -73,6 +71,8 @@ export default async function ProjectPage({
 
   const rawProject = getProjectBySlug(slug)
   if (!rawProject) notFound()
+  // Projekt wygaszony: nigdy go nie pokazujemy, stare linki trafiają na listę projektów.
+  if (rawProject.hidden) redirect(`/${lang}/#projects`)
 
   // SOLAYA uses a dedicated, full bespoke sales page (12 sections) instead of
   // the generic project template.
