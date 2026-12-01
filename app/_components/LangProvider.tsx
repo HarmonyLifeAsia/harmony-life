@@ -1,6 +1,6 @@
 'use client'
 
-import { createContext, useContext } from 'react'
+import { createContext, useContext, useEffect } from 'react'
 import type { Dictionary } from '../_i18n/dictionaries'
 
 interface LangContextValue {
@@ -19,6 +19,11 @@ export function LangProvider({
   lang: string
   children: React.ReactNode
 }) {
+  // Root layout nie zna segmentu [lang], więc <html lang> ustawiamy tutaj (czytniki ekranu, tłumacz w przeglądarce).
+  useEffect(() => {
+    document.documentElement.lang = lang
+  }, [lang])
+
   return (
     <LangContext.Provider value={{ dict, lang }}>
       {children}
