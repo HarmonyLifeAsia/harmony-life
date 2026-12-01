@@ -28,7 +28,9 @@ export default function LoopingVideo({ videoId, start = 0, endTrim = 0 }: Props)
       if (cancelled || !holderRef.current || !w.YT?.Player) return
       playerRef.current = new w.YT.Player(holderRef.current, {
         videoId,
+        host: 'https://www.youtube-nocookie.com',
         playerVars: {
+          origin: window.location.origin,
           autoplay: 1, mute: 1, controls: 0, modestbranding: 1,
           playsinline: 1, rel: 0, disablekb: 1, fs: 0, iv_load_policy: 3,
           start,

@@ -34,7 +34,9 @@ export default function HeroVideo() {
       if (cancelled || !holderRef.current || !window.YT?.Player) return
       playerRef.current = new window.YT.Player(holderRef.current, {
         videoId: VIDEO_ID,
+        host: 'https://www.youtube-nocookie.com',
         playerVars: {
+          origin: window.location.origin,
           autoplay: 1, mute: 1, controls: 0, modestbranding: 1,
           playsinline: 1, rel: 0, disablekb: 1, fs: 0, iv_load_policy: 3,
           start: START,
