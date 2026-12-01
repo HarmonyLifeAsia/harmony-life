@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
+import { notFound, redirect } from 'next/navigation'
 import { hasLocale } from '../../_i18n/dictionaries'
 import CopyPrompt from '../../_components/CopyPrompt'
 import { plOnlyAlternates } from '../../_i18n/seo'
@@ -33,6 +33,7 @@ function Step({ n, title, children }: { n: string; title: string; children: Reac
 export default async function PoradnikPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params
   if (!hasLocale(lang)) notFound()
+  if (lang !== 'pl') redirect('/pl/poradnik') // strona tylko po polsku
 
   return (
     <>

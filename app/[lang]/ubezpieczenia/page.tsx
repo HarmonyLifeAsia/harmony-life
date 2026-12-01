@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
+import { notFound, redirect } from 'next/navigation'
 import { hasLocale } from '../../_i18n/dictionaries'
 import UbezpieczeniaContent from '../../ubezpieczenia/UbezpieczeniaContent'
 import { plOnlyAlternates } from '../../_i18n/seo'
@@ -13,5 +13,6 @@ export const metadata: Metadata = {
 export default async function UbezpieczeniaPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params
   if (!hasLocale(lang)) notFound()
+  if (lang !== 'pl') redirect('/pl/ubezpieczenia') // strona tylko po polsku
   return <UbezpieczeniaContent />
 }

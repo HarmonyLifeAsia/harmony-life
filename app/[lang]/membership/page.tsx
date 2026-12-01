@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
+import { notFound, redirect } from 'next/navigation'
 import { hasLocale } from '../../_i18n/dictionaries'
 import { SITE_URL } from '../../_data/site'
 import MembershipContent from '../../membership/MembershipContent'
@@ -86,6 +86,7 @@ const jsonLd = {
 export default async function MembershipPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params
   if (!hasLocale(lang)) notFound()
+  if (lang !== 'pl') redirect('/pl/membership') // strona tylko po polsku
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
