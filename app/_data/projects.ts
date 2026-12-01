@@ -29,6 +29,7 @@ export interface Project {
   locationImage?: string // illustrated location map with key points
   bookingUrl?: string // delivered/rentable project — show a "book your stay" CTA instead of payment schedule
   available?: number // units currently for sale (shown as "3 of 10" next to units)
+  promoNote?: string // short promotion line under the price on cards and partner pages (localized via projectContent)
   hidden?: boolean // kept in data, but out of lists, sitemap and partner pages; page stays reachable by direct link, noindex
 }
 
@@ -207,7 +208,9 @@ export const projects: Project[] = [
     type: 'Villas',
     bedrooms: '1–4',
     bathrooms: '1–4',
-    priceFrom: '฿6.2M · $190,000',
+    // Promocja (1.12.2026): cztery wille Typu A po 5,5 mln THB — szczegóły w oasisPromo.ts.
+    priceFrom: '฿5.5M · $169,000',
+    promoNote: 'Promotion: 4 Type A villas at ฿5.5M instead of ฿6.2M, until all four are sold.',
     units: 53,
     area: '90–345 m²',
     landArea: '123–432 m²',

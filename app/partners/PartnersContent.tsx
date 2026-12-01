@@ -125,6 +125,9 @@ export default function PartnersContent({ projects, soldOut }: { projects: Proje
                   <div><dt className="text-ink/45 text-xs mb-1">{p.colBedrooms}</dt><dd className="text-ink">{project.bedrooms}</dd></div>
                   <div><dt className="text-ink/45 text-xs mb-1">{p.colArea}</dt><dd className="text-ink">{project.area}</dd></div>
                 </dl>
+                {project.promoNote && (
+                  <p className="-mt-3 mb-7 text-xs leading-relaxed text-gold">{project.promoNote}</p>
+                )}
                 <div className="mt-auto flex flex-col gap-2.5">
                   <Link href={`/${lang}/projects/${project.slug}`} className={linkClass}>{p.linkProject}</Link>
                   {project.offer && (

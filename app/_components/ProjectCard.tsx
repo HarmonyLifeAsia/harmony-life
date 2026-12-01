@@ -79,6 +79,10 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
             <p className="text-gold text-xs tracking-wider mb-3">{project.tagline}</p>
             <p className="text-ink/50 text-sm leading-relaxed mb-4 line-clamp-2">{project.description}</p>
 
+            {project.promoNote && (
+              <p className="mb-4 rounded-md bg-sand px-3 py-2 text-xs leading-relaxed text-ink/70">{project.promoNote}</p>
+            )}
+
             <div className="grid grid-cols-3 gap-3 pt-4 border-t border-gold/15">
               <div>
                 <p className="text-ink/30 text-[10px] uppercase tracking-wide mb-0.5">{t.beds}</p>

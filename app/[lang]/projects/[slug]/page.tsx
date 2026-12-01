@@ -9,6 +9,8 @@ import ContactForm from '../../../_components/ContactForm'
 import GalleryLightbox from '../../../_components/GalleryLightbox'
 import MediaGallery from '../../../_components/MediaGallery'
 import OasisMedia from '../../../_components/OasisMedia'
+import OasisPromo from '../../../_components/OasisPromo'
+import { withOasisPromo } from '../../../_data/oasisPromo'
 import { OasisTimeline, OasisLocationTimes, OasisClosing } from '../../../_components/OasisSections'
 import { OASIS_COPY, type OasisLocale } from '../../../_data/oasisContent'
 import { OASIS_MODEL_COPY, type OasisModelLocale } from '../../../_data/oasisModelContent'
@@ -159,6 +161,8 @@ export default async function ProjectPage({
         <div className="grid lg:grid-cols-3 gap-12">
           {/* Main content */}
           <div className="lg:col-span-2 space-y-16">
+            {isOasis && <OasisPromo lang={lang} c={dict.oasisPromo} />}
+
             <div>
               <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">{t.aboutEyebrow}</p>
               <h2 className="font-serif text-3xl text-ink mb-6">{t.overviewTitle}</h2>
@@ -206,6 +210,7 @@ export default async function ProjectPage({
                 <OasisMedia
                   o={dict.oasis as unknown as Record<string, string>}
                   cf={dict.contactForm as unknown as Record<string, string>}
+                  promo={dict.oasisPromo}
                   lang={lang as OasisLocale}
                 />
               </>
@@ -366,6 +371,11 @@ export default async function ProjectPage({
                 <span className={`inline-flex text-[10px] tracking-wider uppercase px-2.5 py-1 rounded-full border font-medium ${statusColors[project.status]}`}>
                   {statusLabel(project.status, dict)}
                 </span>
+                {isOasis && (
+                  <p className="mt-4 border-t border-gold/15 pt-4 text-xs leading-relaxed text-ink/60">
+                    {withOasisPromo(dict.oasisPromo.sidebar, lang)}
+                  </p>
+                )}
 
                 <div className="mt-6 space-y-3">
                   <a

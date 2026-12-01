@@ -3,7 +3,9 @@ import VillaQuickContact from './VillaQuickContact'
 import SentBanner from './SentBanner'
 import OasisVillaMapSection from './OasisVillaMapSection'
 import { OasisVillaSpecs, OasisSpecsNote, OasisFinishing, OasisFurnishing, OasisManagement } from './OasisSections'
+import { OasisTypePromo } from './OasisPromo'
 import type { OasisLocale } from '../_data/oasisContent'
+import { OASIS_PROMO, type OasisPromoCopy } from '../_data/oasisPromo'
 import {
   OASIS_MAIN_GALLERY,
   OASIS_CONSTRUCTION,
@@ -16,8 +18,8 @@ import {
 // Oasis-only media sections: development gallery, villa types (floor plan +
 // visualisations + CTAs), finishing standard, furnishing, rental management,
 // construction progress, and a video.
-// `o` is dict.oasis, `cf` is dict.contactForm.
-export default function OasisMedia({ o, cf, lang }: { o: Record<string, string>; cf: Record<string, string>; lang: OasisLocale }) {
+// `o` is dict.oasis, `cf` is dict.contactForm, `promo` is dict.oasisPromo.
+export default function OasisMedia({ o, cf, promo, lang }: { o: Record<string, string>; cf: Record<string, string>; promo: OasisPromoCopy; lang: OasisLocale }) {
   return (
     <>
       <SentBanner title={cf.successTitle} text={cf.successText} />
@@ -37,9 +39,10 @@ export default function OasisMedia({ o, cf, lang }: { o: Record<string, string>;
         <p className="font-serif text-2xl text-ink mb-8">{o.villaTypesTitle}</p>
         <div className="space-y-14">
           {OASIS_VILLAS.map((v) => (
-            <div key={v.id} className="border-t border-gold/15 pt-8 first:border-0 first:pt-0">
+            <div key={v.id} id={`villa-${v.id}`} className="scroll-mt-24 border-t border-gold/15 pt-8 first:border-0 first:pt-0">
               <h3 className="font-serif text-xl text-ink mb-1">{o[v.nameKey]}</h3>
               <OasisVillaSpecs villa={v} lang={lang} />
+              {v.id === OASIS_PROMO.villaTypeId && <OasisTypePromo lang={lang} c={promo} />}
 
               <p className="text-ink/40 text-[10px] tracking-widest uppercase mb-2">{o.floorPlanLabel}</p>
               <div className="mb-6">
