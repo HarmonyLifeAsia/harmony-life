@@ -395,13 +395,6 @@
     "buildingLabel": "Building",
     "floorLabel": "Floor"
   },
-  "compare": {
-    "eyebrow": "Proof, not a promise",
-    "title": "Render → reality",
-    "subtitle": "Harmony Life One — our debut, sold out on launch day. First the design renders, below the same development today, delivered. We build what we show.",
-    "renderLabel": "Visualisation (design)",
-    "realLabel": "Built & delivered — today"
-  },
   "projectContent": {
     "harmony-life-one": {
       "tagline": "10 Boho Villas — Fully Sold Out",
@@ -501,24 +494,6 @@
         "60–173 m² terrace · flagship rooftop type",
         "European build quality",
         "Full rental management"
-      ]
-    },
-    "harmony-life-wellness": {
-      "tagline": "Wellness, Spa & Café — by individual arrangement",
-      "description": "A wellness sanctuary with spa, massage and an artisan café — for the residents and guests of Harmony Life. Available by individual arrangement, not a standard investment unit.",
-      "longDescription": "Harmony Life Wellness & Caffe is the calm, social heart of the Harmony Life world — a dedicated space for spa rituals, massage and body treatments, sauna and ice-bath recovery, and an artisan café to slow down in. It is designed for our owners and their guests, wellness travellers, and anyone on Koh Samui looking for genuine balance and rest. This is not a standard investment unit — any involvement is arranged individually, case by case. Reach out and we will walk you through the options.",
-      "type": "Wellness & Café",
-      "priceFrom": "On request",
-      "location": "Koh Samui",
-      "landArea": "—",
-      "poolSize": "Spa & pool",
-      "features": [
-        "Spa & treatment rooms",
-        "Massage & body therapies",
-        "Sauna & ice-bath recovery",
-        "Artisan café",
-        "For residents, guests & wellness travellers",
-        "By individual arrangement"
       ]
     }
   },

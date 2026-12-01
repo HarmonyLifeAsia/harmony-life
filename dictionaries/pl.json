@@ -395,13 +395,6 @@
     "buildingLabel": "Budynek",
     "floorLabel": "Piętro"
   },
-  "compare": {
-    "eyebrow": "Dowód, nie obietnica",
-    "title": "Wizualizacja → rzeczywistość",
-    "subtitle": "Harmony Life One — nasz debiut, wyprzedany w dniu startu. Najpierw projekt na renderach, poniżej to samo osiedle dziś, po oddaniu. Dowozimy to, co pokazujemy.",
-    "renderLabel": "Wizualizacja (projekt)",
-    "realLabel": "Gotowe osiedle — dziś"
-  },
   "projectContent": {
     "harmony-life-one": {
       "tagline": "10 willi w stylu boho — w całości sprzedane",
@@ -501,24 +494,6 @@
         "Taras 60–173 m² · typ flagowy z tarasem na dachu",
         "Europejski standard wykonania",
         "Pełne zarządzanie najmem"
-      ]
-    },
-    "harmony-life-wellness": {
-      "tagline": "Wellness, spa i kawiarnia — na zapytanie indywidualne",
-      "description": "Strefa wellness ze spa, masażami i rzemieślniczą kawiarnią — dla mieszkańców i gości Harmony Life. Dostępna na zapytanie indywidualne, nie jest standardowym lokalem inwestycyjnym.",
-      "longDescription": "Harmony Life Wellness & Caffe to spokojne, towarzyskie serce świata Harmony Life — przestrzeń poświęcona rytuałom spa, masażom i zabiegom na ciało, regeneracji w saunie i kąpieli lodowej oraz rzemieślnicza kawiarnia, w której można zwolnić tempo. Powstała z myślą o naszych właścicielach i ich gościach, podróżnikach wellness i wszystkich, którzy na Koh Samui szukają prawdziwej równowagi i odpoczynku. To nie jest standardowy lokal inwestycyjny — każde zaangażowanie ustalane jest indywidualnie, przypadek po przypadku. Skontaktuj się z nami, a przedstawimy dostępne opcje.",
-      "type": "Wellness i kawiarnia",
-      "priceFrom": "Na zapytanie",
-      "location": "Koh Samui",
-      "landArea": "—",
-      "poolSize": "Spa i basen",
-      "features": [
-        "Spa i gabinety zabiegowe",
-        "Masaże i terapie ciała",
-        "Sauna i regeneracja w kąpieli lodowej",
-        "Rzemieślnicza kawiarnia",
-        "Dla mieszkańców, gości i podróżników wellness",
-        "Na zapytanie indywidualne"
       ]
     }
   },

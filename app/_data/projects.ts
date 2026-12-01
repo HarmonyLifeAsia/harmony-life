@@ -25,10 +25,8 @@ export interface Project {
   floorPlans?: string[] // floor-plan cards (replaces the generic floor-plan placeholder)
   youtubeId?: string // YouTube video (replaces the 3D visualisation placeholder)
   offer?: string // "OFFER" button link (e.g. Canva presentation)
-  realImages?: string[] // completed-development photos → "render vs reality" proof
   construction?: string[] // construction-progress gallery
   locationImage?: string // illustrated location map with key points
-  inquiryOnly?: boolean // not a standard investment unit (hides payment schedule)
   bookingUrl?: string // delivered/rentable project — show a "book your stay" CTA instead of payment schedule
 }
 
@@ -62,20 +60,20 @@ export const projects: Project[] = [
     accentColor: '#C9A876',
     gradientFrom: '#2D4A3E',
     gradientTo: '#1a2e24',
-    thumbnail: '/images/projects/harmony-life-one/08.webp',
+    thumbnail: '/images/projects/harmony-life-one/basen-dzien.webp',
     images: [
-      '/images/projects/harmony-life-one/01.webp',
-      '/images/projects/harmony-life-one/02.webp',
-      '/images/projects/harmony-life-one/03.webp',
-      '/images/projects/harmony-life-one/04.webp',
-      '/images/projects/harmony-life-one/05.webp',
-      '/images/projects/harmony-life-one/06.webp',
-      '/images/projects/harmony-life-one/07.webp',
-      '/images/projects/harmony-life-one/08.webp',
+      '/images/projects/harmony-life-one/basen-dzien.webp',
+      '/images/projects/harmony-life-one/real/15.webp',
+      '/images/projects/harmony-life-one/real/08.webp',
+      '/images/projects/harmony-life-one/real/02.webp',
+      '/images/projects/harmony-life-one/real/13.webp',
+      '/images/projects/harmony-life-one/real/16.webp',
+      '/images/projects/harmony-life-one/basen-lezaki.webp',
+      '/images/projects/harmony-life-one/real/18.webp',
+      '/images/projects/harmony-life-one/real/25.webp',
     ],
     mapEmbed: 'https://www.google.com/maps?q=9.5483084,100.0526437&z=16&output=embed',
     mapLink: 'https://maps.app.goo.gl/JUGLbQrzHQAQDXbu7',
-    realImages: Array.from({ length: 26 }, (_, i) => `/images/projects/harmony-life-one/real/${String(i + 1).padStart(2, '0')}.webp`),
     bookingUrl: 'https://www.harmonylife.asia',
   },
   {
@@ -278,53 +276,6 @@ export const projects: Project[] = [
     mapEmbed: 'https://www.google.com/maps?q=9.566021,100.068411&z=15&output=embed',
     mapLink: 'https://maps.app.goo.gl/WUvviriZTrdL1kSb7',
     offer: 'https://panel.harmonylife.asia/p/SOLV/units',
-  },
-  {
-    slug: 'harmony-life-wellness',
-    name: 'Harmony Life Wellness & Caffe',
-    tagline: 'Wellness, Spa & Café — by individual arrangement',
-    description: 'A wellness sanctuary with spa, massage and an artisan café — for the residents and guests of Harmony Life. Available by individual arrangement, not a standard investment unit.',
-    longDescription: 'Harmony Life Wellness & Caffe is the calm, social heart of the Harmony Life world — a dedicated space for spa rituals, massage and body treatments, sauna and ice-bath recovery, and an artisan café to slow down in. It is designed for our owners and their guests, wellness travellers, and anyone on Koh Samui looking for genuine balance and rest. This is not a standard investment unit — any involvement is arranged individually, case by case. Reach out and we will walk you through the options.',
-    type: 'Wellness & Café',
-    bedrooms: '—',
-    bathrooms: '—',
-    priceFrom: 'On request',
-    units: 0,
-    area: '—',
-    landArea: '—',
-    poolSize: 'Spa & pool',
-    status: 'Under Construction',
-    location: 'Koh Samui',
-    features: [
-      'Spa & treatment rooms',
-      'Massage & body therapies',
-      'Sauna & ice-bath recovery',
-      'Artisan café',
-      'For residents, guests & wellness travellers',
-      'By individual arrangement',
-    ],
-    accentColor: '#C9A876',
-    gradientFrom: '#2e2a1a',
-    gradientTo: '#1a160d',
-    thumbnail: '/images/projects/harmony-life-wellness/01.webp',
-    images: [
-      '/images/projects/harmony-life-wellness/01.webp',
-      '/images/projects/harmony-life-wellness/02.webp',
-      '/images/projects/harmony-life-wellness/03.webp',
-      '/images/projects/harmony-life-wellness/04.webp',
-      '/images/projects/harmony-life-wellness/05.webp',
-      '/images/projects/harmony-life-wellness/06.webp',
-      '/images/projects/harmony-life-wellness/07.webp',
-      '/images/projects/harmony-life-wellness/08.webp',
-      '/images/projects/harmony-life-wellness/09.webp',
-      '/images/projects/harmony-life-wellness/10.webp',
-      '/images/projects/harmony-life-wellness/11.webp',
-      '/images/projects/harmony-life-wellness/12.webp',
-    ],
-    youtubeId: '9tuCrJfeEzk',
-    mapEmbed: 'https://www.google.com/maps?q=9.5688738,100.0618841&z=16&output=embed',
-    mapLink: 'https://maps.app.goo.gl/Kbf7tp4tnsQGu9558',
-    inquiryOnly: true,
   },
 ]
 
