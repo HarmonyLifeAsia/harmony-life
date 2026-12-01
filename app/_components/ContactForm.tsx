@@ -18,7 +18,7 @@ function presetInvestment(name?: string) {
   if (!name) return ''
   if (/oasis/i.test(name)) return 'Harmony Life Oasis'
   if (/\bone\b/i.test(name)) return 'Harmony Life One'
-  if (/hill/i.test(name)) return 'Harmony Life Hill'
+  if (/hill/i.test(name)) return 'Harmony Life Hill 2'
   return ''
 }
 
