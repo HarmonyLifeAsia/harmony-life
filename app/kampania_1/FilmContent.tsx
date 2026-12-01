@@ -35,7 +35,7 @@ const TRUST = [
 // Zajawki aktualnie dostępnych inwestycji (otwierane w nowej karcie,
 // żeby nie wybijać leada ze strony kampanii).
 const PROJECTS = [
-  { img: '/images/projects/harmony-life-oasis/gallery/01.webp', name: 'Harmony Life Oasis', desc: '53 wille z widokiem na morze · od 6,2 mln THB', href: '/pl/projects/harmony-life-oasis' },
+  { img: '/images/projects/harmony-life-oasis/gallery/01.webp', name: 'Harmony Life Oasis', desc: '53 wille, większość z widokiem na morze · od 5,5 mln THB (promocja na 4 wille Typu A)', href: '/pl/projects/harmony-life-oasis' },
   { img: '/images/projects/harmony-life-one/basen-dzien.webp', name: 'Harmony Life One', desc: 'Gotowe wille boho, od lat w najmie · 3 wille po 8,9 mln THB', href: '/pl/projects/harmony-life-one' },
   { img: '/images/projects/harmony-life-hill-2/01.webp', name: 'Harmony Life Hill 2', desc: '5 willi premium na wzgórzu — etap drugi', href: '/pl/projects/harmony-life-hill-2' },
 ]
@@ -236,8 +236,8 @@ export default function FilmContent() {
         <div className="max-w-5xl mx-auto">
           <motion.div {...fade} className="mb-10 max-w-2xl">
             <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-4">Tak wygląda efekt końcowy</p>
-            <h2 className="font-serif text-2xl md:text-3xl text-ink leading-tight mb-3">Harmony Life One — ukończona i wyprzedana</h2>
-            <p className="text-ink/55 text-sm leading-relaxed">Nasza pierwsza inwestycja: 10 willi sprzedanych jeszcze przed końcem budowy. Dziś mieszkają w nich właściciele i goście.</p>
+            <h2 className="font-serif text-2xl md:text-3xl text-ink leading-tight mb-3">Harmony Life One — ukończona i w najmie</h2>
+            <p className="text-ink/55 text-sm leading-relaxed">Nasza pierwsza inwestycja: 10 willi sprzedanych jeszcze przed końcem budowy. Dziś mieszkają w nich właściciele i goście, a trzy wille (nr 4, 6 i 10) wracają do sprzedaży.</p>
           </motion.div>
           <div className="grid sm:grid-cols-3 gap-4">
             {ONE_PHOTOS.map(([src, alt]) => (
