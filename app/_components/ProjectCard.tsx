@@ -5,7 +5,7 @@ import { motion } from 'framer-motion'
 import Image from 'next/image'
 import Link from 'next/link'
 import type { Project } from '../_data/projects'
-import { localizeProject, statusLabel } from '../_data/localizeProject'
+import { localizeProject, statusLabel, formatUnits } from '../_data/localizeProject'
 import { useDict } from './LangProvider'
 
 interface ProjectCardProps {
@@ -16,6 +16,7 @@ interface ProjectCardProps {
 
 const statusColors = {
   'Selling': 'bg-white/90 text-jungle border-jungle/30',
+  'Ready': 'bg-white/90 text-jungle border-jungle/30',
   'Coming Soon': 'bg-white/90 text-gold border-gold/30',
   'Under Construction': 'bg-white/90 text-blue-700 border-blue-400/30',
   'Sold Out': 'bg-white/90 text-ink border-ink/10',
@@ -89,7 +90,7 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
               </div>
               <div>
                 <p className="text-ink/30 text-[10px] uppercase tracking-wide mb-0.5">{t.units}</p>
-                <p className="text-ink/80 text-xs font-medium">{project.units > 0 ? project.units : 'TBA'}</p>
+                <p className="text-ink/80 text-xs font-medium">{formatUnits(project, dict)}</p>
               </div>
             </div>
 

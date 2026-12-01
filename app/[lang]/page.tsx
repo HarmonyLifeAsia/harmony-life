@@ -13,7 +13,7 @@ import FounderSection from '../_components/FounderSection'
 import TestimonialsCarousel from '../_components/TestimonialsCarousel'
 import ContactForm from '../_components/ContactForm'
 import NewsletterSection from '../_components/NewsletterSection'
-import { projects } from '../_data/projects'
+import { visibleProjects } from '../_data/projects'
 import { CONTACT_EMAIL } from '../_data/site'
 
 export async function generateMetadata({
@@ -65,10 +65,10 @@ export default async function HomePage({
           {/* Available now — shown first */}
           <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-6">{dict.projects.availableNow}</p>
           <div className="grid sm:grid-cols-2 gap-6">
-            {projects
+            {visibleProjects
               .filter((p) => p.status !== 'Sold Out')
               .sort((a, b) => {
-                const order = ['solaya-residence', 'harmony-life-oasis', 'harmony-life-hill-2']
+                const order = ['harmony-life-oasis', 'harmony-life-one', 'harmony-life-hill-2']
                 const ia = order.indexOf(a.slug), ib = order.indexOf(b.slug)
                 return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
               })
@@ -77,11 +77,11 @@ export default async function HomePage({
               ))}
           </div>
           {/* Delivered / sold out — proof, shown below */}
-          {projects.some((p) => p.status === 'Sold Out') && (
+          {visibleProjects.some((p) => p.status === 'Sold Out') && (
             <>
               <p className="text-ink/40 text-xs tracking-[0.3em] uppercase font-sans mt-16 mb-6">{dict.projects.delivered}</p>
               <div className="grid sm:grid-cols-2 gap-6">
-                {projects.filter((p) => p.status === 'Sold Out').map((project, i) => (
+                {visibleProjects.filter((p) => p.status === 'Sold Out').map((project, i) => (
                   <ProjectCard key={project.slug} project={project} index={i} lang={lang} />
                 ))}
               </div>

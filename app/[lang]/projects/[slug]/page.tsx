@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { projects, getProjectBySlug } from '../../../_data/projects'
-import { localizeProject, statusLabel } from '../../../_data/localizeProject'
+import { localizeProject, statusLabel, formatUnits } from '../../../_data/localizeProject'
 import { CALENDLY_URL, SITE_URL } from '../../../_data/site'
 import { getDictionary, hasLocale } from '../../../_i18n/dictionaries'
 import ContactForm from '../../../_components/ContactForm'
@@ -14,6 +14,7 @@ import { OASIS_COPY, type OasisLocale } from '../../../_data/oasisContent'
 import { OASIS_MODEL_COPY, type OasisModelLocale } from '../../../_data/oasisModelContent'
 import ProjectHero from '../../../projects/[slug]/ProjectHero'
 import SolayaContent from '../../../solaya/SolayaContent'
+import HlOneVillas from '../../../_components/HlOneVillas'
 import { SOLAYA_COPY, SOLAYA_IMAGES, type SolayaLocale } from '../../../_data/solayaContent'
 
 export function generateStaticParams() {
@@ -42,6 +43,8 @@ export async function generateMetadata({
       title: `SOLAYA Residence — ${c.hero.title} | Harmony Life`,
       description: desc,
       alternates: { canonical: url },
+      // Projekt ukryty (1.12.2026): strona tylko z bezpośredniego linku, bez indeksowania.
+      robots: { index: false, follow: false },
       openGraph: {
         type: 'website', url, siteName: 'Harmony Life',
         title: `SOLAYA Residence — ${c.hero.title}`, description: c.hero.subtitle,
@@ -108,6 +111,7 @@ export default async function ProjectPage({
 
   const statusColors = {
     'Selling': 'bg-white/90 text-jungle border-jungle/30',
+    'Ready': 'bg-white/90 text-jungle border-jungle/30',
     'Coming Soon': 'bg-white/90 text-gold border-gold/30',
     'Under Construction': 'bg-white/90 text-blue-700 border-blue-400/30',
     'Sold Out': 'bg-white/90 text-ink border-ink/10',
@@ -140,7 +144,7 @@ export default async function ProjectPage({
               { label: t.interiorLabel,  value: project.area },
               { label: t.landAreaLabel,  value: project.landArea },
               { label: t.poolLabel,      value: project.poolSize },
-              { label: t.unitsLabel,     value: project.units > 0 ? String(project.units) : 'TBA' },
+              { label: t.unitsLabel,     value: formatUnits(project, dict) },
             ].map(({ label, value }) => (
               <div key={label} className="text-center">
                 <p className="text-ink/30 text-[10px] tracking-widest uppercase mb-1">{label}</p>
@@ -160,6 +164,8 @@ export default async function ProjectPage({
               <h2 className="font-serif text-3xl text-ink mb-6">{t.overviewTitle}</h2>
               <p className="text-ink/65 text-base leading-relaxed mb-4">{project.longDescription}</p>
             </div>
+
+            {slug === 'harmony-life-one' && <HlOneVillas lang={lang} />}
 
             <div>
               <p className="font-serif text-2xl text-ink mb-6">{t.featuresTitle}</p>
@@ -395,7 +401,7 @@ export default async function ProjectPage({
                 </div>
               </div>
 
-              <div className="bg-surface shadow-card border border-gold/15 rounded-xl p-6">
+              <div id="enquire" className="scroll-mt-24 bg-surface shadow-card border border-gold/15 rounded-xl p-6">
                 <p className="font-serif text-lg text-ink mb-4">{t.enquireTitle}</p>
                 <ContactForm projectName={project.name} compact />
               </div>

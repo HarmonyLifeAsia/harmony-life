@@ -8,11 +8,11 @@ import { projects, type Project } from './projects'
 export const PARTNER_COMMISSION = { lead: 2.5, full: 5 }
 
 // Projekty pokazywane partnerom, w tej kolejności.
-const PARTNER_PROJECT_SLUGS = ['harmony-life-oasis', 'solaya-residence', 'harmony-life-hill-2']
+const PARTNER_PROJECT_SLUGS = ['harmony-life-oasis', 'harmony-life-one', 'harmony-life-hill-2']
 
 export const partnerProjects: Project[] = PARTNER_PROJECT_SLUGS.flatMap((slug) => {
   const p = projects.find((x) => x.slug === slug)
-  return p ? [p] : []
+  return p && !p.hidden ? [p] : []
 })
 
 // Prezentacje PDF do pobrania (public/prezentacje).

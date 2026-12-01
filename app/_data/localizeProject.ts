@@ -4,6 +4,7 @@ import type { Project } from './projects'
 type ContentDict = {
   projectContent?: Record<string, Partial<Project> & { features?: string[] }>
   statusLabels?: Record<string, string>
+  projects?: { availableOf?: string }
 }
 
 // Returns a copy of the project with localizable prose fields swapped for the
@@ -28,4 +29,12 @@ export function localizeProject(project: Project, dict: ContentDict): Project {
 // Localized label for the status pill (the raw status stays the styling key).
 export function statusLabel(status: string, dict: ContentDict): string {
   return dict.statusLabels?.[status] ?? status
+}
+
+// Units cell: "3 of 10" when some units are for sale, otherwise the total (TBA when unknown).
+export function formatUnits(project: Project, dict: ContentDict): string {
+  if (project.units <= 0) return 'TBA'
+  if (project.available == null) return String(project.units)
+  const tpl = dict.projects?.availableOf ?? '{available} / {units}'
+  return tpl.replace('{available}', String(project.available)).replace('{units}', String(project.units))
 }

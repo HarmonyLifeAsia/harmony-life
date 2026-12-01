@@ -34,7 +34,8 @@
     "units": "Einheiten",
     "insideView": "Innenansicht",
     "availableNow": "Jetzt verfügbar",
-    "delivered": "Realisiert — ausverkauft"
+    "delivered": "Realisiert — ausverkauft",
+    "availableOf": "{available} von {units}"
   },
   "cinematic": {
     "scenes": [
@@ -397,11 +398,11 @@
   },
   "projectContent": {
     "harmony-life-one": {
-      "tagline": "10 Boho-Villen — vollständig ausverkauft",
-      "description": "Unser Debütprojekt — 10 Villen im Boho-Stil, zum Verkaufsstart ausverkauft. Die Vision, mit der alles begann.",
-      "longDescription": "Harmony Life One war unser erstes Projekt und ein voller Erfolg — alle 10 Villen waren noch vor Fertigstellung verkauft. Jede Villa wurde sorgfältig im Boho-Stil und nach europäischen Baustandards gestaltet und bietet 2–3 Schlafzimmer sowie 136–197 m² Wohnfläche auf Koh Samui. Das Projekt bewies, dass internationale Käufer bereit waren für Bauten in europäischer Qualität auf der Insel.",
+      "tagline": "10 Boho-Villen, gebaut und vermietet — 3 zum Verkauf",
+      "description": "Unsere erste Anlage: 10 Villen im Boho-Stil, gebaut, eingerichtet und seit Jahren vermietet. Drei Villen — Nr. 4, 6 und 10 — kommen wieder in den Verkauf, je 8,9 Mio. THB.",
+      "longDescription": "Harmony Life One war unser erstes Projekt auf Koh Samui: 10 Villen im Boho-Stil nach europäischem Standard, mit 2–3 Schlafzimmern und 136–197 m² Wohnfläche, jede mit Privatpool. Die Anlage ist fertiggestellt, eingerichtet und seit Jahren in der Kurzzeitvermietung, mit unserem Team vor Ort für Gäste, Instandhaltung und Eigentümerabrechnungen. Drei Villen — Nr. 4, 6 und 10 — kommen wieder in den Verkauf. Eine heute gekaufte Villa geht ab dem Kauftag in den Mietpool, ohne Bauphase. Die Mieteinnahmen hängen von Auslastung, Saison und laufenden Kosten ab.",
       "type": "Villen",
-      "priceFrom": "Ausverkauft",
+      "priceFrom": "฿8,9 Mio. · $273.000",
       "location": "Koh Samui",
       "landArea": "k. A.",
       "poolSize": "Privatpool",
@@ -501,7 +502,8 @@
     "Selling": "Im Verkauf",
     "Coming Soon": "Demnächst",
     "Under Construction": "Im Bau",
-    "Sold Out": "Ausverkauft"
+    "Sold Out": "Ausverkauft",
+    "Ready": "Fertig, in Vermietung"
   },
   "stickyCta": {
     "text": "Erwägen Sie eine Investition auf Koh Samui?",
@@ -734,7 +736,7 @@
   },
   "partners": {
     "metaTitle": "Partnerprogramm für Vermittler | Harmony Life",
-    "metaDescription": "Zusammenarbeit für Makler und Vermittler: {lead}% Provision für die Weitergabe eines Kontakts, {full}% für die Begleitung des Kunden bis zum Vertrag. Oasis, SOLAYA und Hill 2 auf Koh Samui.",
+    "metaDescription": "Zusammenarbeit für Makler und Vermittler: {lead}% Provision für die Weitergabe eines Kontakts, {full}% für die Begleitung des Kunden bis zum Vertrag. Oasis, Harmony Life One und Hill 2 auf Koh Samui.",
     "heroEyebrow": "Partnerprogramm",
     "heroTitle": "Sie empfehlen den Kunden, wir übernehmen den Rest",
     "heroSubtitle": "Wir arbeiten mit Maklern, Agenturen und Menschen zusammen, die Investoren kennen. Sie geben einen Kontakt weiter oder begleiten den Kunden bis zum Vertrag. Wir kümmern uns um Bau, Vermietung und Abrechnung. Die Provisionssätze kennen Sie vom ersten Tag an.",

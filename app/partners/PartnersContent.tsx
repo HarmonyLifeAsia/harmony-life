@@ -4,7 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { useDict, useLocale } from '../_components/LangProvider'
-import { statusLabel } from '../_data/localizeProject'
+import { statusLabel, formatUnits } from '../_data/localizeProject'
 import type { Project } from '../_data/projects'
 import { PARTNER_COMMISSION, PARTNER_DECKS, withRates } from '../_data/partners'
 import PartnerForm from './PartnerForm'
@@ -39,7 +39,7 @@ export default function PartnersContent({ projects, soldOut }: { projects: Proje
   const offerOf = (slug: string) => projects.find((x) => x.slug === slug)?.offer
   const materials: { label: string; href: string; external?: boolean }[] = [
     { label: p.materials.deckOasis, href: PARTNER_DECKS['harmony-life-oasis'], external: true },
-    { label: p.materials.deckSolaya, href: PARTNER_DECKS['solaya-residence'], external: true },
+    ...(offerOf('solaya-residence') ? [{ label: p.materials.deckSolaya, href: PARTNER_DECKS['solaya-residence'], external: true }] : []),
     { label: p.materials.modelOasis, href: `/${lang}/projects/harmony-life-oasis/model` },
     { label: p.materials.guide, href: `/${lang}/guide` },
     ...(offerOf('harmony-life-oasis') ? [{ label: p.materials.panelOasis, href: offerOf('harmony-life-oasis')!, external: true }] : []),
@@ -121,7 +121,7 @@ export default function PartnersContent({ projects, soldOut }: { projects: Proje
                 <p className="text-ink/50 text-sm mb-6">{project.location}</p>
                 <dl className="grid grid-cols-2 gap-x-4 gap-y-4 text-sm mb-7">
                   <div><dt className="text-ink/45 text-xs mb-1">{p.colPrice}</dt><dd className="text-ink">{project.priceFrom}</dd></div>
-                  <div><dt className="text-ink/45 text-xs mb-1">{p.colUnits}</dt><dd className="text-ink">{project.units}</dd></div>
+                  <div><dt className="text-ink/45 text-xs mb-1">{p.colUnits}</dt><dd className="text-ink">{formatUnits(project, dict)}</dd></div>
                   <div><dt className="text-ink/45 text-xs mb-1">{p.colBedrooms}</dt><dd className="text-ink">{project.bedrooms}</dd></div>
                   <div><dt className="text-ink/45 text-xs mb-1">{p.colArea}</dt><dd className="text-ink">{project.area}</dd></div>
                 </dl>

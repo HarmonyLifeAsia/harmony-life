@@ -12,7 +12,7 @@ export interface Project {
   area: string
   landArea: string
   poolSize: string
-  status: 'Selling' | 'Coming Soon' | 'Under Construction' | 'Sold Out'
+  status: 'Selling' | 'Coming Soon' | 'Under Construction' | 'Sold Out' | 'Ready'
   location: string
   features: string[]
   accentColor: string
@@ -28,24 +28,27 @@ export interface Project {
   construction?: string[] // construction-progress gallery
   locationImage?: string // illustrated location map with key points
   bookingUrl?: string // delivered/rentable project — show a "book your stay" CTA instead of payment schedule
+  available?: number // units currently for sale (shown as "3 of 10" next to units)
+  hidden?: boolean // kept in data, but out of lists, sitemap and partner pages; page stays reachable by direct link, noindex
 }
 
 export const projects: Project[] = [
   {
     slug: 'harmony-life-one',
     name: 'Harmony Life One',
-    tagline: '10 Boho Villas — Fully Sold Out',
-    description: 'Our debut project — 10 boho-style villas sold out on launch. The vision that started it all.',
-    longDescription: 'Harmony Life One was our first project and a resounding success — all 10 villas were sold before completion. Each villa was carefully designed with a boho aesthetic and European construction standards, offering 2–3 bedrooms and 136–197 m² of living space on Koh Samui. The project proved that international buyers were ready for European-quality builds on the island.',
+    tagline: '10 boho villas, built and renting — 3 for sale',
+    description: 'Our first estate: 10 boho-style villas, built, furnished and renting for years. Three villas — no. 4, 6 and 10 — are back on sale at ฿8.9M each.',
+    longDescription: 'Harmony Life One was our first project on Koh Samui: 10 boho-style villas built to European standards, with 2–3 bedrooms and 136–197 m² of living space, each with a private pool. The estate is completed, furnished and has been operating in short-term rental for years, with our own team on site looking after guests, maintenance and owner settlements. Three villas — no. 4, 6 and 10 — are now back on sale. A villa bought today enters the rental pool from the day of purchase, with no construction phase to wait for. Rental income depends on occupancy, season and running costs.',
     type: 'Villas',
     bedrooms: '2–3',
     bathrooms: '3',
-    priceFrom: 'Sold Out',
+    priceFrom: '฿8.9M · $273,000',
     units: 10,
+    available: 3,
     area: '136–197 m²',
     landArea: 'N/A',
     poolSize: 'Private pool',
-    status: 'Sold Out',
+    status: 'Ready',
     location: 'Koh Samui',
     features: [
       'Boho-style architecture',
@@ -276,8 +279,12 @@ export const projects: Project[] = [
     mapEmbed: 'https://www.google.com/maps?q=9.566021,100.068411&z=15&output=embed',
     mapLink: 'https://maps.app.goo.gl/WUvviriZTrdL1kSb7',
     offer: 'https://panel.harmonylife.asia/p/SOLV/units',
+    hidden: true,
   },
 ]
+
+// Projects shown in lists, the sitemap and partner pages (hidden ones stay reachable by URL).
+export const visibleProjects: Project[] = projects.filter((p) => !p.hidden)
 
 export function getProjectBySlug(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug)

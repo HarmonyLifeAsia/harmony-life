@@ -1,12 +1,12 @@
 import type { MetadataRoute } from 'next'
 import { SITE_URL } from './_data/site'
 import { locales } from './_i18n/dictionaries'
-import { projects } from './_data/projects'
+import { visibleProjects } from './_data/projects'
 
 // Every page × every locale. Keeps Google pointed at harmonylife.co.
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPaths = ['', '/guide', '/partners', '/about', '/contact', '/privacy']
-  const projectPaths = projects.map((p) => `/projects/${p.slug}`)
+  const projectPaths = visibleProjects.map((p) => `/projects/${p.slug}`)
   const allPaths = [...staticPaths, ...projectPaths, '/projects/harmony-life-oasis/model']
 
   const localized = locales.flatMap((lang) =>
