@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <main className="min-h-screen bg-primary pt-32 pb-24 px-6">
+    <div className="min-h-screen bg-primary pt-32 pb-24 px-6">
       <div className="max-w-4xl mx-auto">
 
         {/* Header */}
@@ -200,6 +200,6 @@ export default function PrivacyPage() {
 
         </div>
       </div>
-    </main>
+    </div>
   )
 }
