@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Image from 'next/image'
 
 interface Props {
   src: string
@@ -8,12 +9,15 @@ interface Props {
   label?: string
   imgClassName?: string
   fit?: 'cover' | 'contain'
+  /** Szerokość obrazu w układzie (atrybut sizes), np. "(min-width: 768px) 33vw, 50vw". */
+  sizes?: string
 }
 
-// Renders an <img>, but falls back to a styled placeholder when the file is
-// missing (not uploaded yet) or fails to load. Drop a file at `src` and it
-// appears automatically — no code change needed.
-export default function MediaImage({ src, alt, label = 'Image coming soon', imgClassName, fit = 'cover' }: Props) {
+// Renders a next/image (fill), but falls back to a styled placeholder when the
+// file is missing (not uploaded yet) or fails to load. Drop a file at `src` and
+// it appears automatically — no code change needed. The parent must be
+// `relative` with a fixed aspect ratio.
+export default function MediaImage({ src, alt, label = 'Image coming soon', imgClassName, fit = 'cover', sizes = '100vw' }: Props) {
   const [failed, setFailed] = useState(false)
 
   if (!src || failed) {
@@ -35,12 +39,13 @@ export default function MediaImage({ src, alt, label = 'Image coming soon', imgC
   }
 
   return (
-    <img
+    <Image
       src={src}
       alt={alt}
-      loading="lazy"
+      fill
+      sizes={sizes}
       onError={() => setFailed(true)}
-      className={imgClassName || `w-full h-full object-${fit}`}
+      className={imgClassName || `object-${fit}`}
     />
   )
 }

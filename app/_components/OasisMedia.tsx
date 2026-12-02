@@ -51,12 +51,13 @@ export default function OasisMedia({ o, cf, promo, lang }: { o: Record<string, s
                   alt={`${o[v.nameKey]} — ${o.floorPlanLabel}`}
                   placeholderLabel={o.imageComing}
                   cols={v.floorPlans.length > 1 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-1'}
+                  sizes={v.floorPlans.length > 1 ? '(min-width: 1280px) 610px, (min-width: 640px) 50vw, 100vw' : '(min-width: 1280px) 1232px, 100vw'}
                   aspect="aspect-[4/3]"
                 />
               </div>
 
               <p className="text-ink/65 text-[10px] tracking-widest uppercase mb-2">{o.visualsLabel}</p>
-              <MediaGallery images={v.images} alt={o[v.nameKey]} placeholderLabel={o.imageComing} cols="grid-cols-2 md:grid-cols-4" />
+              <MediaGallery images={v.images} alt={o[v.nameKey]} placeholderLabel={o.imageComing} cols="grid-cols-2 md:grid-cols-4" sizes="(min-width: 1280px) 300px, (min-width: 768px) 25vw, 50vw" />
 
               <VillaQuickContact
                 villaName={o[v.nameKey]}

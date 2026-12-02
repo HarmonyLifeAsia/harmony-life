@@ -10,6 +10,7 @@ interface Props {
   placeholderLabel?: string
   cols?: string
   aspect?: string
+  sizes?: string
 }
 
 // Responsive image grid with a fullscreen lightbox (keyboard + arrows).
@@ -20,6 +21,7 @@ export default function MediaGallery({
   placeholderLabel,
   cols = 'grid-cols-2 md:grid-cols-3',
   aspect = 'aspect-[4/3]',
+  sizes = '(min-width: 1280px) 400px, (min-width: 768px) 33vw, 50vw',
 }: Props) {
   const [open, setOpen] = useState<number | null>(null)
 
@@ -50,9 +52,9 @@ export default function MediaGallery({
             key={i}
             type="button"
             onClick={() => setOpen(i)}
-            className={`${aspect} overflow-hidden rounded-sm cursor-zoom-in group border border-gold/15`}
+            className={`${aspect} relative overflow-hidden rounded-sm bg-sand cursor-zoom-in group border border-gold/15`}
           >
-            <MediaImage src={src} alt={`${alt} — ${i + 1}`} label={placeholderLabel} imgClassName="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <MediaImage src={src} alt={`${alt} — ${i + 1}`} label={placeholderLabel} sizes={sizes} imgClassName="object-cover group-hover:scale-105 transition-transform duration-700" />
           </button>
         ))}
       </div>
@@ -71,8 +73,8 @@ export default function MediaGallery({
               <button onClick={prev} aria-label="Previous" className="absolute left-3 md:left-6 text-onscrim/70 hover:text-gold text-5xl leading-none px-2 cursor-pointer">‹</button>
             )}
             <div className="max-w-5xl w-full" onClick={(e) => e.stopPropagation()}>
-              <div className="aspect-[16/10] w-full">
-                <MediaImage key={open} src={images[open]} alt={`${alt} — ${open + 1}`} label={placeholderLabel} imgClassName="w-full h-full object-contain" />
+              <div className="relative aspect-[16/10] w-full">
+                <MediaImage key={open} src={images[open]} alt={`${alt} — ${open + 1}`} label={placeholderLabel} sizes="(min-width: 1024px) 1024px, 100vw" imgClassName="object-contain" />
               </div>
               <p className="text-center text-onscrim/50 text-xs mt-3">{open + 1} / {images.length}</p>
             </div>

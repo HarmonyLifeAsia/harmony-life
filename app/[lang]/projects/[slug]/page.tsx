@@ -239,6 +239,7 @@ export default async function ProjectPage({
                       images={project.floorPlans}
                       alt={`${project.name} — ${t.floorPlansTitle}`}
                       cols={project.floorPlans.length > 1 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-1'}
+                      sizes={project.floorPlans.length > 1 ? '(min-width: 1280px) 610px, (min-width: 640px) 50vw, 100vw' : '(min-width: 1280px) 1232px, 100vw'}
                       aspect="aspect-[4/3]"
                     />
                   </div>
@@ -251,6 +252,7 @@ export default async function ProjectPage({
                       images={project.construction}
                       alt={`${project.name} — ${t.constructionTitle}`}
                       cols="grid-cols-1 sm:grid-cols-2 md:grid-cols-3"
+                      sizes="(min-width: 1280px) 400px, (min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"
                       aspect="aspect-[4/3]"
                     />
                   </div>
@@ -320,6 +322,7 @@ export default async function ProjectPage({
                     images={[project.locationImage]}
                     alt={`${project.name} — ${t.locationTitle}`}
                     cols="grid-cols-1"
+                    sizes="(min-width: 1280px) 1232px, 100vw"
                     aspect="aspect-[4/3]"
                   />
                 </div>
