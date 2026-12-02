@@ -1,12 +1,12 @@
 # Audyt harmonylife.co, noc 1/2.12.2026
 
-Audyt produkcji (stan po wdrożeniu `02e0e42`, 1.12.2026 wieczorem) według protokołu UX Audit, dopasowanego do strony marketingowej bez logowania. Wszystkie poprawki są w commitach na lokalnym `main` i **nie są wdrożone**: czekają na decyzje z sekcji „Decyzje na rano” i jedno „publikuj”.
+Audyt produkcji (stan po wdrożeniu `02e0e42`, 1.12.2026 wieczorem) według protokołu UX Audit, dopasowanego do strony marketingowej bez logowania. Wszystkie poprawki są w osobnych commitach na `main`, **wdrożone 2.12.2026 ok. 10:00** po „publikuj” Roberta (szczegóły i weryfikacja produkcji w sekcji „Wdrożenie” na końcu). Otwarte pozostają decyzje biznesowe z sekcji „Decyzje na rano”.
 
 ## Werdykt
 
 ```
 WERDYKT (produkcja 1.12.2026):  FAIL
-   po poprawkach (lokalny main, niewdrożony):  CONDITIONAL PASS
+   po poprawkach (wdrożone 2.12.2026):         CONDITIONAL PASS
 
 Persona:  inwestor indywidualny 45–60 lat z Polski (warianty EN i DE), rozważa willę na
           Koh Samui jako lokatę; czyta wieczorem na iPadzie lub telefonie; ostrożny wobec
@@ -216,3 +216,18 @@ Zgłoszone 32 · Zostawione 29 · Ogólne 2 (S13 nagłówki bezpieczeństwa, N6 
 ## Czy chciałbym to trzymać w rękach
 
 Tak, i to po jednej nocy pracy bardziej niż wczoraj. Strona wygląda jak porządnie wydany folder inwestycyjny: spokojny len, jedna rodzina krojów, konsekwentne karty, zdjęcia zamiast obietnic. Jej słabości nie były widoczne gołym okiem. Siedziały w kanalizacji: w tym, że Google widział 44 kopie strony głównej, że baner pytał o zgodę, której nikt nie respektował, że cztery ikony w stopce prowadziły donikąd, a w czterech miejscach podawano trzy różne liczby projektów. To są rzeczy, które inwestor wyczuwa jako „coś tu nie gra”, zanim potrafi je nazwać. Po poprawkach zostaje jedno prawdziwe ryzyko, nad którym kod nie ma władzy: liczby. Dopóki ceny, statusy i procenty żyją równolegle w panelu, w słownikach, w modelu i w kampanii, strona będzie się rozjeżdżać przy każdej zmianie oferty. Jedno źródło prawdy to jedyna większa inwestycja, jaką bym tu polecił.
+
+## Wdrożenie (2.12.2026, ok. 10:00)
+
+Robert: „Tak, publikuj”. `git push origin main` (02e0e42 → f0d8941, 20 commitów) i `vercel --prod --yes`; deployment `harmony-life-pevnvryui-harmony-life-s-projects1.vercel.app`, alias www.harmonylife.co, status Ready. Żaden punkt nie został cofnięty.
+
+Weryfikacja produkcji po wdrożeniu:
+
+- nagłówki bezpieczeństwa obecne (nosniff, Referrer-Policy, X-Frame-Options, Permissions-Policy, HSTS);
+- `/pl/guide`: canonical i hreflang pl/en/de/x-default z adresem www, og:locale `pl_PL`, tytuł bez podwójnej marki;
+- nieistniejący adres: status 404 i strona w stylu serwisu; `/en/poradnik` i `/de/membership` → 307 na `/pl/...`; `/{pl,en,de}/projects/solaya-residence` → 307 na `/{lang}/#projects`; SOLAYA nieobecna w widocznej treści strony głównej (tylko w payloadzie danych);
+- CSS: `--color-gold: #7c6136`, bez `#8F7140`; `href="#"` w stopce: 0;
+- sitemap: 27 adresów z hreflang, bez `/partners`;
+- piksel Meta: przed zgodą brak `fbevents.js`, `fbq` i cookie `_fbp`; po „Accept All” wszystkie trzy obecne;
+- `document.documentElement.lang` na `/en` po hydracji: `en` (SSR nadal `pl`, atrybut ustawia klient);
+- konsola na `/en`: 0 błędów.
