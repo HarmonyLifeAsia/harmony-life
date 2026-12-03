@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const ROOT = '/Users/robing/Documents/claude/www/harmonylifeco';
+const ROOT = '/Users/robing/Documents/claude/www/harmonylife.co';
 const sharp = require(path.join(ROOT, 'node_modules', 'sharp'));
 const { PDFDocument } = require(path.join(ROOT, 'node_modules', 'pdf-lib'));
 // Zrzuty z Booking leżą obok tego skryptu (trwale w repo).

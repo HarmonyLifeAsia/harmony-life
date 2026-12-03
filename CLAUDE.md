@@ -2,7 +2,7 @@
 
 # harmonylife.co (harmony-life)
 
-Strona inwestycyjna Harmony Life: projekty (SOLAYA, Oasis, Hill 2 oraz oddane Harmony Life One i Hill), referencje, newsletter. Oasis ma własną podstronę, która zastąpiła prezentację Canva (29.09). Repo HarmonyLifeAsia/harmony-life, gałąź `main`, Vercel.
+Strona inwestycyjna Harmony Life: projekty (SOLAYA, Oasis, Hill 2 oraz oddane Harmony Life One i Hill), referencje, newsletter. Oasis ma własną podstronę, która zastąpiła prezentację Canva (29.09). Repo HarmonyLifeAsia/harmonylife.co (do 3.12.2026 `harmony-life`), gałąź `main`, Vercel.
 
 ## Komendy
 
