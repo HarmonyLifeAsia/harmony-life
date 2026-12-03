@@ -66,7 +66,7 @@ export default async function HomePage({
           </div>
           {/* Available now — shown first */}
           <p className="text-gold text-xs tracking-[0.3em] uppercase font-sans mb-6">{dict.projects.availableNow}</p>
-          <div className="grid sm:grid-cols-2 gap-6">
+          <div className="grid gap-6">
             {visibleProjects
               .filter((p) => p.status !== 'Sold Out')
               .sort((a, b) => {
@@ -82,7 +82,7 @@ export default async function HomePage({
           {visibleProjects.some((p) => p.status === 'Sold Out') && (
             <>
               <p className="text-ink/65 text-xs tracking-[0.3em] uppercase font-sans mt-16 mb-6">{dict.projects.delivered}</p>
-              <div className="grid sm:grid-cols-2 gap-6">
+              <div className="grid gap-6">
                 {visibleProjects.filter((p) => p.status === 'Sold Out').map((project, i) => (
                   <ProjectCard key={project.slug} project={project} index={i} lang={lang} />
                 ))}

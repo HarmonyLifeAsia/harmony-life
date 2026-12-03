@@ -35,13 +35,14 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
       className="group h-full"
     >
       <Link href={`/${lang}/projects/${project.slug}`} className="block cursor-pointer h-full">
-        <div className="relative h-full flex flex-col bg-surface shadow-card border border-gold/15 rounded-lg overflow-hidden hover:border-gold/30 transition-all duration-500 hover:shadow-lift">
-          <div className="relative h-56 overflow-hidden">
+        <div className="relative h-full flex flex-col md:flex-row bg-surface shadow-card border border-gold/15 rounded-lg overflow-hidden hover:border-gold/30 transition-all duration-500 hover:shadow-lift">
+          <div className="relative h-56 md:h-auto md:w-[42%] md:shrink-0 overflow-hidden">
             <Image
               src={project.thumbnail}
               alt={project.name}
               fill
-              sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 33vw"
+              loading="eager"
+              sizes="(max-width:767px) 100vw, (max-width:1280px) 42vw, 540px"
               className="object-cover transition-all duration-700 group-hover:scale-110 group-hover:opacity-0"
             />
             {project.images[3] && (
@@ -49,7 +50,7 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
                 src={project.images[3]}
                 alt={`${project.name} — interior`}
                 fill
-                sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 33vw"
+                sizes="(max-width:767px) 100vw, (max-width:1280px) 42vw, 540px"
                 className="object-cover opacity-0 scale-105 transition-all duration-700 group-hover:opacity-100 group-hover:scale-100"
               />
             )}
@@ -72,7 +73,7 @@ export default function ProjectCard({ project: rawProject, index, lang }: Projec
             </div>
           </div>
 
-          <div className="p-5 flex flex-col flex-1">
+          <div className="p-5 md:p-6 flex flex-col flex-1">
             <h3 className="font-serif text-xl text-ink mb-1 group-hover:text-gold transition-colors duration-300">{project.name}</h3>
             <p className="text-gold text-xs tracking-wider mb-3">{project.tagline}</p>
             <p className="text-ink/75 text-sm leading-relaxed mb-4 line-clamp-2">{project.description}</p>
